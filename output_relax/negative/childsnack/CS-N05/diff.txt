@@ -1,0 +1,11 @@
+--- reference/domain.pddl
++++ CS-N05/domain.pddl
+@@ -56,7 +56,7 @@
+ 
+ (:action make_sandwich
+ 	 :parameters (?s - sandwich ?b - bread-portion ?c - content-portion)
+-	 :precondition (and (at_kitchen_bread ?b)
++	 :precondition (and
+ 			    (at_kitchen_content ?c)
+                             (notexist ?s)
+ 			    )

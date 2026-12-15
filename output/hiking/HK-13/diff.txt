@@ -1,0 +1,11 @@
+--- reference/domain.pddl
++++ HK-13/domain.pddl
+@@ -25,7 +25,7 @@
+   :parameters (?from - loc ?to - loc)
+   :precondition (and
+     (isHill ?to)
+-    (at ?from)
++    (at ?to)
+     (adjacent ?from ?to)
+     (not (isWater ?from)))
+   :effect (and (at ?to) (not (at ?from)))

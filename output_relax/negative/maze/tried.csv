@@ -1,0 +1,137 @@
+﻿mutant_id,operator,change,problem,result,method
+DEL-PRE#10,DEL-PRE,move-right :precondition[1] (at ?p ?from) → 刪除,train/problem8.pddl,反例,直接規劃
+DEL-PRE#10,DEL-PRE,move-right :precondition[1] (at ?p ?from) → 刪除,train/problem5.pddl,反例,直接規劃
+DEL-PRE#4,DEL-PRE,move-down :precondition[1] (at ?p ?from) → 刪除,train/problem8.pddl,反例,改寫成規劃題目（Lin 2025）
+DEL-PRE#4,DEL-PRE,move-down :precondition[1] (at ?p ?from) → 刪除,train/problem5.pddl,反例,直接規劃
+DEL-PRE#7,DEL-PRE,move-left :precondition[1] (at ?p ?from) → 刪除,train/problem8.pddl,反例,改寫成規劃題目（Lin 2025）
+DEL-PRE#7,DEL-PRE,move-left :precondition[1] (at ?p ?from) → 刪除,train/problem5.pddl,反例,直接規劃
+DEL-PRE#9,DEL-PRE,move-left :precondition[3] (move-dir-left ?from ?to) → 刪除,train/problem8.pddl,反例,改寫成規劃題目（Lin 2025）
+DEL-PRE#9,DEL-PRE,move-left :precondition[3] (move-dir-left ?from ?to) → 刪除,train/problem5.pddl,反例,直接規劃
+DEL-PRE#3,DEL-PRE,move-up :precondition[3] (move-dir-up ?from ?to) → 刪除,train/problem8.pddl,反例,改寫成規劃題目（Lin 2025）
+DEL-PRE#3,DEL-PRE,move-up :precondition[3] (move-dir-up ?from ?to) → 刪除,train/problem5.pddl,反例,直接規劃
+ADD-ADD#7,ADD-ADD,move-up :effect[9] 新增 → (move-dir-right ?from ?to),train/problem8.pddl,反例,改寫成規劃題目（Lin 2025）
+ADD-ADD#7,ADD-ADD,move-up :effect[9] 新增 → (move-dir-right ?from ?to),train/problem5.pddl,反例,改寫成規劃題目（Lin 2025）
+ADD-ADD#21,ADD-ADD,move-left :effect[9] 新增 → (move-dir-up ?from ?to),train/problem8.pddl,反例,改寫成規劃題目（Lin 2025）
+ADD-ADD#21,ADD-ADD,move-left :effect[9] 新增 → (move-dir-up ?from ?to),train/problem5.pddl,反例,改寫成規劃題目（Lin 2025）
+ADD-ADD#11,ADD-ADD,move-down :effect[9] 新增 → (move-dir-up ?from ?to),train/problem8.pddl,反例,改寫成規劃題目（Lin 2025）
+ADD-ADD#11,ADD-ADD,move-down :effect[9] 新增 → (move-dir-up ?from ?to),train/problem5.pddl,反例,改寫成規劃題目（Lin 2025）
+ADD-ADD#29,ADD-ADD,move-left :effect[9] 新增 → (is-goal ?from),train/problem8.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#29,ADD-ADD,move-left :effect[9] 新增 → (is-goal ?from),train/problem5.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#29,ADD-ADD,move-left :effect[9] 新增 → (is-goal ?from),train/problem4.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#29,ADD-ADD,move-left :effect[9] 新增 → (is-goal ?from),train/problem0.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#29,ADD-ADD,move-left :effect[9] 新增 → (is-goal ?from),train/problem6.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#29,ADD-ADD,move-left :effect[9] 新增 → (is-goal ?from),train/problem9.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#13,ADD-ADD,move-down :effect[9] 新增 → (move-dir-down ?from ?to),train/problem8.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#13,ADD-ADD,move-down :effect[9] 新增 → (move-dir-down ?from ?to),train/problem5.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#13,ADD-ADD,move-down :effect[9] 新增 → (move-dir-down ?from ?to),train/problem4.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#13,ADD-ADD,move-down :effect[9] 新增 → (move-dir-down ?from ?to),train/problem0.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#13,ADD-ADD,move-down :effect[9] 新增 → (move-dir-down ?from ?to),train/problem6.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#13,ADD-ADD,move-down :effect[9] 新增 → (move-dir-down ?from ?to),train/problem9.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#8,ADD-ADD,move-up :effect[9] 新增 → (move-dir-right ?to ?from),train/problem8.pddl,反例,改寫成規劃題目（Lin 2025）
+ADD-ADD#8,ADD-ADD,move-up :effect[9] 新增 → (move-dir-right ?to ?from),train/problem5.pddl,反例,改寫成規劃題目（Lin 2025）
+ADD-ADD#15,ADD-ADD,move-down :effect[9] 新增 → (move-dir-left ?from ?to),train/problem8.pddl,反例,改寫成規劃題目（Lin 2025）
+ADD-ADD#15,ADD-ADD,move-down :effect[9] 新增 → (move-dir-left ?from ?to),train/problem5.pddl,反例,改寫成規劃題目（Lin 2025）
+DEL-DEL#15,DEL-DEL,move-left :effect[7] (not (oriented-right ?p)) → 刪除,train/problem8.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#15,DEL-DEL,move-left :effect[7] (not (oriented-right ?p)) → 刪除,train/problem5.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#15,DEL-DEL,move-left :effect[7] (not (oriented-right ?p)) → 刪除,train/problem4.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#15,DEL-DEL,move-left :effect[7] (not (oriented-right ?p)) → 刪除,train/problem0.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#15,DEL-DEL,move-left :effect[7] (not (oriented-right ?p)) → 刪除,train/problem6.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#15,DEL-DEL,move-left :effect[7] (not (oriented-right ?p)) → 刪除,train/problem9.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#18,DEL-DEL,move-right :effect[5] (not (oriented-down ?p)) → 刪除,train/problem8.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#18,DEL-DEL,move-right :effect[5] (not (oriented-down ?p)) → 刪除,train/problem5.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#18,DEL-DEL,move-right :effect[5] (not (oriented-down ?p)) → 刪除,train/problem4.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#18,DEL-DEL,move-right :effect[5] (not (oriented-down ?p)) → 刪除,train/problem0.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#18,DEL-DEL,move-right :effect[5] (not (oriented-down ?p)) → 刪除,train/problem6.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#18,DEL-DEL,move-right :effect[5] (not (oriented-down ?p)) → 刪除,train/problem9.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#2,DEL-DEL,move-up :effect[2] (not (clear ?to)) → 刪除,train/problem8.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#2,DEL-DEL,move-up :effect[2] (not (clear ?to)) → 刪除,train/problem5.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#2,DEL-DEL,move-up :effect[2] (not (clear ?to)) → 刪除,train/problem4.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#2,DEL-DEL,move-up :effect[2] (not (clear ?to)) → 刪除,train/problem0.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#2,DEL-DEL,move-up :effect[2] (not (clear ?to)) → 刪除,train/problem6.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#2,DEL-DEL,move-up :effect[2] (not (clear ?to)) → 刪除,train/problem9.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#14,DEL-DEL,move-left :effect[6] (not (oriented-up ?p)) → 刪除,train/problem8.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#14,DEL-DEL,move-left :effect[6] (not (oriented-up ?p)) → 刪除,train/problem5.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#14,DEL-DEL,move-left :effect[6] (not (oriented-up ?p)) → 刪除,train/problem4.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#14,DEL-DEL,move-left :effect[6] (not (oriented-up ?p)) → 刪除,train/problem0.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#14,DEL-DEL,move-left :effect[6] (not (oriented-up ?p)) → 刪除,train/problem6.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#14,DEL-DEL,move-left :effect[6] (not (oriented-up ?p)) → 刪除,train/problem9.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#1,DEL-DEL,move-up :effect[1] (not (at ?p ?from)) → 刪除,train/problem8.pddl,反例,改寫成規劃題目（Lin 2025）
+DEL-DEL#1,DEL-DEL,move-up :effect[1] (not (at ?p ?from)) → 刪除,train/problem5.pddl,反例,改寫成規劃題目（Lin 2025）
+DEL-DEL#6,DEL-DEL,move-down :effect[1] (not (at ?p ?from)) → 刪除,train/problem8.pddl,反例,改寫成規劃題目（Lin 2025）
+DEL-DEL#6,DEL-DEL,move-down :effect[1] (not (at ?p ?from)) → 刪除,train/problem5.pddl,反例,改寫成規劃題目（Lin 2025）
+DEL-DEL#13,DEL-DEL,move-left :effect[5] (not (oriented-down ?p)) → 刪除,train/problem8.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#13,DEL-DEL,move-left :effect[5] (not (oriented-down ?p)) → 刪除,train/problem5.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#13,DEL-DEL,move-left :effect[5] (not (oriented-down ?p)) → 刪除,train/problem4.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#13,DEL-DEL,move-left :effect[5] (not (oriented-down ?p)) → 刪除,train/problem0.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#13,DEL-DEL,move-left :effect[5] (not (oriented-down ?p)) → 刪除,train/problem6.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#13,DEL-DEL,move-left :effect[5] (not (oriented-down ?p)) → 刪除,train/problem9.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#11,DEL-DEL,move-left :effect[1] (not (at ?p ?from)) → 刪除,train/problem8.pddl,反例,改寫成規劃題目（Lin 2025）
+DEL-DEL#11,DEL-DEL,move-left :effect[1] (not (at ?p ?from)) → 刪除,train/problem5.pddl,反例,改寫成規劃題目（Lin 2025）
+DEL-DEL#5,DEL-DEL,move-up :effect[7] (not (oriented-right ?p)) → 刪除,train/problem8.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#5,DEL-DEL,move-up :effect[7] (not (oriented-right ?p)) → 刪除,train/problem5.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#5,DEL-DEL,move-up :effect[7] (not (oriented-right ?p)) → 刪除,train/problem4.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#5,DEL-DEL,move-up :effect[7] (not (oriented-right ?p)) → 刪除,train/problem0.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#5,DEL-DEL,move-up :effect[7] (not (oriented-right ?p)) → 刪除,train/problem6.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#5,DEL-DEL,move-up :effect[7] (not (oriented-right ?p)) → 刪除,train/problem9.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#8,DEL-DEL,move-down :effect[5] (not (oriented-up ?p)) → 刪除,train/problem8.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#8,DEL-DEL,move-down :effect[5] (not (oriented-up ?p)) → 刪除,train/problem5.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#8,DEL-DEL,move-down :effect[5] (not (oriented-up ?p)) → 刪除,train/problem4.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#8,DEL-DEL,move-down :effect[5] (not (oriented-up ?p)) → 刪除,train/problem0.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#8,DEL-DEL,move-down :effect[5] (not (oriented-up ?p)) → 刪除,train/problem6.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#8,DEL-DEL,move-down :effect[5] (not (oriented-up ?p)) → 刪除,train/problem9.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#7,DEL-DEL,move-down :effect[2] (not (clear ?to)) → 刪除,train/problem8.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#7,DEL-DEL,move-down :effect[2] (not (clear ?to)) → 刪除,train/problem5.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#7,DEL-DEL,move-down :effect[2] (not (clear ?to)) → 刪除,train/problem4.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#7,DEL-DEL,move-down :effect[2] (not (clear ?to)) → 刪除,train/problem0.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#7,DEL-DEL,move-down :effect[2] (not (clear ?to)) → 刪除,train/problem6.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#7,DEL-DEL,move-down :effect[2] (not (clear ?to)) → 刪除,train/problem9.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#9,DEL-DEL,move-down :effect[6] (not (oriented-left ?p)) → 刪除,train/problem8.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#9,DEL-DEL,move-down :effect[6] (not (oriented-left ?p)) → 刪除,train/problem5.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#9,DEL-DEL,move-down :effect[6] (not (oriented-left ?p)) → 刪除,train/problem4.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#9,DEL-DEL,move-down :effect[6] (not (oriented-left ?p)) → 刪除,train/problem0.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#9,DEL-DEL,move-down :effect[6] (not (oriented-left ?p)) → 刪除,train/problem6.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#9,DEL-DEL,move-down :effect[6] (not (oriented-left ?p)) → 刪除,train/problem9.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#12,DEL-DEL,move-left :effect[2] (not (clear ?to)) → 刪除,train/problem8.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#12,DEL-DEL,move-left :effect[2] (not (clear ?to)) → 刪除,train/problem5.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#12,DEL-DEL,move-left :effect[2] (not (clear ?to)) → 刪除,train/problem4.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#12,DEL-DEL,move-left :effect[2] (not (clear ?to)) → 刪除,train/problem0.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#12,DEL-DEL,move-left :effect[2] (not (clear ?to)) → 刪除,train/problem6.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#12,DEL-DEL,move-left :effect[2] (not (clear ?to)) → 刪除,train/problem9.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#3,DEL-DEL,move-up :effect[5] (not (oriented-down ?p)) → 刪除,train/problem8.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#3,DEL-DEL,move-up :effect[5] (not (oriented-down ?p)) → 刪除,train/problem5.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#3,DEL-DEL,move-up :effect[5] (not (oriented-down ?p)) → 刪除,train/problem4.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#3,DEL-DEL,move-up :effect[5] (not (oriented-down ?p)) → 刪除,train/problem0.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#3,DEL-DEL,move-up :effect[5] (not (oriented-down ?p)) → 刪除,train/problem6.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#3,DEL-DEL,move-up :effect[5] (not (oriented-down ?p)) → 刪除,train/problem9.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#10,DEL-DEL,move-down :effect[7] (not (oriented-right ?p)) → 刪除,train/problem8.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#10,DEL-DEL,move-down :effect[7] (not (oriented-right ?p)) → 刪除,train/problem5.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#10,DEL-DEL,move-down :effect[7] (not (oriented-right ?p)) → 刪除,train/problem4.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#10,DEL-DEL,move-down :effect[7] (not (oriented-right ?p)) → 刪除,train/problem0.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#10,DEL-DEL,move-down :effect[7] (not (oriented-right ?p)) → 刪除,train/problem6.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#10,DEL-DEL,move-down :effect[7] (not (oriented-right ?p)) → 刪除,train/problem9.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#4,DEL-DEL,move-up :effect[6] (not (oriented-left ?p)) → 刪除,train/problem8.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#4,DEL-DEL,move-up :effect[6] (not (oriented-left ?p)) → 刪除,train/problem5.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#4,DEL-DEL,move-up :effect[6] (not (oriented-left ?p)) → 刪除,train/problem4.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#4,DEL-DEL,move-up :effect[6] (not (oriented-left ?p)) → 刪除,train/problem0.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#4,DEL-DEL,move-up :effect[6] (not (oriented-left ?p)) → 刪除,train/problem6.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#4,DEL-DEL,move-up :effect[6] (not (oriented-left ?p)) → 刪除,train/problem9.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#19,DEL-DEL,move-right :effect[6] (not (oriented-left ?p)) → 刪除,train/problem8.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#19,DEL-DEL,move-right :effect[6] (not (oriented-left ?p)) → 刪除,train/problem5.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#19,DEL-DEL,move-right :effect[6] (not (oriented-left ?p)) → 刪除,train/problem4.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#19,DEL-DEL,move-right :effect[6] (not (oriented-left ?p)) → 刪除,train/problem0.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#19,DEL-DEL,move-right :effect[6] (not (oriented-left ?p)) → 刪除,train/problem6.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#19,DEL-DEL,move-right :effect[6] (not (oriented-left ?p)) → 刪除,train/problem9.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#16,DEL-DEL,move-right :effect[1] (not (at ?p ?from)) → 刪除,train/problem8.pddl,反例,改寫成規劃題目（Lin 2025）
+DEL-DEL#16,DEL-DEL,move-right :effect[1] (not (at ?p ?from)) → 刪除,train/problem5.pddl,反例,改寫成規劃題目（Lin 2025）
+DEL-DEL#20,DEL-DEL,move-right :effect[7] (not (oriented-up ?p)) → 刪除,train/problem8.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#20,DEL-DEL,move-right :effect[7] (not (oriented-up ?p)) → 刪除,train/problem5.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#20,DEL-DEL,move-right :effect[7] (not (oriented-up ?p)) → 刪除,train/problem4.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#20,DEL-DEL,move-right :effect[7] (not (oriented-up ?p)) → 刪除,train/problem0.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#20,DEL-DEL,move-right :effect[7] (not (oriented-up ?p)) → 刪除,train/problem6.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#20,DEL-DEL,move-right :effect[7] (not (oriented-up ?p)) → 刪除,train/problem9.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#17,DEL-DEL,move-right :effect[2] (not (clear ?to)) → 刪除,train/problem8.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#17,DEL-DEL,move-right :effect[2] (not (clear ?to)) → 刪除,train/problem5.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#17,DEL-DEL,move-right :effect[2] (not (clear ?to)) → 刪除,train/problem4.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#17,DEL-DEL,move-right :effect[2] (not (clear ?to)) → 刪除,train/problem0.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#17,DEL-DEL,move-right :effect[2] (not (clear ?to)) → 刪除,train/problem6.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#17,DEL-DEL,move-right :effect[2] (not (clear ?to)) → 刪除,train/problem9.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,

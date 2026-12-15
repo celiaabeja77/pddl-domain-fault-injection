@@ -1,0 +1,11 @@
+--- reference/domain.pddl
++++ TB-17/domain.pddl
+@@ -81,7 +81,7 @@
+    :parameters (?r - robot ?x - xc ?cy - yc ?dy - yc)
+    :precondition (and (not (parked ?r))
+                       (not-pushing ?r)
+-                      (above ?dy ?cy)
++                      (above ?dy ?dy)
+                       (base-pos ?r ?x ?cy)
+                       (not (base-obstacle ?x ?dy)))
+    :effect       (and (not (base-pos ?r ?x ?cy)) (base-pos ?r ?x ?dy)

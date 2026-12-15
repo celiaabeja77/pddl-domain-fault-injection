@@ -1,0 +1,11 @@
+--- reference/domain.pddl
++++ TB-N07/domain.pddl
+@@ -320,7 +320,7 @@
+    :effect       (and (not (object-pos ?o ?gxabs ?oy))
+                       (not (gripper-obstacle ?gxabs ?oy))
+                       (not (gripper-empty ?r))
+-                      (holding ?r ?o))
++                      (holding ?r ?o) (object-goal ?o ?basex ?basey))
+    )
+ 
+   (:action get-from-cart

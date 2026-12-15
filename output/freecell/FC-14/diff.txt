@@ -1,0 +1,11 @@
+--- reference/domain.pddl
++++ FC-14/domain.pddl
+@@ -125,7 +125,7 @@
+ 			(colspace ?ncols)
+ 			(not (bottomcol ?card))
+ 			(not (clear ?newcard))
+-			(not (colspace ?cols))))
++			(not (colspace ?cols)) (not (canstack ?card ?newcard))))
+ 
+ ;; Send a card to a freecell. Two versions dependent on whether or not
+ ;; we generate a new stack.

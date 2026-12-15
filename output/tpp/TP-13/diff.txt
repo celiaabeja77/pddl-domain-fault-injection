@@ -1,0 +1,11 @@
+--- reference/domain.pddl
++++ TP-13/domain.pddl
+@@ -18,7 +18,7 @@
+ (:action drive
+  :parameters (?t - truck ?from ?to - place)
+  :precondition (and (at ?t ?from) (connected ?from ?to))
+- :effect (and (not (at ?t ?from)) (at ?t ?to)))
++ :effect (and (not (at ?t ?from)) (at ?t ?to) (not (connected ?from ?to))))
+ 
+ 
+ ; ### LOAD ###

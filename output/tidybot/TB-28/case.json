@@ -1,0 +1,69 @@
+{
+ "case": "TB-28",
+ "mutation": {
+  "mutant_id": "REP-PRED#18",
+  "operator": "REP-PRED",
+  "operator_name": "換 predicate",
+  "direction": "兩者皆可能",
+  "group": "main",
+  "note": "",
+  "action": "base-left",
+  "section": "effect",
+  "index": 3,
+  "old": "(not (base-obstacle ?cx ?y))",
+  "new": "(not (gripper-obstacle ?cx ?y))",
+  "description": "base-left :effect[3] (not (base-obstacle ?cx ?y)) → (not (gripper-obstacle ?cx ?y))"
+ },
+ "uses_negative_precondition": false,
+ "reference_sha256": "cffdec9b94ef4e2e3eb1ca86fd26ccc436d2cee5c40604167ed3c4991f0fd7ad",
+ "mutant_sha256": "c70ec5184693eeed373d28d0a6aae7d80adddcbf8346c619f49518da68b8d098",
+ "all_reference_plans": {
+  "passed": 4,
+  "failed": 4,
+  "symptoms": {
+   "延後失敗": 4
+  }
+ },
+ "traces": [
+  {
+   "trace_id": "S1",
+   "plan_id": "test_p03",
+   "ok": true,
+   "plan_length": 47
+  },
+  {
+   "trace_id": "S2",
+   "plan_id": "test_p04",
+   "ok": true,
+   "plan_length": 24
+  },
+  {
+   "trace_id": "F1",
+   "plan_id": "test_p01",
+   "ok": false,
+   "plan_length": 91,
+   "symptom": "延後失敗",
+   "fail_step": 68,
+   "fail_where": "precondition",
+   "fail_action": "base-right",
+   "unmet": [
+    "not (base-obstacle x3 y7)"
+   ],
+   "steps_after_mutated_action": 12
+  },
+  {
+   "trace_id": "F2",
+   "plan_id": "test_p02",
+   "ok": false,
+   "plan_length": 74,
+   "symptom": "延後失敗",
+   "fail_step": 41,
+   "fail_where": "precondition",
+   "fail_action": "base-right",
+   "unmet": [
+    "not (base-obstacle x5 y4)"
+   ],
+   "steps_after_mutated_action": 13
+  }
+ ]
+}

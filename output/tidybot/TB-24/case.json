@@ -1,0 +1,67 @@
+{
+ "case": "TB-24",
+ "mutation": {
+  "mutant_id": "NEG#263",
+  "operator": "NEG",
+  "operator_name": "條件改成否定",
+  "direction": "兩者皆可能",
+  "group": "main",
+  "note": "",
+  "action": "put-left",
+  "section": "precondition",
+  "index": 8,
+  "old": "(not (gripper-obstacle ?ox ?gyabs))",
+  "new": "(gripper-obstacle ?ox ?gyabs)",
+  "description": "put-left :precondition[8] (not (gripper-obstacle ?ox ?gyabs)) → (gripper-obstacle ?ox ?gyabs)"
+ },
+ "uses_negative_precondition": false,
+ "reference_sha256": "cffdec9b94ef4e2e3eb1ca86fd26ccc436d2cee5c40604167ed3c4991f0fd7ad",
+ "mutant_sha256": "2e780c0ccd844a05961b20e178570abd0e81c43a695d3297e867331af67e0e8a",
+ "all_reference_plans": {
+  "passed": 3,
+  "failed": 5,
+  "symptoms": {
+   "當場失敗": 5
+  }
+ },
+ "traces": [
+  {
+   "trace_id": "S1",
+   "plan_id": "test_p05",
+   "ok": true,
+   "plan_length": 64
+  },
+  {
+   "trace_id": "S2",
+   "plan_id": "test_p07",
+   "ok": true,
+   "plan_length": 49
+  },
+  {
+   "trace_id": "F1",
+   "plan_id": "test_p01",
+   "ok": false,
+   "plan_length": 91,
+   "symptom": "當場失敗",
+   "fail_step": 26,
+   "fail_where": "precondition",
+   "fail_action": "put-left",
+   "unmet": [
+    "(gripper-obstacle x3 y1)"
+   ]
+  },
+  {
+   "trace_id": "F2",
+   "plan_id": "test_p02",
+   "ok": false,
+   "plan_length": 74,
+   "symptom": "當場失敗",
+   "fail_step": 17,
+   "fail_where": "precondition",
+   "fail_action": "put-left",
+   "unmet": [
+    "(gripper-obstacle x4 y4)"
+   ]
+  }
+ ]
+}

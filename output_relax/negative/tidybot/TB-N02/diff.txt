@@ -1,0 +1,10 @@
+--- reference/domain.pddl
++++ TB-N02/domain.pddl
+@@ -173,7 +173,6 @@
+                       (base-pos ?r ?basex ?basey)
+                       (gripper-rel ?r ?cgxrel ?gyrel)
+                       (leftof-rel ?cgxrel ?dgxrel)
+-                      (sum-x ?basex ?cgxrel ?cgxabs)
+                       (sum-x ?basex ?dgxrel ?dgxabs)
+                       (sum-y ?basey ?gyrel  ?gyabs)
+                       (not (gripper-obstacle ?dgxabs ?gyabs)))

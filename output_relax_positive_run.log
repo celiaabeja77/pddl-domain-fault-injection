@@ -1,0 +1,53 @@
+錯誤種類（relax）：DEL-PRE、ADD-ADD、DEL-DEL
+
+===== maze =====
+步驟1 讀入：4 個動作、11 個 predicate、41 條參考計畫
+步驟2～5 列出 72 個變異體，其中合格 0 個
+步驟6～7 選出 0 個案例，寫到 output_relax\positive\maze
+
+===== rovers =====
+步驟1 讀入：9 個動作、25 個 predicate、38 條參考計畫
+步驟2～5 列出 235 個變異體，其中合格 0 個
+步驟6～7 選出 0 個案例，寫到 output_relax\positive\rovers
+
+===== driverlog =====
+步驟1 讀入：6 個動作、10 個 predicate、20 條參考計畫
+步驟2～5 列出 331 個變異體，其中合格 0 個
+步驟6～7 選出 0 個案例，寫到 output_relax\positive\driverlog
+
+===== freecell =====
+步驟1 讀入：10 個動作、11 個 predicate、73 條參考計畫
+步驟2～5 列出 1369 個變異體，其中合格 0 個
+步驟6～7 選出 0 個案例，寫到 output_relax\positive\freecell
+
+===== tidybot =====
+步驟1 讀入：30 個動作、24 個 predicate、8 條參考計畫
+步驟2～5 列出 1318 個變異體，其中合格 98 個
+步驟6～7 選出 30 個案例，寫到 output_relax\positive\tidybot
+
+===== barman =====
+步驟1 讀入：12 個動作、15 個 predicate、19 條參考計畫
+步驟2～5 列出 182 個變異體，其中合格 0 個
+步驟6～7 選出 0 個案例，寫到 output_relax\positive\barman
+
+===== tpp =====
+步驟1 讀入：4 個動作、7 個 predicate、30 條參考計畫
+步驟2～5 列出 93 個變異體，其中合格 0 個
+步驟6～7 選出 0 個案例，寫到 output_relax\positive\tpp
+
+===== miconic =====
+步驟1 讀入：4 個動作、8 個 predicate、150 條參考計畫
+步驟2～5 列出 77 個變異體，其中合格 0 個
+步驟6～7 選出 0 個案例，寫到 output_relax\positive\miconic
+
+===== hiking =====
+步驟1 讀入：2 個動作、6 個 predicate、11 條參考計畫
+步驟2～5 列出 30 個變異體，其中合格 1 個
+步驟6～7 選出 1 個案例，寫到 output_relax\positive\hiking
+
+===== childsnack =====
+步驟1 讀入：6 個動作、13 個 predicate、6 條參考計畫
+步驟2～5 列出 51 個變異體，其中合格 0 個
+步驟6～7 選出 0 個案例，寫到 output_relax\positive\childsnack
+
+完成。總表：output_relax\positive\CASES.md；統計：output_relax\positive\summary.md

@@ -1,0 +1,11 @@
+--- reference/domain.pddl
++++ FC-19/domain.pddl
+@@ -136,7 +136,7 @@
+ 			  (clear ?card) 
+ 			  (on ?card ?oldcard)
+ 			  (cellspace ?cells)
+-			  (successor ?cells ?ncells))
++			  (successor ?cells ?oldcard))
+ 	   :effect (and
+ 		    (incell ?card) 
+ 		    (clear ?oldcard)

@@ -1,0 +1,11 @@
+--- reference/domain.pddl
++++ FC-12/domain.pddl
+@@ -254,7 +254,7 @@
+ 		      (on ?card ?newcard)
+ 		      (not (incell ?card))
+ 		      (not (cellspace ?cells))
+-		      (not (clear ?newcard))))
++		      (not (clear ?newcard)) (not (canstack ?card ?newcard))))
+ 
+ (:action newcolfromfreecell
+ 	 :parameters (?card ?cols ?ncols ?cells ?ncells)

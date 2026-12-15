@@ -1,0 +1,67 @@
+{
+ "case": "TB-29",
+ "mutation": {
+  "mutant_id": "REP-PRED#125",
+  "operator": "REP-PRED",
+  "operator_name": "換 predicate",
+  "direction": "兩者皆可能",
+  "group": "main",
+  "note": "",
+  "action": "gripper-down",
+  "section": "precondition",
+  "index": 8,
+  "old": "(not (gripper-obstacle ?gxabs ?dgyabs))",
+  "new": "(not (base-obstacle ?gxabs ?dgyabs))",
+  "description": "gripper-down :precondition[8] (not (gripper-obstacle ?gxabs ?dgyabs)) → (not (base-obstacle ?gxabs ?dgyabs))"
+ },
+ "uses_negative_precondition": true,
+ "reference_sha256": "cffdec9b94ef4e2e3eb1ca86fd26ccc436d2cee5c40604167ed3c4991f0fd7ad",
+ "mutant_sha256": "10b1bd1619fd41c67f38197cab3d9c9dfb88fc64b85c5d917591eddf6ce60ae2",
+ "all_reference_plans": {
+  "passed": 2,
+  "failed": 6,
+  "symptoms": {
+   "當場失敗": 6
+  }
+ },
+ "traces": [
+  {
+   "trace_id": "S1",
+   "plan_id": "test_p02",
+   "ok": true,
+   "plan_length": 74
+  },
+  {
+   "trace_id": "S2",
+   "plan_id": "test_p04",
+   "ok": true,
+   "plan_length": 24
+  },
+  {
+   "trace_id": "F1",
+   "plan_id": "test_p01",
+   "ok": false,
+   "plan_length": 91,
+   "symptom": "當場失敗",
+   "fail_step": 12,
+   "fail_where": "precondition",
+   "fail_action": "gripper-down",
+   "unmet": [
+    "not (base-obstacle x2 y3)"
+   ]
+  },
+  {
+   "trace_id": "F2",
+   "plan_id": "test_p03",
+   "ok": false,
+   "plan_length": 47,
+   "symptom": "當場失敗",
+   "fail_step": 27,
+   "fail_where": "precondition",
+   "fail_action": "gripper-down",
+   "unmet": [
+    "not (base-obstacle x3 y2)"
+   ]
+  }
+ ]
+}

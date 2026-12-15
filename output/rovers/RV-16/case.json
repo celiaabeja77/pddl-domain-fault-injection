@@ -1,0 +1,67 @@
+{
+ "case": "RV-16",
+ "mutation": {
+  "mutant_id": "REP-PARAM#21",
+  "operator": "REP-PARAM",
+  "operator_name": "換參數",
+  "direction": "兩者皆可能",
+  "group": "main",
+  "note": "換一個",
+  "action": "communicate_soil_data",
+  "section": "effect",
+  "index": 4,
+  "old": "(communicated_soil_data ?p)",
+  "new": "(communicated_soil_data ?x)",
+  "description": "communicate_soil_data :effect[4] (communicated_soil_data ?p) → (communicated_soil_data ?x)（換一個）"
+ },
+ "uses_negative_precondition": false,
+ "reference_sha256": "f24c89663c1ac203b7f66767fa02df0a4a37e70b7e801a09fb24ba77a844fcd9",
+ "mutant_sha256": "97fa4a2912aa99faea9266c0bd6d3999f765bdd8b4c467188504fe4d76fff2a6",
+ "all_reference_plans": {
+  "passed": 6,
+  "failed": 32,
+  "symptoms": {
+   "終點失敗": 32
+  }
+ },
+ "traces": [
+  {
+   "trace_id": "S1",
+   "plan_id": "test_p01",
+   "ok": true,
+   "plan_length": 10
+  },
+  {
+   "trace_id": "S2",
+   "plan_id": "test_p02",
+   "ok": true,
+   "plan_length": 8
+  },
+  {
+   "trace_id": "F1",
+   "plan_id": "test_p05",
+   "ok": false,
+   "plan_length": 22,
+   "symptom": "終點失敗",
+   "fail_step": 23,
+   "fail_where": "goal",
+   "fail_action": null,
+   "unmet": [
+    "(communicated_soil_data waypoint1)"
+   ]
+  },
+  {
+   "trace_id": "F2",
+   "plan_id": "test_p06",
+   "ok": false,
+   "plan_length": 37,
+   "symptom": "終點失敗",
+   "fail_step": 38,
+   "fail_where": "goal",
+   "fail_action": null,
+   "unmet": [
+    "(communicated_soil_data waypoint1)"
+   ]
+  }
+ ]
+}

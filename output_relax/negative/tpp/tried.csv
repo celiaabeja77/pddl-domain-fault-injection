@@ -1,0 +1,75 @@
+﻿mutant_id,operator,change,problem,result,method
+DEL-PRE#5,DEL-PRE,load :precondition[3] (ready-to-load ?g ?m ?l2) → 刪除,test/p01.pddl,反例,直接規劃
+DEL-PRE#5,DEL-PRE,load :precondition[3] (ready-to-load ?g ?m ?l2) → 刪除,test/p02.pddl,反例,直接規劃
+DEL-PRE#3,DEL-PRE,load :precondition[1] (at ?t ?m) → 刪除,test/p01.pddl,反例,直接規劃
+DEL-PRE#3,DEL-PRE,load :precondition[1] (at ?t ?m) → 刪除,test/p02.pddl,反例,直接規劃
+DEL-PRE#8,DEL-PRE,unload :precondition[1] (at ?t ?d) → 刪除,test/p01.pddl,反例,直接規劃
+DEL-PRE#8,DEL-PRE,unload :precondition[1] (at ?t ?d) → 刪除,test/p02.pddl,反例,直接規劃
+DEL-PRE#6,DEL-PRE,load :precondition[4] (next ?l2 ?l1) → 刪除,test/p01.pddl,反例,直接規劃
+DEL-PRE#6,DEL-PRE,load :precondition[4] (next ?l2 ?l1) → 刪除,test/p02.pddl,反例,直接規劃
+DEL-PRE#15,DEL-PRE,buy :precondition[3] (ready-to-load ?g ?m ?l3) → 刪除,test/p01.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-PRE#15,DEL-PRE,buy :precondition[3] (ready-to-load ?g ?m ?l3) → 刪除,test/p02.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-PRE#15,DEL-PRE,buy :precondition[3] (ready-to-load ?g ?m ?l3) → 刪除,test/p03.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-PRE#15,DEL-PRE,buy :precondition[3] (ready-to-load ?g ?m ?l3) → 刪除,test/p04.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-PRE#15,DEL-PRE,buy :precondition[3] (ready-to-load ?g ?m ?l3) → 刪除,test/p05.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-PRE#15,DEL-PRE,buy :precondition[3] (ready-to-load ?g ?m ?l3) → 刪除,test/p06.pddl,反例,直接規劃
+DEL-PRE#14,DEL-PRE,buy :precondition[2] (on-sale ?g ?m ?l2) → 刪除,test/p01.pddl,反例,改寫成規劃題目（Lin 2025）
+DEL-PRE#14,DEL-PRE,buy :precondition[2] (on-sale ?g ?m ?l2) → 刪除,test/p02.pddl,反例,改寫成規劃題目（Lin 2025）
+ADD-ADD#57,ADD-ADD,buy :effect[5] 新增 → (next ?l1 ?l2),test/p01.pddl,反例,直接規劃
+ADD-ADD#57,ADD-ADD,buy :effect[5] 新增 → (next ?l1 ?l2),test/p02.pddl,反例,直接規劃
+ADD-ADD#68,ADD-ADD,buy :effect[5] 新增 → (next ?l4 ?l3),test/p01.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#68,ADD-ADD,buy :effect[5] 新增 → (next ?l4 ?l3),test/p02.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#68,ADD-ADD,buy :effect[5] 新增 → (next ?l4 ?l3),test/p03.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#68,ADD-ADD,buy :effect[5] 新增 → (next ?l4 ?l3),test/p04.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#68,ADD-ADD,buy :effect[5] 新增 → (next ?l4 ?l3),test/p05.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#68,ADD-ADD,buy :effect[5] 新增 → (next ?l4 ?l3),test/p06.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#8,ADD-ADD,load :effect[5] 新增 → (stored ?g ?l2),test/p01.pddl,反例,直接規劃
+ADD-ADD#8,ADD-ADD,load :effect[5] 新增 → (stored ?g ?l2),test/p02.pddl,反例,直接規劃
+ADD-ADD#28,ADD-ADD,unload :effect[5] 新增 → (loaded ?g ?t ?l3),test/p01.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#28,ADD-ADD,unload :effect[5] 新增 → (loaded ?g ?t ?l3),test/p02.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#28,ADD-ADD,unload :effect[5] 新增 → (loaded ?g ?t ?l3),test/p03.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#28,ADD-ADD,unload :effect[5] 新增 → (loaded ?g ?t ?l3),test/p04.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#28,ADD-ADD,unload :effect[5] 新增 → (loaded ?g ?t ?l3),test/p05.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#28,ADD-ADD,unload :effect[5] 新增 → (loaded ?g ?t ?l3),test/p06.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#67,ADD-ADD,buy :effect[5] 新增 → (next ?l4 ?l2),test/p01.pddl,反例,改寫成規劃題目（Lin 2025）
+ADD-ADD#67,ADD-ADD,buy :effect[5] 新增 → (next ?l4 ?l2),test/p02.pddl,反例,改寫成規劃題目（Lin 2025）
+ADD-ADD#40,ADD-ADD,unload :effect[5] 新增 → (next ?l3 ?l4),test/p01.pddl,反例,改寫成規劃題目（Lin 2025）
+ADD-ADD#40,ADD-ADD,unload :effect[5] 新增 → (next ?l3 ?l4),test/p02.pddl,反例,直接規劃
+ADD-ADD#60,ADD-ADD,buy :effect[5] 新增 → (next ?l2 ?l1),test/p01.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#60,ADD-ADD,buy :effect[5] 新增 → (next ?l2 ?l1),test/p02.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#60,ADD-ADD,buy :effect[5] 新增 → (next ?l2 ?l1),test/p03.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#60,ADD-ADD,buy :effect[5] 新增 → (next ?l2 ?l1),test/p04.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#60,ADD-ADD,buy :effect[5] 新增 → (next ?l2 ?l1),test/p05.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#60,ADD-ADD,buy :effect[5] 新增 → (next ?l2 ?l1),test/p06.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#6,ADD-ADD,load :effect[5] 新增 → (ready-to-load ?g ?m ?l4),test/p01.pddl,反例,改寫成規劃題目（Lin 2025）
+ADD-ADD#6,ADD-ADD,load :effect[5] 新增 → (ready-to-load ?g ?m ?l4),test/p02.pddl,反例,改寫成規劃題目（Lin 2025）
+DEL-DEL#1,DEL-DEL,drive :effect[1] (not (at ?t ?from)) → 刪除,test/p01.pddl,反例,直接規劃
+DEL-DEL#1,DEL-DEL,drive :effect[1] (not (at ?t ?from)) → 刪除,test/p02.pddl,反例,直接規劃
+DEL-DEL#7,DEL-DEL,buy :effect[4] (not (ready-to-load ?g ?m ?l3)) → 刪除,test/p01.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#7,DEL-DEL,buy :effect[4] (not (ready-to-load ?g ?m ?l3)) → 刪除,test/p02.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#7,DEL-DEL,buy :effect[4] (not (ready-to-load ?g ?m ?l3)) → 刪除,test/p03.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#7,DEL-DEL,buy :effect[4] (not (ready-to-load ?g ?m ?l3)) → 刪除,test/p04.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#7,DEL-DEL,buy :effect[4] (not (ready-to-load ?g ?m ?l3)) → 刪除,test/p05.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#7,DEL-DEL,buy :effect[4] (not (ready-to-load ?g ?m ?l3)) → 刪除,test/p06.pddl,反例,改寫成規劃題目（Lin 2025）
+DEL-DEL#3,DEL-DEL,load :effect[4] (not (ready-to-load ?g ?m ?l2)) → 刪除,test/p01.pddl,反例,改寫成規劃題目（Lin 2025）
+DEL-DEL#3,DEL-DEL,load :effect[4] (not (ready-to-load ?g ?m ?l2)) → 刪除,test/p02.pddl,反例,改寫成規劃題目（Lin 2025）
+DEL-DEL#2,DEL-DEL,load :effect[2] (not (loaded ?g ?t ?l3)) → 刪除,test/p01.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#2,DEL-DEL,load :effect[2] (not (loaded ?g ?t ?l3)) → 刪除,test/p02.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#2,DEL-DEL,load :effect[2] (not (loaded ?g ?t ?l3)) → 刪除,test/p03.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#2,DEL-DEL,load :effect[2] (not (loaded ?g ?t ?l3)) → 刪除,test/p04.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#2,DEL-DEL,load :effect[2] (not (loaded ?g ?t ?l3)) → 刪除,test/p05.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#2,DEL-DEL,load :effect[2] (not (loaded ?g ?t ?l3)) → 刪除,test/p06.pddl,反例,改寫成規劃題目（Lin 2025）
+DEL-DEL#5,DEL-DEL,unload :effect[4] (not (stored ?g ?l3)) → 刪除,test/p01.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#5,DEL-DEL,unload :effect[4] (not (stored ?g ?l3)) → 刪除,test/p02.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#5,DEL-DEL,unload :effect[4] (not (stored ?g ?l3)) → 刪除,test/p03.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#5,DEL-DEL,unload :effect[4] (not (stored ?g ?l3)) → 刪除,test/p04.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#5,DEL-DEL,unload :effect[4] (not (stored ?g ?l3)) → 刪除,test/p05.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#5,DEL-DEL,unload :effect[4] (not (stored ?g ?l3)) → 刪除,test/p06.pddl,反例,改寫成規劃題目（Lin 2025）
+DEL-DEL#4,DEL-DEL,unload :effect[2] (not (loaded ?g ?t ?l2)) → 刪除,test/p01.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#4,DEL-DEL,unload :effect[2] (not (loaded ?g ?t ?l2)) → 刪除,test/p02.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#4,DEL-DEL,unload :effect[2] (not (loaded ?g ?t ?l2)) → 刪除,test/p03.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#4,DEL-DEL,unload :effect[2] (not (loaded ?g ?t ?l2)) → 刪除,test/p04.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#4,DEL-DEL,unload :effect[2] (not (loaded ?g ?t ?l2)) → 刪除,test/p05.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#4,DEL-DEL,unload :effect[2] (not (loaded ?g ?t ?l2)) → 刪除,test/p06.pddl,反例,直接規劃
+DEL-DEL#6,DEL-DEL,buy :effect[2] (not (on-sale ?g ?m ?l2)) → 刪除,test/p01.pddl,反例,改寫成規劃題目（Lin 2025）
+DEL-DEL#6,DEL-DEL,buy :effect[2] (not (on-sale ?g ?m ?l2)) → 刪除,test/p02.pddl,反例,改寫成規劃題目（Lin 2025）

@@ -1,0 +1,12 @@
+--- reference/domain.pddl
++++ CS-N02/domain.pddl
+@@ -93,8 +93,7 @@
+ 	:parameters (?s - sandwich ?c - child ?t - tray ?p - place)
+ 	:precondition (and (not_allergic_gluten ?c)
+ 	                   (waiting ?c ?p)
+-			   (ontray ?s ?t)
+-			   (at ?t ?p))
++			   (ontray ?s ?t))
+ 	:effect (and (not (ontray ?s ?t))
+ 		     (served ?c)))
+ 

@@ -1,0 +1,49 @@
+{
+ "case": "CS-N08",
+ "mutation": {
+  "mutant_id": "ADD-ADD#15",
+  "operator": "ADD-ADD",
+  "operator_name": "多加新增效果",
+  "direction": "變寬鬆",
+  "group": "relax",
+  "note": "",
+  "action": "serve_sandwich",
+  "section": "effect",
+  "index": 3,
+  "old": null,
+  "new": "(at_kitchen_sandwich ?s)",
+  "description": "serve_sandwich :effect[3] 新增 → (at_kitchen_sandwich ?s)"
+ },
+ "traces": [
+  {
+   "trace_id": "N1",
+   "problem": "test/child-snack_pfile05.pddl",
+   "method": "直接規劃",
+   "plan_length": 46,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 6,
+    "fail_action": "put_on_tray",
+    "unmet": [
+     "(at_kitchen_sandwich sandw9)"
+    ]
+   }
+  },
+  {
+   "trace_id": "N2",
+   "problem": "test/child-snack_pfile05-2.pddl",
+   "method": "直接規劃",
+   "plan_length": 47,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 5,
+    "fail_action": "put_on_tray",
+    "unmet": [
+     "(at_kitchen_sandwich sandw9)"
+    ]
+   }
+  }
+ ]
+}

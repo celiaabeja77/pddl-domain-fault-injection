@@ -1,0 +1,11 @@
+--- reference/domain.pddl
++++ FC-N07/domain.pddl
+@@ -176,7 +176,7 @@
+ 		  (clear ?oldcard)
+ 		  (colspace ?ncols)
+ 		  (not (on ?card ?oldcard))
+-		  (not (colspace ?cols))))
++		  (not (colspace ?cols)) (home ?oldcard)))
+ 
+ ;;Send a card home
+ 

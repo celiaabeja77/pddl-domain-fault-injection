@@ -1,0 +1,10 @@
+--- reference/domain.pddl
++++ HK-N02/domain.pddl
+@@ -14,7 +14,6 @@
+ (:action walk
+   :parameters (?from - loc ?to - loc)
+   :precondition (and
+-    (not (isHill ?to))
+     (at ?from)
+     (adjacent ?from ?to)
+     (not (isWater ?from)))

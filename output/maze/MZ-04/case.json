@@ -1,0 +1,67 @@
+{
+ "case": "MZ-04",
+ "mutation": {
+  "mutant_id": "ADD-PRE#27",
+  "operator": "ADD-PRE",
+  "operator_name": "多加前提",
+  "direction": "變嚴格",
+  "group": "main",
+  "note": "",
+  "action": "move-down",
+  "section": "precondition",
+  "index": 4,
+  "old": null,
+  "new": "(oriented-left ?p)",
+  "description": "move-down :precondition[4] 新增 → (oriented-left ?p)"
+ },
+ "uses_negative_precondition": false,
+ "reference_sha256": "053fd879c1f0f1e6bb429852b17cfd3e225f796b5656af2feb233e379e4e7400",
+ "mutant_sha256": "3e3af5c4d207d813bc3b97f090335c53be10d2b08db9a58846525f3ec9d493ad",
+ "all_reference_plans": {
+  "passed": 11,
+  "failed": 30,
+  "symptoms": {
+   "當場失敗": 30
+  }
+ },
+ "traces": [
+  {
+   "trace_id": "S1",
+   "plan_id": "train_problem0",
+   "ok": true,
+   "plan_length": 6
+  },
+  {
+   "trace_id": "S2",
+   "plan_id": "train_problem1",
+   "ok": true,
+   "plan_length": 10
+  },
+  {
+   "trace_id": "F1",
+   "plan_id": "train_problem2",
+   "ok": false,
+   "plan_length": 9,
+   "symptom": "當場失敗",
+   "fail_step": 5,
+   "fail_where": "precondition",
+   "fail_action": "move-down",
+   "unmet": [
+    "(oriented-left player-1)"
+   ]
+  },
+  {
+   "trace_id": "F2",
+   "plan_id": "train_problem4",
+   "ok": false,
+   "plan_length": 5,
+   "symptom": "當場失敗",
+   "fail_step": 5,
+   "fail_where": "precondition",
+   "fail_action": "move-down",
+   "unmet": [
+    "(oriented-left player-1)"
+   ]
+  }
+ ]
+}

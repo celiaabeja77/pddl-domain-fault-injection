@@ -1,0 +1,10 @@
+--- reference/domain.pddl
++++ TB-23/domain.pddl
+@@ -318,7 +318,6 @@
+                       (above ?gyabs ?oy)
+                       (not (object-done ?o)) (object-pos ?o ?gxabs ?oy))
+    :effect       (and (not (object-pos ?o ?gxabs ?oy))
+-                      (not (gripper-obstacle ?gxabs ?oy))
+                       (not (gripper-empty ?r))
+                       (holding ?r ?o))
+    )

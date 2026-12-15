@@ -1,0 +1,10 @@
+--- reference/domain.pddl
++++ MZ-08/domain.pddl
+@@ -72,7 +72,6 @@
+             :effect (and
+                     (not (at ?p ?from))
+                     (not (clear ?to))
+-                    (at ?p ?to)
+                     (clear ?from)
+                     (not (oriented-down ?p))
+                     (not (oriented-left ?p))

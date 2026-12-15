@@ -1,0 +1,11 @@
+--- reference/domain.pddl
++++ FC-05/domain.pddl
+@@ -234,7 +234,7 @@
+ 			(value ?homecard ?vhomecard)
+ 			(successor ?vcard ?vhomecard)
+ 			(cellspace ?cells)
+-			(successor ?ncells ?cells))
++			(successor ?ncells ?cells) (cellspace ?card))
+ 	 :effect (and
+ 		  (home ?card)
+ 		  (cellspace ?ncells)

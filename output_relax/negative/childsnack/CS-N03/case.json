@@ -1,0 +1,49 @@
+{
+ "case": "CS-N03",
+ "mutation": {
+  "mutant_id": "DEL-PRE#15",
+  "operator": "DEL-PRE",
+  "operator_name": "刪前提",
+  "direction": "變寬鬆",
+  "group": "relax",
+  "note": "",
+  "action": "serve_sandwich_no_gluten",
+  "section": "precondition",
+  "index": 5,
+  "old": "(at ?t ?p)",
+  "new": null,
+  "description": "serve_sandwich_no_gluten :precondition[5] (at ?t ?p) → 刪除"
+ },
+ "traces": [
+  {
+   "trace_id": "N1",
+   "problem": "test/child-snack_pfile05.pddl",
+   "method": "改寫成規劃題目（Lin 2025）",
+   "plan_length": 52,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 4,
+    "fail_action": "serve_sandwich_no_gluten",
+    "unmet": [
+     "(at tray1 table2)"
+    ]
+   }
+  },
+  {
+   "trace_id": "N2",
+   "problem": "test/child-snack_pfile05-2.pddl",
+   "method": "改寫成規劃題目（Lin 2025）",
+   "plan_length": 52,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 4,
+    "fail_action": "serve_sandwich_no_gluten",
+    "unmet": [
+     "(at tray1 table2)"
+    ]
+   }
+  }
+ ]
+}

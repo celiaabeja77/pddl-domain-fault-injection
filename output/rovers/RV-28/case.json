@@ -1,0 +1,67 @@
+{
+ "case": "RV-28",
+ "mutation": {
+  "mutant_id": "REP-PRED#14",
+  "operator": "REP-PRED",
+  "operator_name": "換 predicate",
+  "direction": "兩者皆可能",
+  "group": "main",
+  "note": "",
+  "action": "sample_soil",
+  "section": "precondition",
+  "index": 2,
+  "old": "(at_soil_sample ?p)",
+  "new": "(at_rock_sample ?p)",
+  "description": "sample_soil :precondition[2] (at_soil_sample ?p) → (at_rock_sample ?p)"
+ },
+ "uses_negative_precondition": false,
+ "reference_sha256": "f24c89663c1ac203b7f66767fa02df0a4a37e70b7e801a09fb24ba77a844fcd9",
+ "mutant_sha256": "1131b1a36879349e69699924ebfb8eec007d6dd3dad5603e84c4d3e827feb2da",
+ "all_reference_plans": {
+  "passed": 5,
+  "failed": 33,
+  "symptoms": {
+   "當場失敗": 33
+  }
+ },
+ "traces": [
+  {
+   "trace_id": "S1",
+   "plan_id": "test_p01",
+   "ok": true,
+   "plan_length": 10
+  },
+  {
+   "trace_id": "S2",
+   "plan_id": "test_p03",
+   "ok": true,
+   "plan_length": 12
+  },
+  {
+   "trace_id": "F1",
+   "plan_id": "test_p02",
+   "ok": false,
+   "plan_length": 8,
+   "symptom": "當場失敗",
+   "fail_step": 7,
+   "fail_where": "precondition",
+   "fail_action": "sample_soil",
+   "unmet": [
+    "(at_rock_sample waypoint0)"
+   ]
+  },
+  {
+   "trace_id": "F2",
+   "plan_id": "test_p05",
+   "ok": false,
+   "plan_length": 22,
+   "symptom": "當場失敗",
+   "fail_step": 10,
+   "fail_where": "precondition",
+   "fail_action": "sample_soil",
+   "unmet": [
+    "(at_rock_sample waypoint2)"
+   ]
+  }
+ ]
+}

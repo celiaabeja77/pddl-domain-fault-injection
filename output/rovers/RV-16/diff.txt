@@ -1,0 +1,11 @@
+--- reference/domain.pddl
++++ RV-16/domain.pddl
+@@ -94,7 +94,7 @@
+                    (visible ?x ?y)(available ?r)(channel_free ?l)
+             )
+  :effect (and (not (available ?r))(not (channel_free ?l))(channel_free ?l)
+-		(communicated_soil_data ?p)(available ?r)
++		(communicated_soil_data ?x)(available ?r)
+ 	)
+ )
+ 

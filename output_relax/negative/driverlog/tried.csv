@@ -1,0 +1,142 @@
+﻿mutant_id,operator,change,problem,result,method
+DEL-PRE#1,DEL-PRE,load-truck :precondition[1] (obj ?obj) → 刪除,test/p01.pddl,反例,改寫成規劃題目（Lin 2025）
+DEL-PRE#1,DEL-PRE,load-truck :precondition[1] (obj ?obj) → 刪除,test/p02.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-PRE#1,DEL-PRE,load-truck :precondition[1] (obj ?obj) → 刪除,test/p03.pddl,反例,改寫成規劃題目（Lin 2025）
+DEL-PRE#17,DEL-PRE,disembark-truck :precondition[1] (driver ?driver) → 刪除,test/p01.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-PRE#17,DEL-PRE,disembark-truck :precondition[1] (driver ?driver) → 刪除,test/p02.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-PRE#17,DEL-PRE,disembark-truck :precondition[1] (driver ?driver) → 刪除,test/p03.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-PRE#17,DEL-PRE,disembark-truck :precondition[1] (driver ?driver) → 刪除,test/p04.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-PRE#17,DEL-PRE,disembark-truck :precondition[1] (driver ?driver) → 刪除,test/p05.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-PRE#17,DEL-PRE,disembark-truck :precondition[1] (driver ?driver) → 刪除,test/p06.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-PRE#4,DEL-PRE,load-truck :precondition[4] (at ?truck ?loc) → 刪除,test/p01.pddl,反例,改寫成規劃題目（Lin 2025）
+DEL-PRE#4,DEL-PRE,load-truck :precondition[4] (at ?truck ?loc) → 刪除,test/p02.pddl,反例,直接規劃
+DEL-PRE#14,DEL-PRE,board-truck :precondition[4] (at ?truck ?loc) → 刪除,test/p01.pddl,反例,直接規劃
+DEL-PRE#14,DEL-PRE,board-truck :precondition[4] (at ?truck ?loc) → 刪除,test/p02.pddl,反例,直接規劃
+DEL-PRE#21,DEL-PRE,disembark-truck :precondition[5] (driving ?driver ?truck) → 刪除,test/p01.pddl,反例,直接規劃
+DEL-PRE#21,DEL-PRE,disembark-truck :precondition[5] (driving ?driver ?truck) → 刪除,test/p02.pddl,反例,直接規劃
+DEL-PRE#13,DEL-PRE,board-truck :precondition[3] (location ?loc) → 刪除,test/p01.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-PRE#13,DEL-PRE,board-truck :precondition[3] (location ?loc) → 刪除,test/p02.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-PRE#13,DEL-PRE,board-truck :precondition[3] (location ?loc) → 刪除,test/p03.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-PRE#13,DEL-PRE,board-truck :precondition[3] (location ?loc) → 刪除,test/p04.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-PRE#13,DEL-PRE,board-truck :precondition[3] (location ?loc) → 刪除,test/p05.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-PRE#13,DEL-PRE,board-truck :precondition[3] (location ?loc) → 刪除,test/p06.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-PRE#27,DEL-PRE,drive-truck :precondition[6] (driving ?driver ?truck) → 刪除,test/p01.pddl,反例,直接規劃
+DEL-PRE#27,DEL-PRE,drive-truck :precondition[6] (driving ?driver ?truck) → 刪除,test/p02.pddl,反例,直接規劃
+ADD-ADD#204,ADD-ADD,drive-truck :effect[3] 新增 → (in ?loc-to ?loc-from),test/p01.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#204,ADD-ADD,drive-truck :effect[3] 新增 → (in ?loc-to ?loc-from),test/p02.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#204,ADD-ADD,drive-truck :effect[3] 新增 → (in ?loc-to ?loc-from),test/p03.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#204,ADD-ADD,drive-truck :effect[3] 新增 → (in ?loc-to ?loc-from),test/p04.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#204,ADD-ADD,drive-truck :effect[3] 新增 → (in ?loc-to ?loc-from),test/p05.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#204,ADD-ADD,drive-truck :effect[3] 新增 → (in ?loc-to ?loc-from),test/p06.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#115,ADD-ADD,board-truck :effect[4] 新增 → (link ?driver ?truck),test/p01.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#115,ADD-ADD,board-truck :effect[4] 新增 → (link ?driver ?truck),test/p02.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#115,ADD-ADD,board-truck :effect[4] 新增 → (link ?driver ?truck),test/p03.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#115,ADD-ADD,board-truck :effect[4] 新增 → (link ?driver ?truck),test/p04.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#115,ADD-ADD,board-truck :effect[4] 新增 → (link ?driver ?truck),test/p05.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#115,ADD-ADD,board-truck :effect[4] 新增 → (link ?driver ?truck),test/p06.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#159,ADD-ADD,disembark-truck :effect[4] 新增 → (link ?truck ?driver),test/p01.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#159,ADD-ADD,disembark-truck :effect[4] 新增 → (link ?truck ?driver),test/p02.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#159,ADD-ADD,disembark-truck :effect[4] 新增 → (link ?truck ?driver),test/p03.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#159,ADD-ADD,disembark-truck :effect[4] 新增 → (link ?truck ?driver),test/p04.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#159,ADD-ADD,disembark-truck :effect[4] 新增 → (link ?truck ?driver),test/p05.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#159,ADD-ADD,disembark-truck :effect[4] 新增 → (link ?truck ?driver),test/p06.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#201,ADD-ADD,drive-truck :effect[3] 新增 → (in ?loc-from ?loc-to),test/p01.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#201,ADD-ADD,drive-truck :effect[3] 新增 → (in ?loc-from ?loc-to),test/p02.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#201,ADD-ADD,drive-truck :effect[3] 新增 → (in ?loc-from ?loc-to),test/p03.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#201,ADD-ADD,drive-truck :effect[3] 新增 → (in ?loc-from ?loc-to),test/p04.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#201,ADD-ADD,drive-truck :effect[3] 新增 → (in ?loc-from ?loc-to),test/p05.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#201,ADD-ADD,drive-truck :effect[3] 新增 → (in ?loc-from ?loc-to),test/p06.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#175,ADD-ADD,drive-truck :effect[3] 新增 → (truck ?truck),test/p01.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#175,ADD-ADD,drive-truck :effect[3] 新增 → (truck ?truck),test/p02.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#175,ADD-ADD,drive-truck :effect[3] 新增 → (truck ?truck),test/p03.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#175,ADD-ADD,drive-truck :effect[3] 新增 → (truck ?truck),test/p04.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#175,ADD-ADD,drive-truck :effect[3] 新增 → (truck ?truck),test/p05.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#175,ADD-ADD,drive-truck :effect[3] 新增 → (truck ?truck),test/p06.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#86,ADD-ADD,unload-truck :effect[3] 新增 → (empty ?loc),test/p01.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#86,ADD-ADD,unload-truck :effect[3] 新增 → (empty ?loc),test/p02.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#86,ADD-ADD,unload-truck :effect[3] 新增 → (empty ?loc),test/p03.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#86,ADD-ADD,unload-truck :effect[3] 新增 → (empty ?loc),test/p04.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#86,ADD-ADD,unload-truck :effect[3] 新增 → (empty ?loc),test/p05.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#86,ADD-ADD,unload-truck :effect[3] 新增 → (empty ?loc),test/p06.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#87,ADD-ADD,board-truck :effect[4] 新增 → (obj ?driver),test/p01.pddl,反例,改寫成規劃題目（Lin 2025）
+ADD-ADD#87,ADD-ADD,board-truck :effect[4] 新增 → (obj ?driver),test/p02.pddl,反例,改寫成規劃題目（Lin 2025）
+ADD-ADD#119,ADD-ADD,board-truck :effect[4] 新增 → (link ?loc ?driver),test/p01.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#119,ADD-ADD,board-truck :effect[4] 新增 → (link ?loc ?driver),test/p02.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#119,ADD-ADD,board-truck :effect[4] 新增 → (link ?loc ?driver),test/p03.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#119,ADD-ADD,board-truck :effect[4] 新增 → (link ?loc ?driver),test/p04.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#119,ADD-ADD,board-truck :effect[4] 新增 → (link ?loc ?driver),test/p05.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#119,ADD-ADD,board-truck :effect[4] 新增 → (link ?loc ?driver),test/p06.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#120,ADD-ADD,board-truck :effect[4] 新增 → (link ?loc ?truck),test/p01.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#120,ADD-ADD,board-truck :effect[4] 新增 → (link ?loc ?truck),test/p02.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#120,ADD-ADD,board-truck :effect[4] 新增 → (link ?loc ?truck),test/p03.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#120,ADD-ADD,board-truck :effect[4] 新增 → (link ?loc ?truck),test/p04.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#120,ADD-ADD,board-truck :effect[4] 新增 → (link ?loc ?truck),test/p05.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#120,ADD-ADD,board-truck :effect[4] 新增 → (link ?loc ?truck),test/p06.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#173,ADD-ADD,drive-truck :effect[3] 新增 → (obj ?loc-to),test/p01.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#173,ADD-ADD,drive-truck :effect[3] 新增 → (obj ?loc-to),test/p02.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#173,ADD-ADD,drive-truck :effect[3] 新增 → (obj ?loc-to),test/p03.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#173,ADD-ADD,drive-truck :effect[3] 新增 → (obj ?loc-to),test/p04.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#173,ADD-ADD,drive-truck :effect[3] 新增 → (obj ?loc-to),test/p05.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#173,ADD-ADD,drive-truck :effect[3] 新增 → (obj ?loc-to),test/p06.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#248,ADD-ADD,drive-truck :effect[3] 新增 → (empty ?driver),test/p01.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#248,ADD-ADD,drive-truck :effect[3] 新增 → (empty ?driver),test/p02.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#248,ADD-ADD,drive-truck :effect[3] 新增 → (empty ?driver),test/p03.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#248,ADD-ADD,drive-truck :effect[3] 新增 → (empty ?driver),test/p04.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#248,ADD-ADD,drive-truck :effect[3] 新增 → (empty ?driver),test/p05.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#248,ADD-ADD,drive-truck :effect[3] 新增 → (empty ?driver),test/p06.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#171,ADD-ADD,drive-truck :effect[3] 新增 → (obj ?truck),test/p01.pddl,反例,改寫成規劃題目（Lin 2025）
+ADD-ADD#171,ADD-ADD,drive-truck :effect[3] 新增 → (obj ?truck),test/p02.pddl,反例,直接規劃
+ADD-ADD#229,ADD-ADD,drive-truck :effect[3] 新增 → (link ?loc-to ?driver),test/p01.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#229,ADD-ADD,drive-truck :effect[3] 新增 → (link ?loc-to ?driver),test/p02.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#229,ADD-ADD,drive-truck :effect[3] 新增 → (link ?loc-to ?driver),test/p03.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#229,ADD-ADD,drive-truck :effect[3] 新增 → (link ?loc-to ?driver),test/p04.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#229,ADD-ADD,drive-truck :effect[3] 新增 → (link ?loc-to ?driver),test/p05.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#229,ADD-ADD,drive-truck :effect[3] 新增 → (link ?loc-to ?driver),test/p06.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#228,ADD-ADD,drive-truck :effect[3] 新增 → (link ?loc-to ?loc-from),test/p01.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#228,ADD-ADD,drive-truck :effect[3] 新增 → (link ?loc-to ?loc-from),test/p02.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#228,ADD-ADD,drive-truck :effect[3] 新增 → (link ?loc-to ?loc-from),test/p03.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#228,ADD-ADD,drive-truck :effect[3] 新增 → (link ?loc-to ?loc-from),test/p04.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#228,ADD-ADD,drive-truck :effect[3] 新增 → (link ?loc-to ?loc-from),test/p05.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#228,ADD-ADD,drive-truck :effect[3] 新增 → (link ?loc-to ?loc-from),test/p06.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#241,ADD-ADD,drive-truck :effect[3] 新增 → (path ?loc-to ?driver),test/p01.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#241,ADD-ADD,drive-truck :effect[3] 新增 → (path ?loc-to ?driver),test/p02.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#241,ADD-ADD,drive-truck :effect[3] 新增 → (path ?loc-to ?driver),test/p03.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#241,ADD-ADD,drive-truck :effect[3] 新增 → (path ?loc-to ?driver),test/p04.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#241,ADD-ADD,drive-truck :effect[3] 新增 → (path ?loc-to ?driver),test/p05.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#241,ADD-ADD,drive-truck :effect[3] 新增 → (path ?loc-to ?driver),test/p06.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#275,ADD-ADD,walk :effect[3] 新增 → (driving ?loc-to ?driver),test/p01.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#275,ADD-ADD,walk :effect[3] 新增 → (driving ?loc-to ?driver),test/p02.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#275,ADD-ADD,walk :effect[3] 新增 → (driving ?loc-to ?driver),test/p03.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#275,ADD-ADD,walk :effect[3] 新增 → (driving ?loc-to ?driver),test/p04.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#275,ADD-ADD,walk :effect[3] 新增 → (driving ?loc-to ?driver),test/p05.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#275,ADD-ADD,walk :effect[3] 新增 → (driving ?loc-to ?driver),test/p06.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#122,ADD-ADD,board-truck :effect[4] 新增 → (path ?driver ?loc),test/p01.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#122,ADD-ADD,board-truck :effect[4] 新增 → (path ?driver ?loc),test/p02.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#122,ADD-ADD,board-truck :effect[4] 新增 → (path ?driver ?loc),test/p03.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#122,ADD-ADD,board-truck :effect[4] 新增 → (path ?driver ?loc),test/p04.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#122,ADD-ADD,board-truck :effect[4] 新增 → (path ?driver ?loc),test/p05.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#122,ADD-ADD,board-truck :effect[4] 新增 → (path ?driver ?loc),test/p06.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#23,ADD-ADD,load-truck :effect[3] 新增 → (driving ?obj ?truck),test/p01.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#23,ADD-ADD,load-truck :effect[3] 新增 → (driving ?obj ?truck),test/p02.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#23,ADD-ADD,load-truck :effect[3] 新增 → (driving ?obj ?truck),test/p03.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#23,ADD-ADD,load-truck :effect[3] 新增 → (driving ?obj ?truck),test/p04.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#23,ADD-ADD,load-truck :effect[3] 新增 → (driving ?obj ?truck),test/p05.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#23,ADD-ADD,load-truck :effect[3] 新增 → (driving ?obj ?truck),test/p06.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#196,ADD-ADD,drive-truck :effect[3] 新增 → (at ?driver ?loc-to),test/p01.pddl,反例,直接規劃
+ADD-ADD#196,ADD-ADD,drive-truck :effect[3] 新增 → (at ?driver ?loc-to),test/p02.pddl,反例,直接規劃
+ADD-ADD#100,ADD-ADD,board-truck :effect[4] 新增 → (at ?truck ?driver),test/p01.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#100,ADD-ADD,board-truck :effect[4] 新增 → (at ?truck ?driver),test/p02.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#100,ADD-ADD,board-truck :effect[4] 新增 → (at ?truck ?driver),test/p03.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#100,ADD-ADD,board-truck :effect[4] 新增 → (at ?truck ?driver),test/p04.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#100,ADD-ADD,board-truck :effect[4] 新增 → (at ?truck ?driver),test/p05.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#100,ADD-ADD,board-truck :effect[4] 新增 → (at ?truck ?driver),test/p06.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#2,DEL-DEL,unload-truck :effect[1] (not (in ?obj ?truck)) → 刪除,test/p01.pddl,反例,改寫成規劃題目（Lin 2025）
+DEL-DEL#2,DEL-DEL,unload-truck :effect[1] (not (in ?obj ?truck)) → 刪除,test/p02.pddl,反例,改寫成規劃題目（Lin 2025）
+DEL-DEL#6,DEL-DEL,drive-truck :effect[1] (not (at ?truck ?loc-from)) → 刪除,test/p01.pddl,反例,改寫成規劃題目（Lin 2025）
+DEL-DEL#6,DEL-DEL,drive-truck :effect[1] (not (at ?truck ?loc-from)) → 刪除,test/p02.pddl,反例,直接規劃
+DEL-DEL#5,DEL-DEL,disembark-truck :effect[1] (not (driving ?driver ?truck)) → 刪除,test/p01.pddl,反例,改寫成規劃題目（Lin 2025）
+DEL-DEL#5,DEL-DEL,disembark-truck :effect[1] (not (driving ?driver ?truck)) → 刪除,test/p02.pddl,反例,直接規劃
+DEL-DEL#4,DEL-DEL,board-truck :effect[3] (not (empty ?truck)) → 刪除,test/p01.pddl,反例,改寫成規劃題目（Lin 2025）
+DEL-DEL#4,DEL-DEL,board-truck :effect[3] (not (empty ?truck)) → 刪除,test/p02.pddl,反例,改寫成規劃題目（Lin 2025）
+DEL-DEL#3,DEL-DEL,board-truck :effect[1] (not (at ?driver ?loc)) → 刪除,test/p01.pddl,反例,直接規劃
+DEL-DEL#3,DEL-DEL,board-truck :effect[1] (not (at ?driver ?loc)) → 刪除,test/p02.pddl,反例,直接規劃

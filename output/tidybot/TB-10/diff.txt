@@ -1,0 +1,10 @@
+--- reference/domain.pddl
++++ TB-10/domain.pddl
+@@ -372,7 +372,6 @@
+    :effect       (and (not (holding ?r ?o))
+                       (object-pos ?o ?ox ?gyabs)
+                       (gripper-obstacle ?ox ?gyabs)
+-                      (gripper-empty ?r)
+                       )   
+    )
+ 

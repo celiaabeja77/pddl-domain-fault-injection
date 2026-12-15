@@ -1,0 +1,11 @@
+--- reference/domain.pddl
++++ RV-11/domain.pddl
+@@ -113,7 +113,7 @@
+  :precondition (and (at ?r ?x)(at_lander ?l ?y)(have_image ?r ?o ?m)(visible ?x ?y)(available ?r)(channel_free ?l)
+             )
+  :effect (and (not (available ?r))(not (channel_free ?l))(channel_free ?l)(communicated_image_data ?o ?m)(available ?r)
+-          )
++           (not (communicated_rock_data ?x)))
+ )
+ 
+ )

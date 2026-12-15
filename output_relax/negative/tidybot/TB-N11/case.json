@@ -1,0 +1,49 @@
+{
+ "case": "TB-N11",
+ "mutation": {
+  "mutant_id": "DEL-DEL#26",
+  "operator": "DEL-DEL",
+  "operator_name": "刪刪除效果",
+  "direction": "變寬鬆",
+  "group": "relax",
+  "note": "",
+  "action": "gripper-left",
+  "section": "effect",
+  "index": 1,
+  "old": "(not (gripper-rel ?r ?cgxrel ?gyrel))",
+  "new": null,
+  "description": "gripper-left :effect[1] (not (gripper-rel ?r ?cgxrel ?gyrel)) → 刪除"
+ },
+ "traces": [
+  {
+   "trace_id": "N1",
+   "problem": "test/p05.pddl",
+   "method": "直接規劃",
+   "plan_length": 58,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 8,
+    "fail_action": "gripper-up",
+    "unmet": [
+     "(gripper-rel pr2 xrel1 yrel0)"
+    ]
+   }
+  },
+  {
+   "trace_id": "N2",
+   "problem": "test/p04.pddl",
+   "method": "直接規劃",
+   "plan_length": 31,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 6,
+    "fail_action": "gripper-down",
+    "unmet": [
+     "(gripper-rel pr2 xrel1 yrel0)"
+    ]
+   }
+  }
+ ]
+}

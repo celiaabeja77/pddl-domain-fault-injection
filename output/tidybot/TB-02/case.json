@@ -1,0 +1,67 @@
+{
+ "case": "TB-02",
+ "mutation": {
+  "mutant_id": "ADD-PRE#400",
+  "operator": "ADD-PRE",
+  "operator_name": "多加前提",
+  "direction": "變嚴格",
+  "group": "main",
+  "note": "",
+  "action": "gripper-down",
+  "section": "precondition",
+  "index": 9,
+  "old": null,
+  "new": "(sum-y ?cgyabs ?cgyrel ?basey)",
+  "description": "gripper-down :precondition[9] 新增 → (sum-y ?cgyabs ?cgyrel ?basey)"
+ },
+ "uses_negative_precondition": false,
+ "reference_sha256": "cffdec9b94ef4e2e3eb1ca86fd26ccc436d2cee5c40604167ed3c4991f0fd7ad",
+ "mutant_sha256": "2a2bffbbaa39523e2f8eeb26b0bc01a5fa512a50f32cf178b8f5a83c433f9d77",
+ "all_reference_plans": {
+  "passed": 4,
+  "failed": 4,
+  "symptoms": {
+   "當場失敗": 4
+  }
+ },
+ "traces": [
+  {
+   "trace_id": "S1",
+   "plan_id": "test_p02",
+   "ok": true,
+   "plan_length": 74
+  },
+  {
+   "trace_id": "S2",
+   "plan_id": "test_p04",
+   "ok": true,
+   "plan_length": 24
+  },
+  {
+   "trace_id": "F1",
+   "plan_id": "test_p01",
+   "ok": false,
+   "plan_length": 91,
+   "symptom": "當場失敗",
+   "fail_step": 12,
+   "fail_where": "precondition",
+   "fail_action": "gripper-down",
+   "unmet": [
+    "(sum-y y2 yrel-1 y3)"
+   ]
+  },
+  {
+   "trace_id": "F2",
+   "plan_id": "test_p03",
+   "ok": false,
+   "plan_length": 47,
+   "symptom": "當場失敗",
+   "fail_step": 27,
+   "fail_where": "precondition",
+   "fail_action": "gripper-down",
+   "unmet": [
+    "(sum-y y1 yrel-1 y2)"
+   ]
+  }
+ ]
+}

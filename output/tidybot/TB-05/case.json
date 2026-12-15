@@ -1,0 +1,67 @@
+{
+ "case": "TB-05",
+ "mutation": {
+  "mutant_id": "ADD-PRE#763",
+  "operator": "ADD-PRE",
+  "operator_name": "多加前提",
+  "direction": "變嚴格",
+  "group": "main",
+  "note": "",
+  "action": "put-left",
+  "section": "precondition",
+  "index": 10,
+  "old": null,
+  "new": "(object-pos ?o ?ox ?basey)",
+  "description": "put-left :precondition[10] 新增 → (object-pos ?o ?ox ?basey)"
+ },
+ "uses_negative_precondition": false,
+ "reference_sha256": "cffdec9b94ef4e2e3eb1ca86fd26ccc436d2cee5c40604167ed3c4991f0fd7ad",
+ "mutant_sha256": "4497981602549b93207927039f62dc6ca4066d9670d73e419328c3174fb98f23",
+ "all_reference_plans": {
+  "passed": 3,
+  "failed": 5,
+  "symptoms": {
+   "當場失敗": 5
+  }
+ },
+ "traces": [
+  {
+   "trace_id": "S1",
+   "plan_id": "test_p05",
+   "ok": true,
+   "plan_length": 64
+  },
+  {
+   "trace_id": "S2",
+   "plan_id": "test_p07",
+   "ok": true,
+   "plan_length": 49
+  },
+  {
+   "trace_id": "F1",
+   "plan_id": "test_p01",
+   "ok": false,
+   "plan_length": 91,
+   "symptom": "當場失敗",
+   "fail_step": 26,
+   "fail_where": "precondition",
+   "fail_action": "put-left",
+   "unmet": [
+    "(object-pos object1 x3 y2)"
+   ]
+  },
+  {
+   "trace_id": "F2",
+   "plan_id": "test_p02",
+   "ok": false,
+   "plan_length": 74,
+   "symptom": "當場失敗",
+   "fail_step": 17,
+   "fail_where": "precondition",
+   "fail_action": "put-left",
+   "unmet": [
+    "(object-pos object3 x4 y4)"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "case": "TB-04",
+ "mutation": {
+  "mutant_id": "ADD-PRE#380",
+  "operator": "ADD-PRE",
+  "operator_name": "多加前提",
+  "direction": "變嚴格",
+  "group": "main",
+  "note": "",
+  "action": "gripper-up",
+  "section": "precondition",
+  "index": 9,
+  "old": null,
+  "new": "(gripper-empty ?r)",
+  "description": "gripper-up :precondition[9] 新增 → (gripper-empty ?r)"
+ },
+ "uses_negative_precondition": false,
+ "reference_sha256": "cffdec9b94ef4e2e3eb1ca86fd26ccc436d2cee5c40604167ed3c4991f0fd7ad",
+ "mutant_sha256": "d50ae04f6119c2c21933a8b74f2ed4c42a84ade2df8d392df2314c5d6962f509",
+ "all_reference_plans": {
+  "passed": 3,
+  "failed": 5,
+  "symptoms": {
+   "當場失敗": 5
+  }
+ },
+ "traces": [
+  {
+   "trace_id": "S1",
+   "plan_id": "test_p04",
+   "ok": true,
+   "plan_length": 24
+  },
+  {
+   "trace_id": "S2",
+   "plan_id": "test_p05",
+   "ok": true,
+   "plan_length": 64
+  },
+  {
+   "trace_id": "F1",
+   "plan_id": "test_p01",
+   "ok": false,
+   "plan_length": 91,
+   "symptom": "當場失敗",
+   "fail_step": 72,
+   "fail_where": "precondition",
+   "fail_action": "gripper-up",
+   "unmet": [
+    "(gripper-empty pr2)"
+   ]
+  },
+  {
+   "trace_id": "F2",
+   "plan_id": "test_p02",
+   "ok": false,
+   "plan_length": 74,
+   "symptom": "當場失敗",
+   "fail_step": 58,
+   "fail_where": "precondition",
+   "fail_action": "gripper-up",
+   "unmet": [
+    "(gripper-empty pr2)"
+   ]
+  }
+ ]
+}

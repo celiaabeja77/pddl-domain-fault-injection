@@ -1,0 +1,11 @@
+--- reference/domain.pddl
++++ BM-05/domain.pddl
+@@ -52,7 +52,7 @@
+                               (handempty ?h2)
+ 	   		      (dispenses ?d ?i)
+                               (empty ?s)
+-			      (used ?s ?i))
++			      (used ?s ?i) (contains ?s ?i))
+            :effect (and (not (empty ?s))
+                         (contains ?s ?i)))
+ 

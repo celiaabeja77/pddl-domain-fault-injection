@@ -1,0 +1,49 @@
+{
+ "case": "DL-N13",
+ "mutation": {
+  "mutant_id": "DEL-DEL#3",
+  "operator": "DEL-DEL",
+  "operator_name": "刪刪除效果",
+  "direction": "變寬鬆",
+  "group": "relax",
+  "note": "",
+  "action": "board-truck",
+  "section": "effect",
+  "index": 1,
+  "old": "(not (at ?driver ?loc))",
+  "new": null,
+  "description": "board-truck :effect[1] (not (at ?driver ?loc)) → 刪除"
+ },
+ "traces": [
+  {
+   "trace_id": "N1",
+   "problem": "test/p01.pddl",
+   "method": "直接規劃",
+   "plan_length": 8,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 6,
+    "fail_action": "walk",
+    "unmet": [
+     "(at driver1 s0)"
+    ]
+   }
+  },
+  {
+   "trace_id": "N2",
+   "problem": "test/p02.pddl",
+   "method": "直接規劃",
+   "plan_length": 17,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 2,
+    "fail_action": "walk",
+    "unmet": [
+     "(at driver1 s0)"
+    ]
+   }
+  }
+ ]
+}

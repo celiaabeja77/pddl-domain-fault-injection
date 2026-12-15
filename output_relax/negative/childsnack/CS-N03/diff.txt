@@ -1,0 +1,10 @@
+--- reference/domain.pddl
++++ CS-N03/domain.pddl
+@@ -84,7 +84,6 @@
+ 		       (ontray ?s ?t)
+ 		       (waiting ?c ?p)
+ 		       (no_gluten_sandwich ?s)
+-                       (at ?t ?p)
+ 		       )
+ 	:effect (and (not (ontray ?s ?t))
+ 		     (served ?c)))

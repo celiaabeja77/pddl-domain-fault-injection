@@ -1,0 +1,11 @@
+--- reference/domain.pddl
++++ FC-18/domain.pddl
+@@ -246,7 +246,7 @@
+ 	 :parameters (?card ?newcard ?cells ?ncells)
+ 	 :precondition (and  (incell ?card)
+ 			     (clear ?newcard)
+-			     (canstack ?card ?newcard)
++			     (canstack ?newcard ?card)
+ 			     (cellspace ?cells)
+ 			     (successor ?ncells ?cells))
+ 	 :effect (and (cellspace ?ncells)

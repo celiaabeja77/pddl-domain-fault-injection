@@ -1,0 +1,11 @@
+--- reference/domain.pddl
++++ RV-14/domain.pddl
+@@ -45,7 +45,7 @@
+ :precondition (and (at ?x ?p) (at_soil_sample ?p) (equipped_for_soil_analysis ?x) (store_of ?s ?x) (empty ?s)
+ 		)
+ :effect (and (not (empty ?s)) (full ?s) (have_soil_analysis ?x ?p) (not (at_soil_sample ?p))
+-		)
++		 (not (equipped_for_imaging ?x)))
+ )
+ 
+ (:action sample_rock

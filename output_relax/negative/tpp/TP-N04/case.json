@@ -1,0 +1,49 @@
+{
+ "case": "TP-N04",
+ "mutation": {
+  "mutant_id": "DEL-PRE#6",
+  "operator": "DEL-PRE",
+  "operator_name": "刪前提",
+  "direction": "變寬鬆",
+  "group": "relax",
+  "note": "",
+  "action": "load",
+  "section": "precondition",
+  "index": 4,
+  "old": "(next ?l2 ?l1)",
+  "new": null,
+  "description": "load :precondition[4] (next ?l2 ?l1) → 刪除"
+ },
+ "traces": [
+  {
+   "trace_id": "N1",
+   "problem": "test/p01.pddl",
+   "method": "直接規劃",
+   "plan_length": 4,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 2,
+    "fail_action": "load",
+    "unmet": [
+     "(next level0 level0)"
+    ]
+   }
+  },
+  {
+   "trace_id": "N2",
+   "problem": "test/p02.pddl",
+   "method": "直接規劃",
+   "plan_length": 6,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 2,
+    "fail_action": "load",
+    "unmet": [
+     "(next level0 level0)"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "case": "FC-07",
+ "mutation": {
+  "mutant_id": "DEL-ADD#18",
+  "operator": "DEL-ADD",
+  "operator_name": "刪新增效果",
+  "direction": "變嚴格",
+  "group": "main",
+  "note": "",
+  "action": "homefromfreecell",
+  "section": "effect",
+  "index": 1,
+  "old": "(home ?card)",
+  "new": null,
+  "description": "homefromfreecell :effect[1] (home ?card) → 刪除"
+ },
+ "uses_negative_precondition": false,
+ "reference_sha256": "de0daea291594ef5dc25e49e42b3f73cf7cb2a3bfa8491906635589868007089",
+ "mutant_sha256": "34b230daec47bf1b0185af25ac8d77c6ba353384e3abd90a130827d40fdd08ff",
+ "all_reference_plans": {
+  "passed": 5,
+  "failed": 68,
+  "symptoms": {
+   "延後失敗": 62,
+   "終點失敗": 6
+  }
+ },
+ "traces": [
+  {
+   "trace_id": "S1",
+   "plan_id": "test_p01",
+   "ok": true,
+   "plan_length": 8
+  },
+  {
+   "trace_id": "S2",
+   "plan_id": "test_probfreecell-2-2",
+   "ok": true,
+   "plan_length": 8
+  },
+  {
+   "trace_id": "F1",
+   "plan_id": "test_p02",
+   "ok": false,
+   "plan_length": 15,
+   "symptom": "延後失敗",
+   "fail_step": 15,
+   "fail_where": "precondition",
+   "fail_action": "homefromfreecell",
+   "unmet": [
+    "(home heart2)"
+   ],
+   "steps_after_mutated_action": 1
+  },
+  {
+   "trace_id": "F2",
+   "plan_id": "test_p03",
+   "ok": false,
+   "plan_length": 18,
+   "symptom": "延後失敗",
+   "fail_step": 17,
+   "fail_where": "precondition",
+   "fail_action": "sendtohome-b",
+   "unmet": [
+    "(home heart3)"
+   ],
+   "steps_after_mutated_action": 1
+  }
+ ]
+}

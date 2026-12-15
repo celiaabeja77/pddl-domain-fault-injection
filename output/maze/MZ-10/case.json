@@ -1,0 +1,70 @@
+{
+ "case": "MZ-10",
+ "mutation": {
+  "mutant_id": "DEL-ADD#7",
+  "operator": "DEL-ADD",
+  "operator_name": "刪新增效果",
+  "direction": "變嚴格",
+  "group": "main",
+  "note": "",
+  "action": "move-left",
+  "section": "effect",
+  "index": 3,
+  "old": "(at ?p ?to)",
+  "new": null,
+  "description": "move-left :effect[3] (at ?p ?to) → 刪除"
+ },
+ "uses_negative_precondition": false,
+ "reference_sha256": "053fd879c1f0f1e6bb429852b17cfd3e225f796b5656af2feb233e379e4e7400",
+ "mutant_sha256": "a0a032616c074b2ed39a0f0cc0f31e32bd5022463b14ec70e3f1be351e3d990b",
+ "all_reference_plans": {
+  "passed": 9,
+  "failed": 32,
+  "symptoms": {
+   "延後失敗": 30,
+   "終點失敗": 2
+  }
+ },
+ "traces": [
+  {
+   "trace_id": "S1",
+   "plan_id": "train_problem4",
+   "ok": true,
+   "plan_length": 5
+  },
+  {
+   "trace_id": "S2",
+   "plan_id": "train_problem6",
+   "ok": true,
+   "plan_length": 6
+  },
+  {
+   "trace_id": "F1",
+   "plan_id": "train_problem0",
+   "ok": false,
+   "plan_length": 6,
+   "symptom": "延後失敗",
+   "fail_step": 5,
+   "fail_where": "precondition",
+   "fail_action": "move-up",
+   "unmet": [
+    "(at player-1 loc-3-4)"
+   ],
+   "steps_after_mutated_action": 1
+  },
+  {
+   "trace_id": "F2",
+   "plan_id": "train_problem1",
+   "ok": false,
+   "plan_length": 10,
+   "symptom": "延後失敗",
+   "fail_step": 8,
+   "fail_where": "precondition",
+   "fail_action": "move-left",
+   "unmet": [
+    "(at player-1 loc-4-3)"
+   ],
+   "steps_after_mutated_action": 1
+  }
+ ]
+}

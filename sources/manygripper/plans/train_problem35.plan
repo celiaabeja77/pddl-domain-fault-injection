@@ -1,0 +1,8 @@
+(move room0 room4)
+(pick ball9 room4 gripper0)
+(move room4 room5)
+(move room5 room8)
+(pick ball13 room8 gripper1)
+(move room8 room5)
+(drop ball9 room5 gripper0)
+(drop ball13 room5 gripper1)

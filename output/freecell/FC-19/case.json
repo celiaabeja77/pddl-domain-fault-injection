@@ -1,0 +1,67 @@
+{
+ "case": "FC-19",
+ "mutation": {
+  "mutant_id": "REP-PARAM#92",
+  "operator": "REP-PARAM",
+  "operator_name": "換參數",
+  "direction": "兩者皆可能",
+  "group": "main",
+  "note": "換一個",
+  "action": "sendtofree",
+  "section": "precondition",
+  "index": 4,
+  "old": "(successor ?cells ?ncells)",
+  "new": "(successor ?cells ?oldcard)",
+  "description": "sendtofree :precondition[4] (successor ?cells ?ncells) → (successor ?cells ?oldcard)（換一個）"
+ },
+ "uses_negative_precondition": false,
+ "reference_sha256": "de0daea291594ef5dc25e49e42b3f73cf7cb2a3bfa8491906635589868007089",
+ "mutant_sha256": "3250760838f37fb1c0cda232716ba849494d7eab009a1dc174d98f09aee9376c",
+ "all_reference_plans": {
+  "passed": 5,
+  "failed": 68,
+  "symptoms": {
+   "當場失敗": 68
+  }
+ },
+ "traces": [
+  {
+   "trace_id": "S1",
+   "plan_id": "test_p01",
+   "ok": true,
+   "plan_length": 8
+  },
+  {
+   "trace_id": "S2",
+   "plan_id": "test_probfreecell-2-2",
+   "ok": true,
+   "plan_length": 8
+  },
+  {
+   "trace_id": "F1",
+   "plan_id": "test_p02",
+   "ok": false,
+   "plan_length": 15,
+   "symptom": "當場失敗",
+   "fail_step": 4,
+   "fail_where": "precondition",
+   "fail_action": "sendtofree",
+   "unmet": [
+    "(successor n2 spadea)"
+   ]
+  },
+  {
+   "trace_id": "F2",
+   "plan_id": "test_p03",
+   "ok": false,
+   "plan_length": 18,
+   "symptom": "當場失敗",
+   "fail_step": 4,
+   "fail_where": "precondition",
+   "fail_action": "sendtofree",
+   "unmet": [
+    "(successor n2 spadea)"
+   ]
+  }
+ ]
+}

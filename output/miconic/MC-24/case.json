@@ -1,0 +1,67 @@
+{
+ "case": "MC-24",
+ "mutation": {
+  "mutant_id": "NEG#20",
+  "operator": "NEG",
+  "operator_name": "條件改成否定",
+  "direction": "兩者皆可能",
+  "group": "main",
+  "note": "",
+  "action": "down",
+  "section": "precondition",
+  "index": 2,
+  "old": "(floor ?f2)",
+  "new": "(not (floor ?f2))",
+  "description": "down :precondition[2] (floor ?f2) → (not (floor ?f2))"
+ },
+ "uses_negative_precondition": true,
+ "reference_sha256": "bc25d67785b7fc140854c0be770572c2f6b0389141442637e52ef8f3b97ca704",
+ "mutant_sha256": "21dff152782b591709029b23a23cee2978aa6ba4e4d3eca1591ef8be21999027",
+ "all_reference_plans": {
+  "passed": 2,
+  "failed": 148,
+  "symptoms": {
+   "當場失敗": 148
+  }
+ },
+ "traces": [
+  {
+   "trace_id": "S1",
+   "plan_id": "test_s1-1",
+   "ok": true,
+   "plan_length": 3
+  },
+  {
+   "trace_id": "S2",
+   "plan_id": "test_s2-3",
+   "ok": true,
+   "plan_length": 7
+  },
+  {
+   "trace_id": "F1",
+   "plan_id": "test_s1-0",
+   "ok": false,
+   "plan_length": 4,
+   "symptom": "當場失敗",
+   "fail_step": 3,
+   "fail_where": "precondition",
+   "fail_action": "down",
+   "unmet": [
+    "not (floor f0)"
+   ]
+  },
+  {
+   "trace_id": "F2",
+   "plan_id": "test_s1-2",
+   "ok": false,
+   "plan_length": 4,
+   "symptom": "當場失敗",
+   "fail_step": 3,
+   "fail_where": "precondition",
+   "fail_action": "down",
+   "unmet": [
+    "not (floor f0)"
+   ]
+  }
+ ]
+}

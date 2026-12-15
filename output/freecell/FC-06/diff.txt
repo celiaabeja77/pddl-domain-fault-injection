@@ -1,0 +1,10 @@
+--- reference/domain.pddl
++++ FC-06/domain.pddl
+@@ -173,7 +173,6 @@
+ 			(on ?card ?oldcard))
+ 	 :effect (and
+ 		  (bottomcol ?card) 
+-		  (clear ?oldcard)
+ 		  (colspace ?ncols)
+ 		  (not (on ?card ?oldcard))
+ 		  (not (colspace ?cols))))

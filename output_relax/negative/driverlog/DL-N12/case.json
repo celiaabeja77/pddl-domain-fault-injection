@@ -1,0 +1,49 @@
+{
+ "case": "DL-N12",
+ "mutation": {
+  "mutant_id": "DEL-DEL#4",
+  "operator": "DEL-DEL",
+  "operator_name": "刪刪除效果",
+  "direction": "變寬鬆",
+  "group": "relax",
+  "note": "",
+  "action": "board-truck",
+  "section": "effect",
+  "index": 3,
+  "old": "(not (empty ?truck))",
+  "new": null,
+  "description": "board-truck :effect[3] (not (empty ?truck)) → 刪除"
+ },
+ "traces": [
+  {
+   "trace_id": "N1",
+   "problem": "test/p01.pddl",
+   "method": "改寫成規劃題目（Lin 2025）",
+   "plan_length": 12,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 11,
+    "fail_action": "board-truck",
+    "unmet": [
+     "(empty truck1)"
+    ]
+   }
+  },
+  {
+   "trace_id": "N2",
+   "problem": "test/p02.pddl",
+   "method": "改寫成規劃題目（Lin 2025）",
+   "plan_length": 29,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 24,
+    "fail_action": "board-truck",
+    "unmet": [
+     "(empty truck1)"
+    ]
+   }
+  }
+ ]
+}

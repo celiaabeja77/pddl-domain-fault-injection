@@ -1,0 +1,10 @@
+--- reference/domain.pddl
++++ TP-N08/domain.pddl
+@@ -60,6 +60,6 @@
+  :precondition (and (at ?t ?m) (on-sale ?g ?m ?l2) (ready-to-load ?g ?m ?l3)
+ 		    (next ?l2 ?l1) (next ?l4 ?l3))
+  :effect (and (on-sale ?g ?m ?l1) (not (on-sale ?g ?m ?l2)) 
+-	      (ready-to-load ?g ?m ?l4) (not (ready-to-load ?g ?m ?l3))))
++	      (ready-to-load ?g ?m ?l4) (not (ready-to-load ?g ?m ?l3)) (next ?l4 ?l2)))
+ 
+ )

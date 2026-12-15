@@ -1,0 +1,2978 @@
+{
+ "repository": "https://github.com/tomsilver/pddlgym",
+ "commit": "ab268e40ac7b2de8d060ec0c48c27003d1a62d62",
+ "local_checkout": "work/pddlgym-official-depot",
+ "domains": {
+  "gripper": "gripper",
+  "manygripper": "manygripper",
+  "manyferry": "manyferry",
+  "manygrid": "manygrid",
+  "manymiconic": "manymiconic",
+  "newspapers": "newspapers",
+  "blocks_medium": "blocks_medium",
+  "spannerlearning": "spannerlearning",
+  "maze": "maze",
+  "footwear": "footwear",
+  "hiking": "hiking"
+ },
+ "files": [
+  {
+   "source": "pddlgym/pddl/gripper.pddl",
+   "saved_as": "sources/gripper/domain.pddl",
+   "sha256": "7c791d3e9db3e8ef6fe7fb3dbf670c23997e8aab7c5bcc1c2c97014d2e349034",
+   "bytes": 981
+  },
+  {
+   "source": "pddlgym/pddl/gripper/prob01.pddl",
+   "saved_as": "sources/gripper/problems/train/prob01.pddl",
+   "sha256": "968130f7f9f914a4e12c81d31af6de8d223881b5d219a672ac2c28a942256d14",
+   "bytes": 626
+  },
+  {
+   "source": "pddlgym/pddl/gripper/prob03.pddl",
+   "saved_as": "sources/gripper/problems/train/prob03.pddl",
+   "sha256": "8b2c4e1f36a0e61e215b9c83d6ca62ef9208339c79654e11337431e6e5bcafc3",
+   "bytes": 991
+  },
+  {
+   "source": "pddlgym/pddl/gripper/prob05.pddl",
+   "saved_as": "sources/gripper/problems/train/prob05.pddl",
+   "sha256": "82bc711ead36c2f826e098b808161401a04ea105cd1e2c3484ac668584994822",
+   "bytes": 1355
+  },
+  {
+   "source": "pddlgym/pddl/gripper/prob07.pddl",
+   "saved_as": "sources/gripper/problems/train/prob07.pddl",
+   "sha256": "48598154449ce7d33965544cb9d7e01527cf6ecf19c4e17ee95e8bc9cfb5ab29",
+   "bytes": 1723
+  },
+  {
+   "source": "pddlgym/pddl/gripper/prob09.pddl",
+   "saved_as": "sources/gripper/problems/train/prob09.pddl",
+   "sha256": "3e84d00b4a4f47e6ce69b0801662eeaf6b4b3c21dbc95a3d8fe8ab4e7fb4bfad",
+   "bytes": 2104
+  },
+  {
+   "source": "pddlgym/pddl/gripper/prob11.pddl",
+   "saved_as": "sources/gripper/problems/train/prob11.pddl",
+   "sha256": "cdc54a4227eac849af41a7403ea33184702929a1dfa0dbd244defe2842995083",
+   "bytes": 2473
+  },
+  {
+   "source": "pddlgym/pddl/gripper/prob13.pddl",
+   "saved_as": "sources/gripper/problems/train/prob13.pddl",
+   "sha256": "ee319cd88a9926ab05f8c271d521b43dfbc524b56ff3dd2333706eaef5f3f638",
+   "bytes": 2854
+  },
+  {
+   "source": "pddlgym/pddl/gripper/prob15.pddl",
+   "saved_as": "sources/gripper/problems/train/prob15.pddl",
+   "sha256": "a9a43cba744783802237db25e50377bc072934f97023b0395ebb1b19fe2e4b73",
+   "bytes": 3222
+  },
+  {
+   "source": "pddlgym/pddl/gripper/prob17.pddl",
+   "saved_as": "sources/gripper/problems/train/prob17.pddl",
+   "sha256": "d3a16a01a9a951bb22b424bf8772ee80b26edbea0ad91ce3709b7a748f81ae8c",
+   "bytes": 3603
+  },
+  {
+   "source": "pddlgym/pddl/gripper/prob19.pddl",
+   "saved_as": "sources/gripper/problems/train/prob19.pddl",
+   "sha256": "535d6987a14ec8950e3557128ceccc9a3c70b3b4da1f6fd17e207f0a505e8c7a",
+   "bytes": 3971
+  },
+  {
+   "source": "pddlgym/pddl/gripper_test/prob02.pddl",
+   "saved_as": "sources/gripper/problems/test/prob02.pddl",
+   "sha256": "434736130b325b24b189ac103391bc16d0c16fc65ce0fac57046c9f8917c4ef0",
+   "bytes": 802
+  },
+  {
+   "source": "pddlgym/pddl/gripper_test/prob04.pddl",
+   "saved_as": "sources/gripper/problems/test/prob04.pddl",
+   "sha256": "0b65100072f50403c56c60a2693a85b7a069d021595aa68c0621cef9dd4f4dba",
+   "bytes": 1171
+  },
+  {
+   "source": "pddlgym/pddl/gripper_test/prob06.pddl",
+   "saved_as": "sources/gripper/problems/test/prob06.pddl",
+   "sha256": "4e498674be9bf2b8fc86d1fcc1c37c3de705f30883b323750ed07297a86195c5",
+   "bytes": 1539
+  },
+  {
+   "source": "pddlgym/pddl/gripper_test/prob08.pddl",
+   "saved_as": "sources/gripper/problems/test/prob08.pddl",
+   "sha256": "d6ee613894399e5b8d21f580ae1f4b20ddeb1b409cd11afa17d48e317c537484",
+   "bytes": 1920
+  },
+  {
+   "source": "pddlgym/pddl/gripper_test/prob10.pddl",
+   "saved_as": "sources/gripper/problems/test/prob10.pddl",
+   "sha256": "71a8c40ced83cbc1d9d2638f7ce40d7673cdd600ebf9f897fe6ba2fb75f6d762",
+   "bytes": 2289
+  },
+  {
+   "source": "pddlgym/pddl/gripper_test/prob12.pddl",
+   "saved_as": "sources/gripper/problems/test/prob12.pddl",
+   "sha256": "b3aff7fc1c868ca4b816adfcbad22a7143ef0f7a81b67daffec4cdc2295982fc",
+   "bytes": 2670
+  },
+  {
+   "source": "pddlgym/pddl/gripper_test/prob14.pddl",
+   "saved_as": "sources/gripper/problems/test/prob14.pddl",
+   "sha256": "eb5d188696980240ed7c252cf2b6bb350a13ec96a0ce9730e1fcf6bdf19c346c",
+   "bytes": 3038
+  },
+  {
+   "source": "pddlgym/pddl/gripper_test/prob16.pddl",
+   "saved_as": "sources/gripper/problems/test/prob16.pddl",
+   "sha256": "7ba03797ab7af8fac37930c3cda317567ac6237baab872802a619ac75d6d4706",
+   "bytes": 3406
+  },
+  {
+   "source": "pddlgym/pddl/gripper_test/prob18.pddl",
+   "saved_as": "sources/gripper/problems/test/prob18.pddl",
+   "sha256": "3bb14464d9b26275a7f02b49b9502b02215538c2f0577af0727454a31c4424dd",
+   "bytes": 3787
+  },
+  {
+   "source": "pddlgym/pddl/gripper_test/prob20.pddl",
+   "saved_as": "sources/gripper/problems/test/prob20.pddl",
+   "sha256": "63f17cb10f087e60a9f8a70be6ddfe83d34e6d96dce59729c30a615be706eda4",
+   "bytes": 4155
+  },
+  {
+   "source": "pddlgym/pddl/manygripper.pddl",
+   "saved_as": "sources/manygripper/domain.pddl",
+   "sha256": "894b97e04557b9dce4198a3fe85f20d8a946e2b2dff9ddd42b8bcffd0a95e27c",
+   "bytes": 898
+  },
+  {
+   "source": "pddlgym/pddl/manygripper/problem0.pddl",
+   "saved_as": "sources/manygripper/problems/train/problem0.pddl",
+   "sha256": "ec1b75fbdcbaca2ef46f83ba11eedffcefcc958e680477462de324f1fc369266",
+   "bytes": 1547
+  },
+  {
+   "source": "pddlgym/pddl/manygripper/problem1.pddl",
+   "saved_as": "sources/manygripper/problems/train/problem1.pddl",
+   "sha256": "bac7a27439e5e663ca143599640f36ea294cd7cfaa58166d03134f74c0ee8652",
+   "bytes": 1728
+  },
+  {
+   "source": "pddlgym/pddl/manygripper/problem2.pddl",
+   "saved_as": "sources/manygripper/problems/train/problem2.pddl",
+   "sha256": "c33f0c50cdb24b22f6c724cc59087854f136e90cfa1f6d4192c1dcd1393babc8",
+   "bytes": 1746
+  },
+  {
+   "source": "pddlgym/pddl/manygripper/problem3.pddl",
+   "saved_as": "sources/manygripper/problems/train/problem3.pddl",
+   "sha256": "69e58df0d23d009b9d3cf1157939430e9e3730290e397052bd0ea83b9f0082f9",
+   "bytes": 1793
+  },
+  {
+   "source": "pddlgym/pddl/manygripper/problem4.pddl",
+   "saved_as": "sources/manygripper/problems/train/problem4.pddl",
+   "sha256": "8d2df649b437b8904aa3ffc7541f73f07dbb2cfbbe27d1ab23550a25e68954d7",
+   "bytes": 1620
+  },
+  {
+   "source": "pddlgym/pddl/manygripper/problem5.pddl",
+   "saved_as": "sources/manygripper/problems/train/problem5.pddl",
+   "sha256": "95db928ce1e25eaba97d353b6bcbace81450724337ff07d28f2a9f9ab6d37cad",
+   "bytes": 1495
+  },
+  {
+   "source": "pddlgym/pddl/manygripper/problem6.pddl",
+   "saved_as": "sources/manygripper/problems/train/problem6.pddl",
+   "sha256": "4d503dcc22d0e29c9a4817ebd6ed769fd321483e56337a026fb412c55f7fa2ac",
+   "bytes": 1491
+  },
+  {
+   "source": "pddlgym/pddl/manygripper/problem7.pddl",
+   "saved_as": "sources/manygripper/problems/train/problem7.pddl",
+   "sha256": "1048aa6ccad8e056e5ac496f921f49d9fc381c9e0683264fbcc476ba5dfb472c",
+   "bytes": 1715
+  },
+  {
+   "source": "pddlgym/pddl/manygripper/problem8.pddl",
+   "saved_as": "sources/manygripper/problems/train/problem8.pddl",
+   "sha256": "9b669d44f501c9a30bd14fab45664b1c64daae80bd3b61761efa88aca98af244",
+   "bytes": 1741
+  },
+  {
+   "source": "pddlgym/pddl/manygripper/problem9.pddl",
+   "saved_as": "sources/manygripper/problems/train/problem9.pddl",
+   "sha256": "26922ba9db709659bf0cb3a210241be3110a23049a0930588bb78625f0b2d704",
+   "bytes": 1728
+  },
+  {
+   "source": "pddlgym/pddl/manygripper/problem10.pddl",
+   "saved_as": "sources/manygripper/problems/train/problem10.pddl",
+   "sha256": "5e7bbfb7d3dc5dc77dd98445e14ca8de3e9be98029cbeb72b275064939dad561",
+   "bytes": 1549
+  },
+  {
+   "source": "pddlgym/pddl/manygripper/problem11.pddl",
+   "saved_as": "sources/manygripper/problems/train/problem11.pddl",
+   "sha256": "3a544b864e032cf8acf08dce3ff5ecdc2176d62172f3f185f89ad65156ad6453",
+   "bytes": 1947
+  },
+  {
+   "source": "pddlgym/pddl/manygripper/problem12.pddl",
+   "saved_as": "sources/manygripper/problems/train/problem12.pddl",
+   "sha256": "dcbe4a5ed120a65f09a4182b95c641fd2333eb262bedaa645076610b1679289c",
+   "bytes": 1511
+  },
+  {
+   "source": "pddlgym/pddl/manygripper/problem13.pddl",
+   "saved_as": "sources/manygripper/problems/train/problem13.pddl",
+   "sha256": "3ab9514b5a01a7977cc2b9f2be78cae31ea6d5fc5d3ce9f8d9e99173f76058ef",
+   "bytes": 1431
+  },
+  {
+   "source": "pddlgym/pddl/manygripper/problem14.pddl",
+   "saved_as": "sources/manygripper/problems/train/problem14.pddl",
+   "sha256": "176b047b41247a2a0cef96d4f9750c7192d0d20ffcccd75e3ac701de93805989",
+   "bytes": 1902
+  },
+  {
+   "source": "pddlgym/pddl/manygripper/problem15.pddl",
+   "saved_as": "sources/manygripper/problems/train/problem15.pddl",
+   "sha256": "61c59214f810e80a0298c4cca5a6bb080017904d84344d92acdedc509a51c8aa",
+   "bytes": 1802
+  },
+  {
+   "source": "pddlgym/pddl/manygripper/problem16.pddl",
+   "saved_as": "sources/manygripper/problems/train/problem16.pddl",
+   "sha256": "32ccad3dbce8fe60e393aa0ce264285cd5c43788fbed8da2cc10a7c0f1422a27",
+   "bytes": 1764
+  },
+  {
+   "source": "pddlgym/pddl/manygripper/problem17.pddl",
+   "saved_as": "sources/manygripper/problems/train/problem17.pddl",
+   "sha256": "d392b8a90adf796e8239b28495b176d954d9c3269ffb2ea21d5a3683a62f1b9a",
+   "bytes": 1751
+  },
+  {
+   "source": "pddlgym/pddl/manygripper/problem18.pddl",
+   "saved_as": "sources/manygripper/problems/train/problem18.pddl",
+   "sha256": "90f81b8b2bff4a44b90dbc0e497163c996ed4b27a71fa4a0ece10ac167828bbc",
+   "bytes": 1834
+  },
+  {
+   "source": "pddlgym/pddl/manygripper/problem19.pddl",
+   "saved_as": "sources/manygripper/problems/train/problem19.pddl",
+   "sha256": "aa3c3f946bf96494d3a8b5aec3573cd492b70fb9df9f10379ca1f659c904b5d9",
+   "bytes": 1410
+  },
+  {
+   "source": "pddlgym/pddl/manygripper/problem20.pddl",
+   "saved_as": "sources/manygripper/problems/train/problem20.pddl",
+   "sha256": "174c47bba03c90bc6104f07ade106618a89c3fc39a441ca97b5bdb238a258945",
+   "bytes": 1599
+  },
+  {
+   "source": "pddlgym/pddl/manygripper/problem21.pddl",
+   "saved_as": "sources/manygripper/problems/train/problem21.pddl",
+   "sha256": "5c38457eda0f356d1acd7b31fa2ce2437c31b646d3b519424d9c3434172ae4bc",
+   "bytes": 1646
+  },
+  {
+   "source": "pddlgym/pddl/manygripper/problem22.pddl",
+   "saved_as": "sources/manygripper/problems/train/problem22.pddl",
+   "sha256": "3b27eabd1d755d089fa22978c16cbbe2da747b86c96a0435faec88e7c2f7b7fa",
+   "bytes": 1431
+  },
+  {
+   "source": "pddlgym/pddl/manygripper/problem23.pddl",
+   "saved_as": "sources/manygripper/problems/train/problem23.pddl",
+   "sha256": "47e137a648145587e97bb2ddde7ed77109faedd246b41a21f79c5c76efefc47c",
+   "bytes": 1557
+  },
+  {
+   "source": "pddlgym/pddl/manygripper/problem24.pddl",
+   "saved_as": "sources/manygripper/problems/train/problem24.pddl",
+   "sha256": "cfb96af137c3d3dc02922834e75f8c4f8fd884818d201550dd8fd7d67d9456da",
+   "bytes": 1485
+  },
+  {
+   "source": "pddlgym/pddl/manygripper/problem25.pddl",
+   "saved_as": "sources/manygripper/problems/train/problem25.pddl",
+   "sha256": "7d75fea4395d62387eb76bb39cb0828cddcc6e7eabe0baf0bcf4808cc589d9c7",
+   "bytes": 1793
+  },
+  {
+   "source": "pddlgym/pddl/manygripper/problem26.pddl",
+   "saved_as": "sources/manygripper/problems/train/problem26.pddl",
+   "sha256": "9367793e1e00279ed559b650e99b393be93eb263f406a6368a9b36b8022e84c1",
+   "bytes": 1726
+  },
+  {
+   "source": "pddlgym/pddl/manygripper/problem27.pddl",
+   "saved_as": "sources/manygripper/problems/train/problem27.pddl",
+   "sha256": "9e9facb619c161f53a34318fe47d98a98d9ea8ddae30f4693c4650690d4fcb8a",
+   "bytes": 1603
+  },
+  {
+   "source": "pddlgym/pddl/manygripper/problem28.pddl",
+   "saved_as": "sources/manygripper/problems/train/problem28.pddl",
+   "sha256": "5c86d28785d164c5543879ddafd5da8c864bc1967d9eb5df1c897651c373af32",
+   "bytes": 1866
+  },
+  {
+   "source": "pddlgym/pddl/manygripper/problem29.pddl",
+   "saved_as": "sources/manygripper/problems/train/problem29.pddl",
+   "sha256": "7fba1f44c6d1bc54f2e131d9319faa1bf0183a33caa09760e9b60f91f945b403",
+   "bytes": 1684
+  },
+  {
+   "source": "pddlgym/pddl/manygripper/problem30.pddl",
+   "saved_as": "sources/manygripper/problems/train/problem30.pddl",
+   "sha256": "dd6cba1720c989e6ad388be756504bc9f38ef62b30dca570d05d5a24b0bfc36e",
+   "bytes": 1616
+  },
+  {
+   "source": "pddlgym/pddl/manygripper/problem31.pddl",
+   "saved_as": "sources/manygripper/problems/train/problem31.pddl",
+   "sha256": "fab9eb4fe103afde4d59848dd08930a2f8958a960d919e5eca0de6ef00c0a7dc",
+   "bytes": 1482
+  },
+  {
+   "source": "pddlgym/pddl/manygripper/problem32.pddl",
+   "saved_as": "sources/manygripper/problems/train/problem32.pddl",
+   "sha256": "5060aee80f0fa940db37ead07bbfb0e4aeed97257b0e5a15f004e249f6abb941",
+   "bytes": 1943
+  },
+  {
+   "source": "pddlgym/pddl/manygripper/problem33.pddl",
+   "saved_as": "sources/manygripper/problems/train/problem33.pddl",
+   "sha256": "c3a6f915c8e83cd33d08aaf8033d9ae1f604fdd9c9b65962aea5d0bfe517f060",
+   "bytes": 1606
+  },
+  {
+   "source": "pddlgym/pddl/manygripper/problem34.pddl",
+   "saved_as": "sources/manygripper/problems/train/problem34.pddl",
+   "sha256": "cd7e0c867f30ea6d367212e980935deac8df23aa5702fb8f9781703a3a82618e",
+   "bytes": 1369
+  },
+  {
+   "source": "pddlgym/pddl/manygripper/problem35.pddl",
+   "saved_as": "sources/manygripper/problems/train/problem35.pddl",
+   "sha256": "899a01ec36f7c9e3551063cefd1e42092a7cdb99b9f3127696c3c71cedc83e9e",
+   "bytes": 1395
+  },
+  {
+   "source": "pddlgym/pddl/manygripper/problem36.pddl",
+   "saved_as": "sources/manygripper/problems/train/problem36.pddl",
+   "sha256": "c26f065b1987324215284250f956eaf17b9297269d48ef747a71bec27d77fc3e",
+   "bytes": 1829
+  },
+  {
+   "source": "pddlgym/pddl/manygripper/problem37.pddl",
+   "saved_as": "sources/manygripper/problems/train/problem37.pddl",
+   "sha256": "7049f12fddf96a44e4fb14e9251d96d5cccfc0e300c162a8cfa73b2ed5dae5e4",
+   "bytes": 1765
+  },
+  {
+   "source": "pddlgym/pddl/manygripper/problem38.pddl",
+   "saved_as": "sources/manygripper/problems/train/problem38.pddl",
+   "sha256": "10b5d0837261422096c9b533b4d3dd4fe15aec36e4f3184387b4881df59d58b5",
+   "bytes": 1799
+  },
+  {
+   "source": "pddlgym/pddl/manygripper/problem39.pddl",
+   "saved_as": "sources/manygripper/problems/train/problem39.pddl",
+   "sha256": "9e3c039371c76822f0e4250e1e31f697a5dacc4dc2fa4b8f72e8f4660151d824",
+   "bytes": 1980
+  },
+  {
+   "source": "pddlgym/pddl/manygripper_test/problem40.pddl",
+   "saved_as": "sources/manygripper/problems/test/problem40.pddl",
+   "sha256": "bdea3ac85ef4c877494c9b41dc5d48079ca844c59b4c4b6cf794832dfc64b971",
+   "bytes": 13273
+  },
+  {
+   "source": "pddlgym/pddl/manygripper_test/problem41.pddl",
+   "saved_as": "sources/manygripper/problems/test/problem41.pddl",
+   "sha256": "e024ad2e7b0803a88dd7e1a31247189fbc680644daba67fe14ceb755ed32504b",
+   "bytes": 16052
+  },
+  {
+   "source": "pddlgym/pddl/manygripper_test/problem42.pddl",
+   "saved_as": "sources/manygripper/problems/test/problem42.pddl",
+   "sha256": "388c75241243780cfdd4381fec836b60df211f3db66b463f7ddc31e19d059c43",
+   "bytes": 12384
+  },
+  {
+   "source": "pddlgym/pddl/manygripper_test/problem43.pddl",
+   "saved_as": "sources/manygripper/problems/test/problem43.pddl",
+   "sha256": "433746cafaa21687fc79d61cbf494af0bdd4c61efd4a5878e012571d1486fb08",
+   "bytes": 13784
+  },
+  {
+   "source": "pddlgym/pddl/manygripper_test/problem44.pddl",
+   "saved_as": "sources/manygripper/problems/test/problem44.pddl",
+   "sha256": "db24fc273f09eeb9be1a91637f9a50c42624fd886e1ac41f33862a7569b4126f",
+   "bytes": 14881
+  },
+  {
+   "source": "pddlgym/pddl/manygripper_test/problem45.pddl",
+   "saved_as": "sources/manygripper/problems/test/problem45.pddl",
+   "sha256": "d1f39b7da0ca452a43b8e774296d9580e3c8e72f508e2c0a70c31f6e34078b1a",
+   "bytes": 14043
+  },
+  {
+   "source": "pddlgym/pddl/manygripper_test/problem46.pddl",
+   "saved_as": "sources/manygripper/problems/test/problem46.pddl",
+   "sha256": "00fc1e769e8c093e7f2c4eecbb36b9a0d2dd01a5c343f6d90c67d43600b38806",
+   "bytes": 16483
+  },
+  {
+   "source": "pddlgym/pddl/manygripper_test/problem47.pddl",
+   "saved_as": "sources/manygripper/problems/test/problem47.pddl",
+   "sha256": "c8ae8f56b789bc74bf2f4f6c4d07efac0ef26480bec856724285f816b4656cc0",
+   "bytes": 12995
+  },
+  {
+   "source": "pddlgym/pddl/manygripper_test/problem48.pddl",
+   "saved_as": "sources/manygripper/problems/test/problem48.pddl",
+   "sha256": "4dd4a23cdc3beb00bf1348e3b9064dc98ae448647e2543fa36b98cc67b9e7428",
+   "bytes": 14192
+  },
+  {
+   "source": "pddlgym/pddl/manygripper_test/problem49.pddl",
+   "saved_as": "sources/manygripper/problems/test/problem49.pddl",
+   "sha256": "93e8d9d8046b9a78d2a08f25916d7b6b489f07f83d0ea95208424f3f0f686639",
+   "bytes": 14245
+  },
+  {
+   "source": "pddlgym/pddl/manyferry.pddl",
+   "saved_as": "sources/manyferry/domain.pddl",
+   "sha256": "c50afc23109e0ad9dd76a134d51f3692e6cbbdd32e7bedcec34f5a39c4ed7ca8",
+   "bytes": 928
+  },
+  {
+   "source": "pddlgym/pddl/manyferry/problem0.pddl",
+   "saved_as": "sources/manyferry/problems/train/problem0.pddl",
+   "sha256": "456ed4c366fa315714d9087d27345393b673556d10626d10e0d077136e83b8e1",
+   "bytes": 3407
+  },
+  {
+   "source": "pddlgym/pddl/manyferry/problem1.pddl",
+   "saved_as": "sources/manyferry/problems/train/problem1.pddl",
+   "sha256": "b555a253b59e6c994a6c29567005c82adac3335b96ac19559503c422c2e93f48",
+   "bytes": 2140
+  },
+  {
+   "source": "pddlgym/pddl/manyferry/problem2.pddl",
+   "saved_as": "sources/manyferry/problems/train/problem2.pddl",
+   "sha256": "0a4d3c5d17ea0ba0e171bd4f6d2dad471fdcfc5107c4869dbcdfb20f763d7819",
+   "bytes": 2966
+  },
+  {
+   "source": "pddlgym/pddl/manyferry/problem3.pddl",
+   "saved_as": "sources/manyferry/problems/train/problem3.pddl",
+   "sha256": "4f211279c84764d71454aa98cce85ea775ae996a9cbe1e50de71b8238fa7f8ac",
+   "bytes": 3337
+  },
+  {
+   "source": "pddlgym/pddl/manyferry/problem4.pddl",
+   "saved_as": "sources/manyferry/problems/train/problem4.pddl",
+   "sha256": "56c4159e08bd992f71e11d7e369bac2e5285925a1a3ef83bad1a7b101b98b331",
+   "bytes": 3409
+  },
+  {
+   "source": "pddlgym/pddl/manyferry/problem5.pddl",
+   "saved_as": "sources/manyferry/problems/train/problem5.pddl",
+   "sha256": "71a0287f47eed2ab9c247f378ec2a373d175c5ff5996f52861b2468213895e01",
+   "bytes": 2896
+  },
+  {
+   "source": "pddlgym/pddl/manyferry/problem6.pddl",
+   "saved_as": "sources/manyferry/problems/train/problem6.pddl",
+   "sha256": "43263401bd7349dd21579b736d7b71e953eabc7eea7aa74a27cc6f397b2206d3",
+   "bytes": 2093
+  },
+  {
+   "source": "pddlgym/pddl/manyferry/problem7.pddl",
+   "saved_as": "sources/manyferry/problems/train/problem7.pddl",
+   "sha256": "84f044f29195b2a268b9048a25b2108400c51d8bd1378f08c65f4e4278df1238",
+   "bytes": 3314
+  },
+  {
+   "source": "pddlgym/pddl/manyferry/problem8.pddl",
+   "saved_as": "sources/manyferry/problems/train/problem8.pddl",
+   "sha256": "08eb6bfb497cf92ba3c313482268eee0a58e33fcacf105a065028bb138713cf3",
+   "bytes": 3407
+  },
+  {
+   "source": "pddlgym/pddl/manyferry/problem9.pddl",
+   "saved_as": "sources/manyferry/problems/train/problem9.pddl",
+   "sha256": "4e7c2ff69515d5ae8f225a26bce6e682b2be7cd639b78ba108d0af4f89709ac1",
+   "bytes": 3384
+  },
+  {
+   "source": "pddlgym/pddl/manyferry/problem10.pddl",
+   "saved_as": "sources/manyferry/problems/train/problem10.pddl",
+   "sha256": "68621578640a45cfb2be5259354992821c0616b9cfae2b120a9e50a789deab0d",
+   "bytes": 2513
+  },
+  {
+   "source": "pddlgym/pddl/manyferry/problem11.pddl",
+   "saved_as": "sources/manyferry/problems/train/problem11.pddl",
+   "sha256": "941c0699b3e2af62a3091539447b55398b1eb894621a1984af631daf122008b6",
+   "bytes": 2512
+  },
+  {
+   "source": "pddlgym/pddl/manyferry/problem12.pddl",
+   "saved_as": "sources/manyferry/problems/train/problem12.pddl",
+   "sha256": "17dd03c1a00ce3072e93be0af052936a67950b70af18f0ae5711a79cd4d7a2af",
+   "bytes": 3387
+  },
+  {
+   "source": "pddlgym/pddl/manyferry/problem13.pddl",
+   "saved_as": "sources/manyferry/problems/train/problem13.pddl",
+   "sha256": "9d7da607e8807428324702f55470d41bf43e675b8953a07f7c6355bef71a59ba",
+   "bytes": 1845
+  },
+  {
+   "source": "pddlgym/pddl/manyferry/problem14.pddl",
+   "saved_as": "sources/manyferry/problems/train/problem14.pddl",
+   "sha256": "ac0d1fc7a5eab618cba368522ae16775a29f87340b224ea285504cc4565d448b",
+   "bytes": 2468
+  },
+  {
+   "source": "pddlgym/pddl/manyferry/problem15.pddl",
+   "saved_as": "sources/manyferry/problems/train/problem15.pddl",
+   "sha256": "056887211d90606195555275cda3ef35bbd09e18cbda12f1a5385781ff8b5334",
+   "bytes": 2919
+  },
+  {
+   "source": "pddlgym/pddl/manyferry/problem16.pddl",
+   "saved_as": "sources/manyferry/problems/train/problem16.pddl",
+   "sha256": "ec5d6844f0efa548ff30d1cfee7d0361b2d2cfc769c4f18b767aa35c9cc805e7",
+   "bytes": 2965
+  },
+  {
+   "source": "pddlgym/pddl/manyferry/problem17.pddl",
+   "saved_as": "sources/manyferry/problems/train/problem17.pddl",
+   "sha256": "9e64783dd61865befd971150459a10d3a33362e6d1abd557ad74c29707715f02",
+   "bytes": 3384
+  },
+  {
+   "source": "pddlgym/pddl/manyferry/problem18.pddl",
+   "saved_as": "sources/manyferry/problems/train/problem18.pddl",
+   "sha256": "dd48a6e81973d5176165e05028dbde0ea5a0c1d96127641485ef09ed6c868896",
+   "bytes": 1822
+  },
+  {
+   "source": "pddlgym/pddl/manyferry/problem19.pddl",
+   "saved_as": "sources/manyferry/problems/train/problem19.pddl",
+   "sha256": "fe75861dd1347bc96dcb59eac906fc77476d146272e68bb2c64ac3a6c53ea4f1",
+   "bytes": 3337
+  },
+  {
+   "source": "pddlgym/pddl/manyferry/problem20.pddl",
+   "saved_as": "sources/manyferry/problems/train/problem20.pddl",
+   "sha256": "2f178cd04655521f0ef3748cd084e05db51c9783fae553ad621aa2b329df54c0",
+   "bytes": 2898
+  },
+  {
+   "source": "pddlgym/pddl/manyferry/problem21.pddl",
+   "saved_as": "sources/manyferry/problems/train/problem21.pddl",
+   "sha256": "ad525b2c1c8be9237065ad4f1c4f0571a019e0e53caecb91c73f2b66861a7020",
+   "bytes": 2184
+  },
+  {
+   "source": "pddlgym/pddl/manyferry/problem22.pddl",
+   "saved_as": "sources/manyferry/problems/train/problem22.pddl",
+   "sha256": "afd52f4edc5f76c29349e975c6a87ed9b230bcd84eaab3a1c33dd53849a44ee5",
+   "bytes": 2161
+  },
+  {
+   "source": "pddlgym/pddl/manyferry/problem23.pddl",
+   "saved_as": "sources/manyferry/problems/train/problem23.pddl",
+   "sha256": "844b75babc7f857fa98277ac4dfb01ef6471dd219ae497ea62b2a5009f19e84e",
+   "bytes": 1799
+  },
+  {
+   "source": "pddlgym/pddl/manyferry/problem24.pddl",
+   "saved_as": "sources/manyferry/problems/train/problem24.pddl",
+   "sha256": "675837c8433e72a56087ab1486ec58b9cc953491d168bd47a0ebc5ea416329b1",
+   "bytes": 2138
+  },
+  {
+   "source": "pddlgym/pddl/manyferry/problem25.pddl",
+   "saved_as": "sources/manyferry/problems/train/problem25.pddl",
+   "sha256": "3a494c0bdf05d21cfdb2187fadaf8db5f676c52dfd3a92b926c5ca82e061747d",
+   "bytes": 2896
+  },
+  {
+   "source": "pddlgym/pddl/manyferry/problem26.pddl",
+   "saved_as": "sources/manyferry/problems/train/problem26.pddl",
+   "sha256": "9002d6c28f4676e06a0b266d34f138b840beae41c7be3f88d111754db4a59585",
+   "bytes": 2559
+  },
+  {
+   "source": "pddlgym/pddl/manyferry/problem27.pddl",
+   "saved_as": "sources/manyferry/problems/train/problem27.pddl",
+   "sha256": "ff98e557574c935eb56151b4aece4d491a2e0cae497c56ed90e09adff45611f7",
+   "bytes": 1822
+  },
+  {
+   "source": "pddlgym/pddl/manyferry/problem28.pddl",
+   "saved_as": "sources/manyferry/problems/train/problem28.pddl",
+   "sha256": "039408b6a93fe8e714dd067a82205a4090d1f641d2571acea5770bd5e87b92f2",
+   "bytes": 3336
+  },
+  {
+   "source": "pddlgym/pddl/manyferry/problem29.pddl",
+   "saved_as": "sources/manyferry/problems/train/problem29.pddl",
+   "sha256": "d5cb4498094231c6d90e0350c08f2a745d3e90f4f7692a24eb675b605c15d4e7",
+   "bytes": 3360
+  },
+  {
+   "source": "pddlgym/pddl/manyferry/problem30.pddl",
+   "saved_as": "sources/manyferry/problems/train/problem30.pddl",
+   "sha256": "9bfe76153a07f72ce77c247fce2739da7fbe1d3a71982ef49d6a3f0a8c0dbb03",
+   "bytes": 2490
+  },
+  {
+   "source": "pddlgym/pddl/manyferry/problem31.pddl",
+   "saved_as": "sources/manyferry/problems/train/problem31.pddl",
+   "sha256": "f39f850cf59cad555f66a9f0197f856ee3a5d5bbb6228d3fab11f2e3b35a7803",
+   "bytes": 3336
+  },
+  {
+   "source": "pddlgym/pddl/manyferry/problem32.pddl",
+   "saved_as": "sources/manyferry/problems/train/problem32.pddl",
+   "sha256": "b0e283d9429a75fd17d68efedeb821a861d7e2decbac13aeca77c556135b15d8",
+   "bytes": 3384
+  },
+  {
+   "source": "pddlgym/pddl/manyferry/problem33.pddl",
+   "saved_as": "sources/manyferry/problems/train/problem33.pddl",
+   "sha256": "e8e4d5d916c06e17c09346a552266073f251a5b3ff52f63d24f3fcdba38c47c2",
+   "bytes": 2943
+  },
+  {
+   "source": "pddlgym/pddl/manyferry/problem34.pddl",
+   "saved_as": "sources/manyferry/problems/train/problem34.pddl",
+   "sha256": "c6a1b84878384657fe8b3d70bfd10ddd9eb02fb1d241c78abff66a7b25979932",
+   "bytes": 2920
+  },
+  {
+   "source": "pddlgym/pddl/manyferry/problem35.pddl",
+   "saved_as": "sources/manyferry/problems/train/problem35.pddl",
+   "sha256": "3f68b0028900adf06e44601e168b5de4d48395423cfd5e7fdf201ce599527367",
+   "bytes": 1753
+  },
+  {
+   "source": "pddlgym/pddl/manyferry/problem36.pddl",
+   "saved_as": "sources/manyferry/problems/train/problem36.pddl",
+   "sha256": "a09cc9b221b01e8ff60b485f525c501891ce1ab9b82414300b638657aac6dcd9",
+   "bytes": 2557
+  },
+  {
+   "source": "pddlgym/pddl/manyferry/problem37.pddl",
+   "saved_as": "sources/manyferry/problems/train/problem37.pddl",
+   "sha256": "be418223471f2dcfd21087b005c68ef124f8210375263ff00925f01551f71c11",
+   "bytes": 3315
+  },
+  {
+   "source": "pddlgym/pddl/manyferry/problem38.pddl",
+   "saved_as": "sources/manyferry/problems/train/problem38.pddl",
+   "sha256": "7929d78ee6632f4cfd568b2c7c253247e7fbd6fe8c161f68f546549aab8d2d55",
+   "bytes": 2140
+  },
+  {
+   "source": "pddlgym/pddl/manyferry/problem39.pddl",
+   "saved_as": "sources/manyferry/problems/train/problem39.pddl",
+   "sha256": "06abbe8e91a6afc09ab5c174a8af61283ad353c7e2965bcf803479033afcb55e",
+   "bytes": 2467
+  },
+  {
+   "source": "pddlgym/pddl/manyferry_test/problem40.pddl",
+   "saved_as": "sources/manyferry/problems/test/problem40.pddl",
+   "sha256": "4ab9260236a82bf50cbaba2745fb6ad1cce19592e9afb6e70caacb0aa4d356d3",
+   "bytes": 1191035
+  },
+  {
+   "source": "pddlgym/pddl/manyferry_test/problem41.pddl",
+   "saved_as": "sources/manyferry/problems/test/problem41.pddl",
+   "sha256": "00be098313336554b37b04f9b47a0e65b5ce43612300993dc9404d1f1a3fecf1",
+   "bytes": 1144324
+  },
+  {
+   "source": "pddlgym/pddl/manyferry_test/problem42.pddl",
+   "saved_as": "sources/manyferry/problems/test/problem42.pddl",
+   "sha256": "d953272efdb1267c8d28fbcb85a05aa73e8c67bd62c097138b6e89868c32f383",
+   "bytes": 1288182
+  },
+  {
+   "source": "pddlgym/pddl/manyferry_test/problem43.pddl",
+   "saved_as": "sources/manyferry/problems/test/problem43.pddl",
+   "sha256": "786b95b7e50f04886630b7a0deffd28c90fee7981267489bc49cef0948357b46",
+   "bytes": 1258864
+  },
+  {
+   "source": "pddlgym/pddl/manyferry_test/problem44.pddl",
+   "saved_as": "sources/manyferry/problems/test/problem44.pddl",
+   "sha256": "f82ea87dadd76f1a27833c7641d7eb238f61f00b8a2b00f3f6a6a3c87b6f0497",
+   "bytes": 1210378
+  },
+  {
+   "source": "pddlgym/pddl/manyferry_test/problem45.pddl",
+   "saved_as": "sources/manyferry/problems/test/problem45.pddl",
+   "sha256": "1f15eb349db93c0a5595d3b76400195a016655a891626ace9aa2fbd535c52008",
+   "bytes": 1200512
+  },
+  {
+   "source": "pddlgym/pddl/manyferry_test/problem46.pddl",
+   "saved_as": "sources/manyferry/problems/test/problem46.pddl",
+   "sha256": "6cf683f96eaaf097760af7978325e3422aa84a7d575b85b1970e0bd27f71afbd",
+   "bytes": 1229494
+  },
+  {
+   "source": "pddlgym/pddl/manyferry_test/problem47.pddl",
+   "saved_as": "sources/manyferry/problems/test/problem47.pddl",
+   "sha256": "41ad99b8e8d76c8f3de854b3709da7167c349d89d0d4a29b8ccc3d5fd6eb5942",
+   "bytes": 1307783
+  },
+  {
+   "source": "pddlgym/pddl/manyferry_test/problem48.pddl",
+   "saved_as": "sources/manyferry/problems/test/problem48.pddl",
+   "sha256": "dfdd2c1876f0db885f3b9806b13ba3a7d14b020c03fd003224dc4fd0c5962239",
+   "bytes": 1278333
+  },
+  {
+   "source": "pddlgym/pddl/manyferry_test/problem49.pddl",
+   "saved_as": "sources/manyferry/problems/test/problem49.pddl",
+   "sha256": "6754fdf2b5d6b9602e8b56d3518d58d6367255a61138b9f4e2812517ffeb7ab6",
+   "bytes": 1317899
+  },
+  {
+   "source": "pddlgym/pddl/manygrid.pddl",
+   "saved_as": "sources/manygrid/domain.pddl",
+   "sha256": "cdfe105b11f6a47badca0c1b667631e4ef9d3132730aaf59d52d133eef1ac07a",
+   "bytes": 1732
+  },
+  {
+   "source": "pddlgym/pddl/manygrid/problem0.pddl",
+   "saved_as": "sources/manygrid/problems/train/problem0.pddl",
+   "sha256": "248e1b6db3f2c0e9439ba40c936f26b81beaacd957c1951519bc92fccaee0128",
+   "bytes": 18046
+  },
+  {
+   "source": "pddlgym/pddl/manygrid/problem1.pddl",
+   "saved_as": "sources/manygrid/problems/train/problem1.pddl",
+   "sha256": "2b971319858debb912dec7e1eac5eedff59d7b8f7f51365c7b20c4437ef136a8",
+   "bytes": 18084
+  },
+  {
+   "source": "pddlgym/pddl/manygrid/problem2.pddl",
+   "saved_as": "sources/manygrid/problems/train/problem2.pddl",
+   "sha256": "f3d0f03a608b925706442f6779f037d1c0a1662c7c9d567f357a74ad28ec09bd",
+   "bytes": 18071
+  },
+  {
+   "source": "pddlgym/pddl/manygrid/problem3.pddl",
+   "saved_as": "sources/manygrid/problems/train/problem3.pddl",
+   "sha256": "203e6293b9544a1f70442f2d8353d129fecdc1267d500a2457481862c51a6bc3",
+   "bytes": 18038
+  },
+  {
+   "source": "pddlgym/pddl/manygrid/problem4.pddl",
+   "saved_as": "sources/manygrid/problems/train/problem4.pddl",
+   "sha256": "a1c69afa491b5c3fe0d8ef46efdece820a7989525abb0ff13338c7c313c403b5",
+   "bytes": 18103
+  },
+  {
+   "source": "pddlgym/pddl/manygrid/problem5.pddl",
+   "saved_as": "sources/manygrid/problems/train/problem5.pddl",
+   "sha256": "d760da699bdcd376da307780f0849034d12c51dd0c8329ef9d0885309deae51b",
+   "bytes": 18093
+  },
+  {
+   "source": "pddlgym/pddl/manygrid/problem6.pddl",
+   "saved_as": "sources/manygrid/problems/train/problem6.pddl",
+   "sha256": "76df07de6b19b10f68adc80f474643f0f36b35e5d788f656396f8b5f504707d6",
+   "bytes": 18070
+  },
+  {
+   "source": "pddlgym/pddl/manygrid/problem7.pddl",
+   "saved_as": "sources/manygrid/problems/train/problem7.pddl",
+   "sha256": "810a44bd0c19d0ff1ceb60384c8a350d3bc2642a76cf1e40efd8e762e397e1f6",
+   "bytes": 18089
+  },
+  {
+   "source": "pddlgym/pddl/manygrid/problem8.pddl",
+   "saved_as": "sources/manygrid/problems/train/problem8.pddl",
+   "sha256": "08b176016ace8fe580f67c271077a27b804cde48fb52dc1a78115657a60533c3",
+   "bytes": 18091
+  },
+  {
+   "source": "pddlgym/pddl/manygrid/problem9.pddl",
+   "saved_as": "sources/manygrid/problems/train/problem9.pddl",
+   "sha256": "aaa4105bc66017d12d3b26e663d389df32bf735b8468eb814031d2da820359d4",
+   "bytes": 18100
+  },
+  {
+   "source": "pddlgym/pddl/manygrid/problem10.pddl",
+   "saved_as": "sources/manygrid/problems/train/problem10.pddl",
+   "sha256": "06d966c190c42656eade514b1ebd06b73f3c8843b2c3ab2cbd0c5cd90edad3a0",
+   "bytes": 18087
+  },
+  {
+   "source": "pddlgym/pddl/manygrid/problem11.pddl",
+   "saved_as": "sources/manygrid/problems/train/problem11.pddl",
+   "sha256": "b77264411b237213d5a59eb38174fd8fe92531b54f804801077f26b770bb51ed",
+   "bytes": 18093
+  },
+  {
+   "source": "pddlgym/pddl/manygrid/problem12.pddl",
+   "saved_as": "sources/manygrid/problems/train/problem12.pddl",
+   "sha256": "921d741b5c3833c54e8a142d9f009c9089f7dad5f33c7f0120479c1aedb43414",
+   "bytes": 18027
+  },
+  {
+   "source": "pddlgym/pddl/manygrid/problem13.pddl",
+   "saved_as": "sources/manygrid/problems/train/problem13.pddl",
+   "sha256": "a93f061fea95355f8ce70028ad029c0491c6025a8adebf9f2f730814595b25c5",
+   "bytes": 18022
+  },
+  {
+   "source": "pddlgym/pddl/manygrid/problem14.pddl",
+   "saved_as": "sources/manygrid/problems/train/problem14.pddl",
+   "sha256": "4c94236501f87d70dd4196432ca251d3a210c21debcb06c3f04c464959715eb0",
+   "bytes": 18067
+  },
+  {
+   "source": "pddlgym/pddl/manygrid/problem15.pddl",
+   "saved_as": "sources/manygrid/problems/train/problem15.pddl",
+   "sha256": "9175aeeeb81a789741fe08bd8d868e86c2cc425d04e405c73891e25b5fc6a7f1",
+   "bytes": 18123
+  },
+  {
+   "source": "pddlgym/pddl/manygrid/problem16.pddl",
+   "saved_as": "sources/manygrid/problems/train/problem16.pddl",
+   "sha256": "3b1a1a960886ff1ca674f66f3dae200f1d6f51149c7f5a91eed3c306615760dd",
+   "bytes": 18089
+  },
+  {
+   "source": "pddlgym/pddl/manygrid/problem17.pddl",
+   "saved_as": "sources/manygrid/problems/train/problem17.pddl",
+   "sha256": "3fc1bb615dbf0dfeece426b0603691a15efe85edaedb2157f97158373c124779",
+   "bytes": 18111
+  },
+  {
+   "source": "pddlgym/pddl/manygrid/problem18.pddl",
+   "saved_as": "sources/manygrid/problems/train/problem18.pddl",
+   "sha256": "1dd6265821d0f0cb2f648a490b02622296c4c6dea426fd5368041b54350b83e1",
+   "bytes": 18069
+  },
+  {
+   "source": "pddlgym/pddl/manygrid/problem19.pddl",
+   "saved_as": "sources/manygrid/problems/train/problem19.pddl",
+   "sha256": "eff830cebeb7f051e6f0f7b91700ea0e55f426f15c9650ae12dfeeea8e823eae",
+   "bytes": 18099
+  },
+  {
+   "source": "pddlgym/pddl/manygrid/problem20.pddl",
+   "saved_as": "sources/manygrid/problems/train/problem20.pddl",
+   "sha256": "ec9dd9ecc6279191fa787b172d48df5e199b1d4e610302056f746390ab2285dd",
+   "bytes": 18180
+  },
+  {
+   "source": "pddlgym/pddl/manygrid/problem21.pddl",
+   "saved_as": "sources/manygrid/problems/train/problem21.pddl",
+   "sha256": "d436dce26e689ff79f6d746d62cac44381ddc9c447331f59aa44ab41b1f025e4",
+   "bytes": 18157
+  },
+  {
+   "source": "pddlgym/pddl/manygrid/problem22.pddl",
+   "saved_as": "sources/manygrid/problems/train/problem22.pddl",
+   "sha256": "adf91bb31e7cc69171671a1e8c28b635bf78d1243621c75ed285c2eb09c98962",
+   "bytes": 18124
+  },
+  {
+   "source": "pddlgym/pddl/manygrid/problem23.pddl",
+   "saved_as": "sources/manygrid/problems/train/problem23.pddl",
+   "sha256": "402f46f986d32474b43b176e99669f28b31d47c98c65fa943e312911e5a02095",
+   "bytes": 18108
+  },
+  {
+   "source": "pddlgym/pddl/manygrid/problem24.pddl",
+   "saved_as": "sources/manygrid/problems/train/problem24.pddl",
+   "sha256": "18820e84ff3938e33cfd6a4b854952ee3c6deb1402012ed20bf2ea8a49309d77",
+   "bytes": 18086
+  },
+  {
+   "source": "pddlgym/pddl/manygrid/problem25.pddl",
+   "saved_as": "sources/manygrid/problems/train/problem25.pddl",
+   "sha256": "3e98f594a563c6cfa42a221b8c5403b1b20d9fd83050454085bb65805266f825",
+   "bytes": 18066
+  },
+  {
+   "source": "pddlgym/pddl/manygrid/problem26.pddl",
+   "saved_as": "sources/manygrid/problems/train/problem26.pddl",
+   "sha256": "b178f63b82468befce78400d11a742d0ef3279dc3fb22e87e0ff7c49e48ee8ad",
+   "bytes": 18146
+  },
+  {
+   "source": "pddlgym/pddl/manygrid/problem27.pddl",
+   "saved_as": "sources/manygrid/problems/train/problem27.pddl",
+   "sha256": "a5f5616f422c9d82f5e07fe418708c75623843773c91c68518c6fd52ae154086",
+   "bytes": 18110
+  },
+  {
+   "source": "pddlgym/pddl/manygrid/problem28.pddl",
+   "saved_as": "sources/manygrid/problems/train/problem28.pddl",
+   "sha256": "fdbd352d65743c195332ba99f2b5c139e210775d379970a52327a691f7374006",
+   "bytes": 18073
+  },
+  {
+   "source": "pddlgym/pddl/manygrid/problem29.pddl",
+   "saved_as": "sources/manygrid/problems/train/problem29.pddl",
+   "sha256": "ad0de5cb0b3ffed9c6880681071f8a5f579bdd9c03d052d24ffbc8773e1bf6fa",
+   "bytes": 18136
+  },
+  {
+   "source": "pddlgym/pddl/manygrid/problem30.pddl",
+   "saved_as": "sources/manygrid/problems/train/problem30.pddl",
+   "sha256": "63715314fab40d19ef8c446a77c7cba258c8411855d8f38fa22cde1ec3383a8c",
+   "bytes": 18032
+  },
+  {
+   "source": "pddlgym/pddl/manygrid/problem31.pddl",
+   "saved_as": "sources/manygrid/problems/train/problem31.pddl",
+   "sha256": "088f4868511346edb693b590ff27ec9d2d6ed5696136090c04ce749f3fecdb47",
+   "bytes": 18071
+  },
+  {
+   "source": "pddlgym/pddl/manygrid/problem32.pddl",
+   "saved_as": "sources/manygrid/problems/train/problem32.pddl",
+   "sha256": "b80f00acf212bd3b10cdbcf5db33e6cfa94363e7b813ccad450cc5d295775ffc",
+   "bytes": 18148
+  },
+  {
+   "source": "pddlgym/pddl/manygrid/problem33.pddl",
+   "saved_as": "sources/manygrid/problems/train/problem33.pddl",
+   "sha256": "dd80ed3d0fc30dacf8aedf7523d9d0701c61696136c98eeff4d8407efafef510",
+   "bytes": 18166
+  },
+  {
+   "source": "pddlgym/pddl/manygrid/problem34.pddl",
+   "saved_as": "sources/manygrid/problems/train/problem34.pddl",
+   "sha256": "d20446a89a07f10c2dde6e07cdd3b9293e39816a81d1dcf78ecc40280db43cd6",
+   "bytes": 18103
+  },
+  {
+   "source": "pddlgym/pddl/manygrid/problem35.pddl",
+   "saved_as": "sources/manygrid/problems/train/problem35.pddl",
+   "sha256": "900ed0695982035a8b78d19869397ad3d5996039a33122564f4d619b87c566c9",
+   "bytes": 18128
+  },
+  {
+   "source": "pddlgym/pddl/manygrid/problem36.pddl",
+   "saved_as": "sources/manygrid/problems/train/problem36.pddl",
+   "sha256": "5e8349ad51a280e796e71ec66f40f23c17e5ed2a3c8243904d5f8619c04ecb8d",
+   "bytes": 18071
+  },
+  {
+   "source": "pddlgym/pddl/manygrid/problem37.pddl",
+   "saved_as": "sources/manygrid/problems/train/problem37.pddl",
+   "sha256": "b93f8ab022e05ffcd98f9f18a171cbc37605152679e4fd6a1e6f70dde7ed9271",
+   "bytes": 18129
+  },
+  {
+   "source": "pddlgym/pddl/manygrid/problem38.pddl",
+   "saved_as": "sources/manygrid/problems/train/problem38.pddl",
+   "sha256": "a63cc53f0834c9005d15530c19b4579556491716efd79eaeb1b94f32f4e077ca",
+   "bytes": 18087
+  },
+  {
+   "source": "pddlgym/pddl/manygrid/problem39.pddl",
+   "saved_as": "sources/manygrid/problems/train/problem39.pddl",
+   "sha256": "63adbb865382444aa3cb52f082cfd8e4f2a7cf288d6ae5a849ada6b0e876a7c3",
+   "bytes": 18122
+  },
+  {
+   "source": "pddlgym/pddl/manygrid_test/problem40.pddl",
+   "saved_as": "sources/manygrid/problems/test/problem40.pddl",
+   "sha256": "8a396ef9b60b5af11eb11581d956a517373be5a4cfe206e2190f41c5047f6a35",
+   "bytes": 18140
+  },
+  {
+   "source": "pddlgym/pddl/manygrid_test/problem41.pddl",
+   "saved_as": "sources/manygrid/problems/test/problem41.pddl",
+   "sha256": "bdcebe2c2b422693c0eda4c57a36fe542edeed39ea9b5734c87bfab00c10d9d3",
+   "bytes": 18050
+  },
+  {
+   "source": "pddlgym/pddl/manygrid_test/problem42.pddl",
+   "saved_as": "sources/manygrid/problems/test/problem42.pddl",
+   "sha256": "f0b894accf7b7b64d3e77df8404525b2f32afeefc544bdda7ac80cfe1b0e1fb7",
+   "bytes": 18060
+  },
+  {
+   "source": "pddlgym/pddl/manygrid_test/problem43.pddl",
+   "saved_as": "sources/manygrid/problems/test/problem43.pddl",
+   "sha256": "d7825a1b657363ca9826f1fb2ff9f68f9e1a618f43f01b64ce8572f57bc2cfa9",
+   "bytes": 18105
+  },
+  {
+   "source": "pddlgym/pddl/manygrid_test/problem44.pddl",
+   "saved_as": "sources/manygrid/problems/test/problem44.pddl",
+   "sha256": "f58e243e2f188c7bb8fdeffdeebc87f1d0485ab0a83bdc35a78f0827992f5ba6",
+   "bytes": 18089
+  },
+  {
+   "source": "pddlgym/pddl/manygrid_test/problem45.pddl",
+   "saved_as": "sources/manygrid/problems/test/problem45.pddl",
+   "sha256": "5ad34de6683ae48daaba26d937584e41085e4503540f6a7be2efcb95d5a551d7",
+   "bytes": 18067
+  },
+  {
+   "source": "pddlgym/pddl/manygrid_test/problem46.pddl",
+   "saved_as": "sources/manygrid/problems/test/problem46.pddl",
+   "sha256": "bfef60bb8b174a3b5c4465600fd665d0167282addaac421d5218cf84848ed2f9",
+   "bytes": 18161
+  },
+  {
+   "source": "pddlgym/pddl/manygrid_test/problem47.pddl",
+   "saved_as": "sources/manygrid/problems/test/problem47.pddl",
+   "sha256": "9d98b8d751d38ccfd09365f005eda9dd0f71f8bb6f23328c3929e356deb32758",
+   "bytes": 18103
+  },
+  {
+   "source": "pddlgym/pddl/manygrid_test/problem48.pddl",
+   "saved_as": "sources/manygrid/problems/test/problem48.pddl",
+   "sha256": "f16997db05e35e5956a570cd5fec9b20bb0f0d4277016fb757871796bc360693",
+   "bytes": 18068
+  },
+  {
+   "source": "pddlgym/pddl/manygrid_test/problem49.pddl",
+   "saved_as": "sources/manygrid/problems/test/problem49.pddl",
+   "sha256": "dfd9af559ce32e6c8a6e96424a304cf56b68b8ec5ee2949a174f7dc62b8bccd9",
+   "bytes": 18070
+  },
+  {
+   "source": "pddlgym/pddl/manymiconic.pddl",
+   "saved_as": "sources/manymiconic/domain.pddl",
+   "sha256": "86b87cb9bc936e78f711cc703c07850ef9fb787aaa4cb4d98cb5f04ea42fa9bf",
+   "bytes": 1283
+  },
+  {
+   "source": "pddlgym/pddl/manymiconic/problem0.pddl",
+   "saved_as": "sources/manymiconic/problems/train/problem0.pddl",
+   "sha256": "7977fc001bbd5a4a448aa0a582030ac635c73ee88a7ca9303fb53d2d45be8426",
+   "bytes": 8999
+  },
+  {
+   "source": "pddlgym/pddl/manymiconic/problem1.pddl",
+   "saved_as": "sources/manymiconic/problems/train/problem1.pddl",
+   "sha256": "0f8e1bd4ae3016ad0578f6d7d95b89b262012dea96590d73bee0ba966a959717",
+   "bytes": 12582
+  },
+  {
+   "source": "pddlgym/pddl/manymiconic/problem2.pddl",
+   "saved_as": "sources/manymiconic/problems/train/problem2.pddl",
+   "sha256": "e9cb1dca37a19003920d3539abfb3bc3c91faab302222b5edd18ca74fc1d76ea",
+   "bytes": 5188
+  },
+  {
+   "source": "pddlgym/pddl/manymiconic/problem3.pddl",
+   "saved_as": "sources/manymiconic/problems/train/problem3.pddl",
+   "sha256": "80198e38195b819c2211aeecb85d406571aa7f5f5c920e63f2ead5280efb0322",
+   "bytes": 10126
+  },
+  {
+   "source": "pddlgym/pddl/manymiconic/problem4.pddl",
+   "saved_as": "sources/manymiconic/problems/train/problem4.pddl",
+   "sha256": "c6bc44b909c8e63cbf9a3dcce4b88b379c115b1261801a0c2c836303210d463f",
+   "bytes": 13917
+  },
+  {
+   "source": "pddlgym/pddl/manymiconic/problem5.pddl",
+   "saved_as": "sources/manymiconic/problems/train/problem5.pddl",
+   "sha256": "750f599be9442a744bdb5f1a3714ab06a138d2b02079207381c0caa5133cf9fe",
+   "bytes": 5189
+  },
+  {
+   "source": "pddlgym/pddl/manymiconic/problem6.pddl",
+   "saved_as": "sources/manymiconic/problems/train/problem6.pddl",
+   "sha256": "c441d51da74abf2b393e37acff06006703d475206f59a8f0cba231838b1e8caa",
+   "bytes": 4408
+  },
+  {
+   "source": "pddlgym/pddl/manymiconic/problem7.pddl",
+   "saved_as": "sources/manymiconic/problems/train/problem7.pddl",
+   "sha256": "bd0418015767d5606069af0580a90f69614054e4f4cba9c1fa8be7438c37798a",
+   "bytes": 7944
+  },
+  {
+   "source": "pddlgym/pddl/manymiconic/problem8.pddl",
+   "saved_as": "sources/manymiconic/problems/train/problem8.pddl",
+   "sha256": "5f73ab8b10f4b87b071ef5b1405e69ca6122f0de55f57bc812b810b3791069ae",
+   "bytes": 7943
+  },
+  {
+   "source": "pddlgym/pddl/manymiconic/problem9.pddl",
+   "saved_as": "sources/manymiconic/problems/train/problem9.pddl",
+   "sha256": "65a52bf819642170787f0be794903c9400a16dcabdc9fe044426fe40e098f51e",
+   "bytes": 8999
+  },
+  {
+   "source": "pddlgym/pddl/manymiconic/problem10.pddl",
+   "saved_as": "sources/manymiconic/problems/train/problem10.pddl",
+   "sha256": "ae2c01b0b993b606d900d79041cd645282b4e623864a7ed9134f256c96fe6b42",
+   "bytes": 13917
+  },
+  {
+   "source": "pddlgym/pddl/manymiconic/problem11.pddl",
+   "saved_as": "sources/manymiconic/problems/train/problem11.pddl",
+   "sha256": "bd99826562b7dcf60e4d393429c6bca8ff7fb90d01107076f2f4c76311c4241e",
+   "bytes": 3697
+  },
+  {
+   "source": "pddlgym/pddl/manymiconic/problem12.pddl",
+   "saved_as": "sources/manymiconic/problems/train/problem12.pddl",
+   "sha256": "64b3feb24db9e8dd69f50a69d18a16be4c2e2a35d1b120307de94e371c65a67c",
+   "bytes": 9000
+  },
+  {
+   "source": "pddlgym/pddl/manymiconic/problem13.pddl",
+   "saved_as": "sources/manymiconic/problems/train/problem13.pddl",
+   "sha256": "38ca196ecaad0bf4615546ff92d7f16dcfd8f494f2a71b6a0fe95a2d2a79c5f8",
+   "bytes": 13916
+  },
+  {
+   "source": "pddlgym/pddl/manymiconic/problem14.pddl",
+   "saved_as": "sources/manymiconic/problems/train/problem14.pddl",
+   "sha256": "e7547b92a91f2aff3695d237da11da1d4f450f4de854178eb37efe2029787afb",
+   "bytes": 10124
+  },
+  {
+   "source": "pddlgym/pddl/manymiconic/problem15.pddl",
+   "saved_as": "sources/manymiconic/problems/train/problem15.pddl",
+   "sha256": "7734462f757a0d699ba1bbd483204722f6b8b8bbca4cb0f9f4bb307f9a83139c",
+   "bytes": 3697
+  },
+  {
+   "source": "pddlgym/pddl/manymiconic/problem16.pddl",
+   "saved_as": "sources/manymiconic/problems/train/problem16.pddl",
+   "sha256": "ca905950812cea1a13790a9e10129552a5ea08f0b844f7f6a99511db155e4259",
+   "bytes": 11320
+  },
+  {
+   "source": "pddlgym/pddl/manymiconic/problem17.pddl",
+   "saved_as": "sources/manymiconic/problems/train/problem17.pddl",
+   "sha256": "557e71586cf570affcfad1a1faa9328678ac64c9fff7a3caa051f08d062dd1df",
+   "bytes": 10127
+  },
+  {
+   "source": "pddlgym/pddl/manymiconic/problem18.pddl",
+   "saved_as": "sources/manymiconic/problems/train/problem18.pddl",
+   "sha256": "9c9eca0911fa08cc9d27b4aeb171f0f5614effc1b448453fc465db4a8d2a21d5",
+   "bytes": 6958
+  },
+  {
+   "source": "pddlgym/pddl/manymiconic/problem19.pddl",
+   "saved_as": "sources/manymiconic/problems/train/problem19.pddl",
+   "sha256": "2c99ad3df8cb5304963302587171cc2fe43ab7d86038caf7b192de06a0a54b16",
+   "bytes": 3697
+  },
+  {
+   "source": "pddlgym/pddl/manymiconic/problem20.pddl",
+   "saved_as": "sources/manymiconic/problems/train/problem20.pddl",
+   "sha256": "76e25f464c837621b351f59bb4dd487e854333ca473938473b00faa834578aed",
+   "bytes": 3697
+  },
+  {
+   "source": "pddlgym/pddl/manymiconic/problem21.pddl",
+   "saved_as": "sources/manymiconic/problems/train/problem21.pddl",
+   "sha256": "4d7924a3c28d1e9f582153a75f80a05feabb023b23f527a89bf15e8b1cd3da5e",
+   "bytes": 4408
+  },
+  {
+   "source": "pddlgym/pddl/manymiconic/problem22.pddl",
+   "saved_as": "sources/manymiconic/problems/train/problem22.pddl",
+   "sha256": "195a867800b14c02c64f1bf885b86fcd4839b106ced698f653a5b8283da83c10",
+   "bytes": 6037
+  },
+  {
+   "source": "pddlgym/pddl/manymiconic/problem23.pddl",
+   "saved_as": "sources/manymiconic/problems/train/problem23.pddl",
+   "sha256": "9dae80b491a9c9aa2b8cd229649f14013e889ad6a2e01a01ca54fb0f5323c455",
+   "bytes": 5188
+  },
+  {
+   "source": "pddlgym/pddl/manymiconic/problem24.pddl",
+   "saved_as": "sources/manymiconic/problems/train/problem24.pddl",
+   "sha256": "8788bdf773a325f4c45ffe99ace775e21f271fb8c29965b2775ed062343cec45",
+   "bytes": 6955
+  },
+  {
+   "source": "pddlgym/pddl/manymiconic/problem25.pddl",
+   "saved_as": "sources/manymiconic/problems/train/problem25.pddl",
+   "sha256": "4c85d97851ba358d32a02a9d6663fffd9cd8bfb3eee999e322f9c2ce5ec44395",
+   "bytes": 9001
+  },
+  {
+   "source": "pddlgym/pddl/manymiconic/problem26.pddl",
+   "saved_as": "sources/manymiconic/problems/train/problem26.pddl",
+   "sha256": "198bebd332c6005b96f74a3b817257ad4ac66bfd081023759982c1e70fd732f0",
+   "bytes": 9000
+  },
+  {
+   "source": "pddlgym/pddl/manymiconic/problem27.pddl",
+   "saved_as": "sources/manymiconic/problems/train/problem27.pddl",
+   "sha256": "2bb2d74de0ac7ac2e86ddfa6e160708c1bda26ce5739d1bb19cb967827710cfd",
+   "bytes": 12583
+  },
+  {
+   "source": "pddlgym/pddl/manymiconic/problem28.pddl",
+   "saved_as": "sources/manymiconic/problems/train/problem28.pddl",
+   "sha256": "259b9f94b57718d4b8715038585df63c9088968160d1ea1b6e731a156e721310",
+   "bytes": 6957
+  },
+  {
+   "source": "pddlgym/pddl/manymiconic/problem29.pddl",
+   "saved_as": "sources/manymiconic/problems/train/problem29.pddl",
+   "sha256": "147b24ce6db50b37628ae4fd19e072311dcfb44a09466b115d0b5960d649d68c",
+   "bytes": 9000
+  },
+  {
+   "source": "pddlgym/pddl/manymiconic/problem30.pddl",
+   "saved_as": "sources/manymiconic/problems/train/problem30.pddl",
+   "sha256": "57e02dec6a7f6158afd8c02c08522a8f22cf203342d2223f6dba5fbff3b7b95a",
+   "bytes": 9000
+  },
+  {
+   "source": "pddlgym/pddl/manymiconic/problem31.pddl",
+   "saved_as": "sources/manymiconic/problems/train/problem31.pddl",
+   "sha256": "b1b3072586981bb5cf13fa2c9073a56fdc149be9285fdf9d2e6e284417a5f17d",
+   "bytes": 9001
+  },
+  {
+   "source": "pddlgym/pddl/manymiconic/problem32.pddl",
+   "saved_as": "sources/manymiconic/problems/train/problem32.pddl",
+   "sha256": "78950a80fecbdbe1fb6acdc9b7cdd45bc6e4c524f37d9c8c6e9d053224a71769",
+   "bytes": 4408
+  },
+  {
+   "source": "pddlgym/pddl/manymiconic/problem33.pddl",
+   "saved_as": "sources/manymiconic/problems/train/problem33.pddl",
+   "sha256": "931aebcbeb3774a48dd08c6bb09b5f26f15f5fea747ed1e3659be3327761e26f",
+   "bytes": 7943
+  },
+  {
+   "source": "pddlgym/pddl/manymiconic/problem34.pddl",
+   "saved_as": "sources/manymiconic/problems/train/problem34.pddl",
+   "sha256": "f9815cec3ae853ed197c963bf9056e3355da17f316dc9d0bdb91deb15bd035f9",
+   "bytes": 6957
+  },
+  {
+   "source": "pddlgym/pddl/manymiconic/problem35.pddl",
+   "saved_as": "sources/manymiconic/problems/train/problem35.pddl",
+   "sha256": "4f2705afed033c70e747ea5ca8a3d494fde2664cf9981df587776e2ba8673143",
+   "bytes": 6038
+  },
+  {
+   "source": "pddlgym/pddl/manymiconic/problem36.pddl",
+   "saved_as": "sources/manymiconic/problems/train/problem36.pddl",
+   "sha256": "5a09d30e0b8b83617aedf0e51ac10b28a6e2d9cb558910b99cc35dd6fae68099",
+   "bytes": 7942
+  },
+  {
+   "source": "pddlgym/pddl/manymiconic/problem37.pddl",
+   "saved_as": "sources/manymiconic/problems/train/problem37.pddl",
+   "sha256": "139113ba4dd7c48a903ced90c24e04206c5e893c92690e1c35287a3daf2b4d94",
+   "bytes": 7943
+  },
+  {
+   "source": "pddlgym/pddl/manymiconic/problem38.pddl",
+   "saved_as": "sources/manymiconic/problems/train/problem38.pddl",
+   "sha256": "dc0a379923d9637b6386b7a2501ca0f635482ed3fc12b001ac3e0457f205b54c",
+   "bytes": 11320
+  },
+  {
+   "source": "pddlgym/pddl/manymiconic/problem39.pddl",
+   "saved_as": "sources/manymiconic/problems/train/problem39.pddl",
+   "sha256": "140ba592864f1c566ef0a0d5286a1d411df7407938226e0acb93b53102c0f727",
+   "bytes": 13914
+  },
+  {
+   "source": "pddlgym/pddl/manymiconic_test/problem0.pddl",
+   "saved_as": "sources/manymiconic/problems/test/problem0.pddl",
+   "sha256": "9bbbb32651cfbddbf374c3d071f5076560bbc1ef4b37db1da8515e58d980f657",
+   "bytes": 506183
+  },
+  {
+   "source": "pddlgym/pddl/manymiconic_test/problem1.pddl",
+   "saved_as": "sources/manymiconic/problems/test/problem1.pddl",
+   "sha256": "3a99a08a99e9219b0bfe6b17fa5bb8c38bea031cc3a3aee459dc3c468cb46195",
+   "bytes": 782947
+  },
+  {
+   "source": "pddlgym/pddl/manymiconic_test/problem2.pddl",
+   "saved_as": "sources/manymiconic/problems/test/problem2.pddl",
+   "sha256": "87d143f6d4e5313eb60b5cd68c30ac34d7dead3f3fc9cc3f0bdf2002e571fd90",
+   "bytes": 506180
+  },
+  {
+   "source": "pddlgym/pddl/manymiconic_test/problem3.pddl",
+   "saved_as": "sources/manymiconic/problems/test/problem3.pddl",
+   "sha256": "ccb1247e757d5576560108f797413b043351ef7616f06f145e43f1f9d60aaf4a",
+   "bytes": 911029
+  },
+  {
+   "source": "pddlgym/pddl/manymiconic_test/problem4.pddl",
+   "saved_as": "sources/manymiconic/problems/test/problem4.pddl",
+   "sha256": "9df19bbf85fcafe98dd076b221b7adb9abfd3677961991750e13ff8dd4a7e7ab",
+   "bytes": 1049023
+  },
+  {
+   "source": "pddlgym/pddl/manymiconic_test/problem5.pddl",
+   "saved_as": "sources/manymiconic/problems/test/problem5.pddl",
+   "sha256": "eb86ded826f1b894e013878dda1e538dd68ad9f1a60540349f345a07c4152768",
+   "bytes": 911040
+  },
+  {
+   "source": "pddlgym/pddl/manymiconic_test/problem6.pddl",
+   "saved_as": "sources/manymiconic/problems/test/problem6.pddl",
+   "sha256": "1bf7404fab33f6bcecf06c18cf7cc4a3aba848ca73d5e9065ca4eb89cdc642a8",
+   "bytes": 782960
+  },
+  {
+   "source": "pddlgym/pddl/manymiconic_test/problem7.pddl",
+   "saved_as": "sources/manymiconic/problems/test/problem7.pddl",
+   "sha256": "ec5a528b6a71fbe25ef8a86c1b56941dc50ff42986328041f570d9457ab86b34",
+   "bytes": 845748
+  },
+  {
+   "source": "pddlgym/pddl/manymiconic_test/problem8.pddl",
+   "saved_as": "sources/manymiconic/problems/test/problem8.pddl",
+   "sha256": "d6d7eaf099e4ee9be18676cd42d740d9b4c3f323030e430900fb8b87aede319a",
+   "bytes": 609442
+  },
+  {
+   "source": "pddlgym/pddl/manymiconic_test/problem9.pddl",
+   "saved_as": "sources/manymiconic/problems/test/problem9.pddl",
+   "sha256": "30881c2b98eccd9fe750584f2b6c93b3e889ad4d7692790f73edd7d54d689e7d",
+   "bytes": 609433
+  },
+  {
+   "source": "pddlgym/pddl/newspapers.pddl",
+   "saved_as": "sources/newspapers/domain.pddl",
+   "sha256": "36d92350e636f860aeec9fdc9c73f3efc17d497fa544eae0f9614230f9d8cc40",
+   "bytes": 1146
+  },
+  {
+   "source": "pddlgym/pddl/newspapers/problem0.pddl",
+   "saved_as": "sources/newspapers/problems/train/problem0.pddl",
+   "sha256": "268bd9ea595014af31d413f9a8bb7221b9c1c9dd3040421d3a8cf9129c97bceb",
+   "bytes": 587
+  },
+  {
+   "source": "pddlgym/pddl/newspapers/problem1.pddl",
+   "saved_as": "sources/newspapers/problems/train/problem1.pddl",
+   "sha256": "8d77b18315133abae042f57fd62b189acceecc59c15cd37dca6eaaae21b9ef8f",
+   "bytes": 491
+  },
+  {
+   "source": "pddlgym/pddl/newspapers/problem2.pddl",
+   "saved_as": "sources/newspapers/problems/train/problem2.pddl",
+   "sha256": "e8e237c6f245d1e500017d76d3dea19cfb5ceb7e7148cd9d526376fbe6282962",
+   "bytes": 691
+  },
+  {
+   "source": "pddlgym/pddl/newspapers/problem3.pddl",
+   "saved_as": "sources/newspapers/problems/train/problem3.pddl",
+   "sha256": "e494c4e58fced011c3d1abb60f83e3f03b173f1d26873e3e17b2de15f56177a5",
+   "bytes": 780
+  },
+  {
+   "source": "pddlgym/pddl/newspapers/problem4.pddl",
+   "saved_as": "sources/newspapers/problems/train/problem4.pddl",
+   "sha256": "84c37a0e20e3b2486f319f8e6e3cd42117bfb4651d9486a5d06d7b8e0b4e0e6e",
+   "bytes": 1027
+  },
+  {
+   "source": "pddlgym/pddl/newspapers/problem5.pddl",
+   "saved_as": "sources/newspapers/problems/train/problem5.pddl",
+   "sha256": "f6e2b836306932bd9e0cdb325f147baf3b4a0b20a5d5207d0482e948655e2063",
+   "bytes": 1196
+  },
+  {
+   "source": "pddlgym/pddl/newspapers/problem6.pddl",
+   "saved_as": "sources/newspapers/problems/train/problem6.pddl",
+   "sha256": "f903e7623b2ce16b5e32582061a9adeaa4e242ec4e6333c5ccd341dbd19a16a0",
+   "bytes": 1053
+  },
+  {
+   "source": "pddlgym/pddl/newspapers/problem7.pddl",
+   "saved_as": "sources/newspapers/problems/train/problem7.pddl",
+   "sha256": "538c182872c45d3398498b9f85f7beba4d0d7f5df460a44068ad2336eff054ff",
+   "bytes": 1222
+  },
+  {
+   "source": "pddlgym/pddl/newspapers/problem8.pddl",
+   "saved_as": "sources/newspapers/problems/train/problem8.pddl",
+   "sha256": "8c27289e80891e16cea43c8a181bc018a145c897755a573c55186aff20479f27",
+   "bytes": 1199
+  },
+  {
+   "source": "pddlgym/pddl/newspapers/problem9.pddl",
+   "saved_as": "sources/newspapers/problems/train/problem9.pddl",
+   "sha256": "69ed76a38debbd14cde8a73ef3229fc6cd5221011627e842cd6737ff319ffc63",
+   "bytes": 1371
+  },
+  {
+   "source": "pddlgym/pddl/newspapers/problem10.pddl",
+   "saved_as": "sources/newspapers/problems/train/problem10.pddl",
+   "sha256": "c5ae310ce97c51df3bcca7ba1ee4e7b7975198996f46ed16529d115b0a7df67e",
+   "bytes": 1582
+  },
+  {
+   "source": "pddlgym/pddl/newspapers/problem11.pddl",
+   "saved_as": "sources/newspapers/problems/train/problem11.pddl",
+   "sha256": "bcefe04278f545cd4188e342efeb7b670e3014ee3fc9446e7a5868c5f3ee0778",
+   "bytes": 1637
+  },
+  {
+   "source": "pddlgym/pddl/newspapers/problem12.pddl",
+   "saved_as": "sources/newspapers/problems/train/problem12.pddl",
+   "sha256": "d68e8d7289a832f7520f3f9baee07dd29e1bec5d157b0b72802a1b2605ec2e49",
+   "bytes": 1809
+  },
+  {
+   "source": "pddlgym/pddl/newspapers/problem13.pddl",
+   "saved_as": "sources/newspapers/problems/train/problem13.pddl",
+   "sha256": "c412147b760525a94e32a110a7465d04cfe2f7146eac916c6f78351430a7ae4d",
+   "bytes": 1903
+  },
+  {
+   "source": "pddlgym/pddl/newspapers/problem14.pddl",
+   "saved_as": "sources/newspapers/problems/train/problem14.pddl",
+   "sha256": "3fb64611d2e8223ab0372ac32be12992c92b77d629ee5af324bf9e3f100e1866",
+   "bytes": 1724
+  },
+  {
+   "source": "pddlgym/pddl/newspapers/problem15.pddl",
+   "saved_as": "sources/newspapers/problems/train/problem15.pddl",
+   "sha256": "f0fc503e412272b5ab2e8b51ea978f83190644de5393d11a60a757102c1858c1",
+   "bytes": 2013
+  },
+  {
+   "source": "pddlgym/pddl/newspapers/problem16.pddl",
+   "saved_as": "sources/newspapers/problems/train/problem16.pddl",
+   "sha256": "354fdd8b13df6e3e127e5c4450f71217455c305aa3ad3464a444048c8640caf1",
+   "bytes": 2146
+  },
+  {
+   "source": "pddlgym/pddl/newspapers/problem17.pddl",
+   "saved_as": "sources/newspapers/problems/train/problem17.pddl",
+   "sha256": "bb5358ca0572e01b28e8dad975a9e3c0ff3ffd501af4bb145fbb41d3d4795626",
+   "bytes": 2240
+  },
+  {
+   "source": "pddlgym/pddl/newspapers/problem18.pddl",
+   "saved_as": "sources/newspapers/problems/train/problem18.pddl",
+   "sha256": "d674f0e1da00e6232bfbf259d7801d13bb331d266c53ce12177d190aec61b9fc",
+   "bytes": 2373
+  },
+  {
+   "source": "pddlgym/pddl/newspapers/problem19.pddl",
+   "saved_as": "sources/newspapers/problems/train/problem19.pddl",
+   "sha256": "de291850a8fedf1a690d47115a299e08d53d12009b979b8bc73bf1903a966db7",
+   "bytes": 2194
+  },
+  {
+   "source": "pddlgym/pddl/newspapers/problem20.pddl",
+   "saved_as": "sources/newspapers/problems/train/problem20.pddl",
+   "sha256": "fef678a64ef736c93432cf8f56d9aeb9f89631d84803c6b0d1a94215f6a27534",
+   "bytes": 2444
+  },
+  {
+   "source": "pddlgym/pddl/newspapers/problem21.pddl",
+   "saved_as": "sources/newspapers/problems/train/problem21.pddl",
+   "sha256": "1761aad3dc536c6713f9411c5b2bffa908f440abb9ebc772ddcc35d6d530260b",
+   "bytes": 2694
+  },
+  {
+   "source": "pddlgym/pddl/newspapers/problem22.pddl",
+   "saved_as": "sources/newspapers/problems/train/problem22.pddl",
+   "sha256": "05fd3ce8ed93a827bf11559f42051fab68b2d6ba205392f10d88044695a3f17b",
+   "bytes": 2749
+  },
+  {
+   "source": "pddlgym/pddl/newspapers/problem23.pddl",
+   "saved_as": "sources/newspapers/problems/train/problem23.pddl",
+   "sha256": "e1c7ae26f336ce1afb67b5140a04d70756a0f94eb985ad3510ed92a0a03e33ce",
+   "bytes": 2882
+  },
+  {
+   "source": "pddlgym/pddl/newspapers/problem24.pddl",
+   "saved_as": "sources/newspapers/problems/train/problem24.pddl",
+   "sha256": "5fa562072519a1359587092f85188b0656a6a0ce3b6229eecf375d124e528a2b",
+   "bytes": 2781
+  },
+  {
+   "source": "pddlgym/pddl/newspapers/problem25.pddl",
+   "saved_as": "sources/newspapers/problems/train/problem25.pddl",
+   "sha256": "699268bdd105b74d4d89250d3096ad5af09c2aec0b3ea09bd0be0d7f00543564",
+   "bytes": 2836
+  },
+  {
+   "source": "pddlgym/pddl/newspapers/problem26.pddl",
+   "saved_as": "sources/newspapers/problems/train/problem26.pddl",
+   "sha256": "1c6190c1b9b7381da795c4050636b455d14a5cf24d7f9883918729cfaaf6b6be",
+   "bytes": 2813
+  },
+  {
+   "source": "pddlgym/pddl/newspapers/problem27.pddl",
+   "saved_as": "sources/newspapers/problems/train/problem27.pddl",
+   "sha256": "09a8dd4b3b6bf8e4142ee7f5019e9ab21e7684a1299dea3474666423554300f3",
+   "bytes": 3024
+  },
+  {
+   "source": "pddlgym/pddl/newspapers/problem28.pddl",
+   "saved_as": "sources/newspapers/problems/train/problem28.pddl",
+   "sha256": "9b80e9ffdcc36679463c8e16c2d3e03e907b438d2e1070fc15c7b38f7a9c7bff",
+   "bytes": 3196
+  },
+  {
+   "source": "pddlgym/pddl/newspapers/problem29.pddl",
+   "saved_as": "sources/newspapers/problems/train/problem29.pddl",
+   "sha256": "a32efdfa98ae3756a3b1506f9664b62a000259b4b3cfccff0390b8c2a2e67aab",
+   "bytes": 3095
+  },
+  {
+   "source": "pddlgym/pddl/newspapers/problem30.pddl",
+   "saved_as": "sources/newspapers/problems/train/problem30.pddl",
+   "sha256": "8d1331989f9464c2bdd984284fdc13e08a5941ea7f91917d0d76d7d0cb04cf3f",
+   "bytes": 3267
+  },
+  {
+   "source": "pddlgym/pddl/newspapers/problem31.pddl",
+   "saved_as": "sources/newspapers/problems/train/problem31.pddl",
+   "sha256": "c00be1ac141083e820e21e0b1d144913dd2ba2e6a1c6376bf576907bea20af06",
+   "bytes": 3400
+  },
+  {
+   "source": "pddlgym/pddl/newspapers/problem32.pddl",
+   "saved_as": "sources/newspapers/problems/train/problem32.pddl",
+   "sha256": "1584af7a99815a9e3ccae601a7beef064f6a14118ca36905309c6e1e14f4e2d4",
+   "bytes": 3689
+  },
+  {
+   "source": "pddlgym/pddl/newspapers/problem33.pddl",
+   "saved_as": "sources/newspapers/problems/train/problem33.pddl",
+   "sha256": "9c2e53edbe2aed72ef7f341107cc65ee49c9cdcec9443076625971461ce79c05",
+   "bytes": 3510
+  },
+  {
+   "source": "pddlgym/pddl/newspapers/problem34.pddl",
+   "saved_as": "sources/newspapers/problems/train/problem34.pddl",
+   "sha256": "9dc195fc997cc550e6c85163c74224a8b8a80e6473421d826f7ae2323d773642",
+   "bytes": 3682
+  },
+  {
+   "source": "pddlgym/pddl/newspapers/problem35.pddl",
+   "saved_as": "sources/newspapers/problems/train/problem35.pddl",
+   "sha256": "f7b33ce5263342c839dfcf58a7614728ba6833ee8dc42f517233822d098ff3ca",
+   "bytes": 3776
+  },
+  {
+   "source": "pddlgym/pddl/newspapers/problem36.pddl",
+   "saved_as": "sources/newspapers/problems/train/problem36.pddl",
+   "sha256": "1fba90cfbbca2551f0abda811664bc0400e86a3babbb0a4ddf9867010d28b1c9",
+   "bytes": 3870
+  },
+  {
+   "source": "pddlgym/pddl/newspapers/problem37.pddl",
+   "saved_as": "sources/newspapers/problems/train/problem37.pddl",
+   "sha256": "bd4a56875c2e47cefcc2d86d895397294323b42eeaaa42f79d5e61e5817d3efb",
+   "bytes": 4120
+  },
+  {
+   "source": "pddlgym/pddl/newspapers/problem38.pddl",
+   "saved_as": "sources/newspapers/problems/train/problem38.pddl",
+   "sha256": "08c89d9695260d2f4c3b6f5890523a49a91d716c7c12bf63f3cd61fa331ae1ef",
+   "bytes": 3941
+  },
+  {
+   "source": "pddlgym/pddl/newspapers/problem39.pddl",
+   "saved_as": "sources/newspapers/problems/train/problem39.pddl",
+   "sha256": "fa89a6babf0588c43dfb0310ee819196175051cd118bd8446fc87e08d4322cdd",
+   "bytes": 4074
+  },
+  {
+   "source": "pddlgym/pddl/newspapers_test/problem40.pddl",
+   "saved_as": "sources/newspapers/problems/test/problem40.pddl",
+   "sha256": "8d652501650fc870ba91eb1dc36ed3fe465e1eeb5626c23bc1a081d09130ef8d",
+   "bytes": 4480
+  },
+  {
+   "source": "pddlgym/pddl/newspapers_test/problem41.pddl",
+   "saved_as": "sources/newspapers/problems/test/problem41.pddl",
+   "sha256": "1908940d3c7895735a8de25cdb6dc08919ea8d6faa6772e05f8c6c3d7657f429",
+   "bytes": 4574
+  },
+  {
+   "source": "pddlgym/pddl/newspapers_test/problem42.pddl",
+   "saved_as": "sources/newspapers/problems/test/problem42.pddl",
+   "sha256": "673720c8027535925c8bfe3e94ae52fb7e6b15c4580dca4f6af2a1bff41fc177",
+   "bytes": 4317
+  },
+  {
+   "source": "pddlgym/pddl/newspapers_test/problem43.pddl",
+   "saved_as": "sources/newspapers/problems/test/problem43.pddl",
+   "sha256": "74b682a7fed6a61e887bc41258eb9059fd8874db57385fb15448eeda1f299192",
+   "bytes": 4567
+  },
+  {
+   "source": "pddlgym/pddl/newspapers_test/problem44.pddl",
+   "saved_as": "sources/newspapers/problems/test/problem44.pddl",
+   "sha256": "7460dbcf1fae4cf53a4e37d373cae8bf6b84fee9c5ebd87711f7dff8b4f69c0c",
+   "bytes": 4778
+  },
+  {
+   "source": "pddlgym/pddl/newspapers_test/problem45.pddl",
+   "saved_as": "sources/newspapers/problems/test/problem45.pddl",
+   "sha256": "6524ed72e6dc075a16d86625e8e22eafbbe4cb1e8ec60c7a190f3f7342c44343",
+   "bytes": 4716
+  },
+  {
+   "source": "pddlgym/pddl/newspapers_test/problem46.pddl",
+   "saved_as": "sources/newspapers/problems/test/problem46.pddl",
+   "sha256": "dac9657ec3d2fb87d35ddc0ef6477298175f6c4f0c825a9fdd00e9b9155e84fd",
+   "bytes": 4771
+  },
+  {
+   "source": "pddlgym/pddl/newspapers_test/problem47.pddl",
+   "saved_as": "sources/newspapers/problems/test/problem47.pddl",
+   "sha256": "e5a6a5ceb46ca8b9014b5f9ce27a3e9146404558c858f57bccd3ee78bf7fa601",
+   "bytes": 5060
+  },
+  {
+   "source": "pddlgym/pddl/newspapers_test/problem48.pddl",
+   "saved_as": "sources/newspapers/problems/test/problem48.pddl",
+   "sha256": "65ad6cf9b08697cb0245fb73c4591db22beb7eecb9c83986819f14eb960f8cc5",
+   "bytes": 4959
+  },
+  {
+   "source": "pddlgym/pddl/newspapers_test/problem49.pddl",
+   "saved_as": "sources/newspapers/problems/test/problem49.pddl",
+   "sha256": "a1acde09008c3b6ec81a3445f469b4d02dfb559d9c8178e3c2d0255a61a54f2e",
+   "bytes": 4975
+  },
+  {
+   "source": "pddlgym/pddl/blocks_medium.pddl",
+   "saved_as": "sources/blocks_medium/domain.pddl",
+   "sha256": "66b5a597b425d99610040c7a11021d6474cac3ab34527f09030cfb060407a323",
+   "bytes": 1757
+  },
+  {
+   "source": "pddlgym/pddl/blocks_medium/problem0.pddl",
+   "saved_as": "sources/blocks_medium/problems/train/problem0.pddl",
+   "sha256": "95330a7177342cd98f596e322bc61c4fafae34a13517c48bfccc2d82577517c0",
+   "bytes": 569
+  },
+  {
+   "source": "pddlgym/pddl/blocks_medium/problem1.pddl",
+   "saved_as": "sources/blocks_medium/problems/train/problem1.pddl",
+   "sha256": "a0f7af672b9027fd926c9a563f547a3939764dea1d8149f12ec0ab6e3a1f5111",
+   "bytes": 927
+  },
+  {
+   "source": "pddlgym/pddl/blocks_medium/problem2.pddl",
+   "saved_as": "sources/blocks_medium/problems/train/problem2.pddl",
+   "sha256": "65ee138024fca30fccc4d13f4f95cb3edbc245d06df164af3b49fd34e7ef675c",
+   "bytes": 1002
+  },
+  {
+   "source": "pddlgym/pddl/blocks_medium/problem3.pddl",
+   "saved_as": "sources/blocks_medium/problems/train/problem3.pddl",
+   "sha256": "63f92f017e5b15b71d840c6b7174d59052a664dcc1f7030013ca37130a3126ce",
+   "bytes": 609
+  },
+  {
+   "source": "pddlgym/pddl/blocks_medium/problem4.pddl",
+   "saved_as": "sources/blocks_medium/problems/train/problem4.pddl",
+   "sha256": "3986cf306e4db6499f51fbe7f8e0ee9b4b7f2c9d3271ccd599b8336b6cf2f9f2",
+   "bytes": 708
+  },
+  {
+   "source": "pddlgym/pddl/blocks_medium/problem5.pddl",
+   "saved_as": "sources/blocks_medium/problems/train/problem5.pddl",
+   "sha256": "bff51bb222b67013dc43820e5460243c4b3ba071ddf27ff566416e051ddfaaa7",
+   "bytes": 788
+  },
+  {
+   "source": "pddlgym/pddl/blocks_medium/problem6.pddl",
+   "saved_as": "sources/blocks_medium/problems/train/problem6.pddl",
+   "sha256": "1959cabc10fc261fa383747b48889afda3787c83e106200a9fde13610af2e11b",
+   "bytes": 1122
+  },
+  {
+   "source": "pddlgym/pddl/blocks_medium/problem7.pddl",
+   "saved_as": "sources/blocks_medium/problems/train/problem7.pddl",
+   "sha256": "0b7d205a0b3bb99bd83fb36708d072ec81121d914a8b023d0494a7eec7f83a8c",
+   "bytes": 1009
+  },
+  {
+   "source": "pddlgym/pddl/blocks_medium/problem8.pddl",
+   "saved_as": "sources/blocks_medium/problems/train/problem8.pddl",
+   "sha256": "16527dd96b9077a4a142ce45051935c450db6ead6817d6f2d2cb4d86b4d52746",
+   "bytes": 1099
+  },
+  {
+   "source": "pddlgym/pddl/blocks_medium/problem9.pddl",
+   "saved_as": "sources/blocks_medium/problems/train/problem9.pddl",
+   "sha256": "9b7c0f8ee1b0ffd9ed9de59f0b0581225261e891234807f28f0f2bee85028277",
+   "bytes": 1036
+  },
+  {
+   "source": "pddlgym/pddl/blocks_medium/problem10.pddl",
+   "saved_as": "sources/blocks_medium/problems/train/problem10.pddl",
+   "sha256": "2da606f0d42055ecbe83826840bc1d999c5de6c82d1db990339c11ed0ff5e379",
+   "bytes": 751
+  },
+  {
+   "source": "pddlgym/pddl/blocks_medium/problem11.pddl",
+   "saved_as": "sources/blocks_medium/problems/train/problem11.pddl",
+   "sha256": "47f2770b70c4db0cc163cabed963561d51da5ff54c72c5ea4b091d0802e0ae04",
+   "bytes": 1008
+  },
+  {
+   "source": "pddlgym/pddl/blocks_medium/problem12.pddl",
+   "saved_as": "sources/blocks_medium/problems/train/problem12.pddl",
+   "sha256": "57f86da157ecb2fed7665ffaf5f56c78613e86934c87e3281f958db9fec4a76b",
+   "bytes": 1069
+  },
+  {
+   "source": "pddlgym/pddl/blocks_medium/problem13.pddl",
+   "saved_as": "sources/blocks_medium/problems/train/problem13.pddl",
+   "sha256": "4e8b95637611868ded61ac413d1dbdd5e1b8bbd59f156a7774e3ca1ae7070ff5",
+   "bytes": 1132
+  },
+  {
+   "source": "pddlgym/pddl/blocks_medium/problem14.pddl",
+   "saved_as": "sources/blocks_medium/problems/train/problem14.pddl",
+   "sha256": "a900be0b24e0fc9ec5cb408fd79c30ad23b485b9ccde40639d51c74a59f93311",
+   "bytes": 747
+  },
+  {
+   "source": "pddlgym/pddl/blocks_medium/problem15.pddl",
+   "saved_as": "sources/blocks_medium/problems/train/problem15.pddl",
+   "sha256": "17e1140c087f465f1ae35baf06f728a328c6b9bbfd2e418644a0ee1ec4c7dc6a",
+   "bytes": 707
+  },
+  {
+   "source": "pddlgym/pddl/blocks_medium/problem16.pddl",
+   "saved_as": "sources/blocks_medium/problems/train/problem16.pddl",
+   "sha256": "625768f4c6a3bc3f742e67cb608dfdeb8ee01a4220fdd53691927526fc0a67c7",
+   "bytes": 1022
+  },
+  {
+   "source": "pddlgym/pddl/blocks_medium/problem17.pddl",
+   "saved_as": "sources/blocks_medium/problems/train/problem17.pddl",
+   "sha256": "97976ec451cbef6f9d5c30e65534f1235cba9f6205f3df7d9e4dc726489c38b3",
+   "bytes": 886
+  },
+  {
+   "source": "pddlgym/pddl/blocks_medium/problem18.pddl",
+   "saved_as": "sources/blocks_medium/problems/train/problem18.pddl",
+   "sha256": "bc7be062598c7e635e748ea1fb74d5fd7a5b443d9675c2f650b2f08fa7f37d08",
+   "bytes": 746
+  },
+  {
+   "source": "pddlgym/pddl/blocks_medium/problem19.pddl",
+   "saved_as": "sources/blocks_medium/problems/train/problem19.pddl",
+   "sha256": "ad51adf23fefb53c178e8a9507c0dfa50b11faf79228c85ed648f70cd5e36486",
+   "bytes": 610
+  },
+  {
+   "source": "pddlgym/pddl/blocks_medium/problem20.pddl",
+   "saved_as": "sources/blocks_medium/problems/train/problem20.pddl",
+   "sha256": "263b661a88fe5ffb2b89850b259a676efe184827ff2f135f7872d1ad8dda3ede",
+   "bytes": 984
+  },
+  {
+   "source": "pddlgym/pddl/blocks_medium/problem21.pddl",
+   "saved_as": "sources/blocks_medium/problems/train/problem21.pddl",
+   "sha256": "a836376b1d08149f9339602131fb16e2532ffd57d72b83e899593f009efcbf70",
+   "bytes": 528
+  },
+  {
+   "source": "pddlgym/pddl/blocks_medium/problem22.pddl",
+   "saved_as": "sources/blocks_medium/problems/train/problem22.pddl",
+   "sha256": "8ff997853bebc23d3807b0d126a04c173704ddf7ae796471fddc059d92f2552c",
+   "bytes": 887
+  },
+  {
+   "source": "pddlgym/pddl/blocks_medium/problem23.pddl",
+   "saved_as": "sources/blocks_medium/problems/train/problem23.pddl",
+   "sha256": "b14ee3221a63a28a9f9ffb1bf75d4e6d0b7d4dd89b4ab908974cad3ff29cc84b",
+   "bytes": 1108
+  },
+  {
+   "source": "pddlgym/pddl/blocks_medium/problem24.pddl",
+   "saved_as": "sources/blocks_medium/problems/train/problem24.pddl",
+   "sha256": "389d6a7bd2fb048b3861cc900cf782a547c40226533793b80974841108d8d668",
+   "bytes": 610
+  },
+  {
+   "source": "pddlgym/pddl/blocks_medium/problem25.pddl",
+   "saved_as": "sources/blocks_medium/problems/train/problem25.pddl",
+   "sha256": "e486e857ea342fbe1d450d4496f4f7d6e75611f02015cc999b33265c3ef95ca9",
+   "bytes": 1015
+  },
+  {
+   "source": "pddlgym/pddl/blocks_medium/problem26.pddl",
+   "saved_as": "sources/blocks_medium/problems/train/problem26.pddl",
+   "sha256": "8d3c3c04f7f632440e741f7a0d33f845d1f207bec5959e97a103eb92351c3d1e",
+   "bytes": 609
+  },
+  {
+   "source": "pddlgym/pddl/blocks_medium/problem27.pddl",
+   "saved_as": "sources/blocks_medium/problems/train/problem27.pddl",
+   "sha256": "72eecadb01d2316468f5b89e9222df8333bd4f848c66fefcc9b91df1d90a748a",
+   "bytes": 569
+  },
+  {
+   "source": "pddlgym/pddl/blocks_medium/problem28.pddl",
+   "saved_as": "sources/blocks_medium/problems/train/problem28.pddl",
+   "sha256": "cccaf48ee4a10852e869f00f216e17ea4b2b5b6c92dcef1868dd6e1a6f10411a",
+   "bytes": 968
+  },
+  {
+   "source": "pddlgym/pddl/blocks_medium/problem29.pddl",
+   "saved_as": "sources/blocks_medium/problems/train/problem29.pddl",
+   "sha256": "7571c41bc74ed135d5cb62860fafe1619ed2cfba14aafd823c0772fb48f8358e",
+   "bytes": 639
+  },
+  {
+   "source": "pddlgym/pddl/blocks_medium/problem30.pddl",
+   "saved_as": "sources/blocks_medium/problems/train/problem30.pddl",
+   "sha256": "0df3996913307a306b5e23f07541fefe5f8a89d00ad14722ed4ea50f562888a6",
+   "bytes": 650
+  },
+  {
+   "source": "pddlgym/pddl/blocks_medium/problem31.pddl",
+   "saved_as": "sources/blocks_medium/problems/train/problem31.pddl",
+   "sha256": "03f44366432bfd55f24559eafd1daddbbc3c2e96d547066515bd65e5492bdd35",
+   "bytes": 829
+  },
+  {
+   "source": "pddlgym/pddl/blocks_medium/problem32.pddl",
+   "saved_as": "sources/blocks_medium/problems/train/problem32.pddl",
+   "sha256": "a0518d504558d4bd0b60644301370bf7e646e8da1651e9b825281582ebb51773",
+   "bytes": 693
+  },
+  {
+   "source": "pddlgym/pddl/blocks_medium/problem33.pddl",
+   "saved_as": "sources/blocks_medium/problems/train/problem33.pddl",
+   "sha256": "2bc8b0c8885325fe11bd6e4c708114383696a3bb6f1f4ab95177c4083e12bb36",
+   "bytes": 1008
+  },
+  {
+   "source": "pddlgym/pddl/blocks_medium/problem34.pddl",
+   "saved_as": "sources/blocks_medium/problems/train/problem34.pddl",
+   "sha256": "f8c4b08ae224f1db8ca45dea750ff96f492110ce971bcb77bef6a95d91880600",
+   "bytes": 1203
+  },
+  {
+   "source": "pddlgym/pddl/blocks_medium/problem35.pddl",
+   "saved_as": "sources/blocks_medium/problems/train/problem35.pddl",
+   "sha256": "10a78fa20430577f206109f2733cadce0d2a8d37da901aea4af9d5adaad07293",
+   "bytes": 1050
+  },
+  {
+   "source": "pddlgym/pddl/blocks_medium/problem36.pddl",
+   "saved_as": "sources/blocks_medium/problems/train/problem36.pddl",
+   "sha256": "feb924537d35c724fca609fedb23b015a0af63891f303c78484eb8f1e591f2bc",
+   "bytes": 1054
+  },
+  {
+   "source": "pddlgym/pddl/blocks_medium/problem37.pddl",
+   "saved_as": "sources/blocks_medium/problems/train/problem37.pddl",
+   "sha256": "1af5068516201729546be26fe4b6601091d4cec75f2bba150bc9a4f8c7c63608",
+   "bytes": 1123
+  },
+  {
+   "source": "pddlgym/pddl/blocks_medium/problem38.pddl",
+   "saved_as": "sources/blocks_medium/problems/train/problem38.pddl",
+   "sha256": "af1792434dfd443b256fefb303c7798173acadac8eb782689ccb627b36fc84be",
+   "bytes": 1076
+  },
+  {
+   "source": "pddlgym/pddl/blocks_medium/problem39.pddl",
+   "saved_as": "sources/blocks_medium/problems/train/problem39.pddl",
+   "sha256": "ef3ea447911f37569aebeb6ac2340ec3746dec1d2b4ca99b1f2c3d375d4b5007",
+   "bytes": 1212
+  },
+  {
+   "source": "pddlgym/pddl/blocks_medium_test/problem40.pddl",
+   "saved_as": "sources/blocks_medium/problems/test/problem40.pddl",
+   "sha256": "5fdd8727d31664818c5dd8e7157125f64e32ab9d5f7b4e2120b7e6c9af38b520",
+   "bytes": 790
+  },
+  {
+   "source": "pddlgym/pddl/blocks_medium_test/problem41.pddl",
+   "saved_as": "sources/blocks_medium/problems/test/problem41.pddl",
+   "sha256": "2ea43c1d84de3962cec925581c3b0032bdfdffa27d43c699ae44571ad9dd350b",
+   "bytes": 968
+  },
+  {
+   "source": "pddlgym/pddl/blocks_medium_test/problem42.pddl",
+   "saved_as": "sources/blocks_medium/problems/test/problem42.pddl",
+   "sha256": "6a04ee2228d1af16eee9eaab153016bc11f95ad4965a14be07b447780f172dff",
+   "bytes": 610
+  },
+  {
+   "source": "pddlgym/pddl/blocks_medium_test/problem43.pddl",
+   "saved_as": "sources/blocks_medium/problems/test/problem43.pddl",
+   "sha256": "f0d4b996e0198812851bd245a05965df3eb8928e743dbd76d3c062280854c662",
+   "bytes": 706
+  },
+  {
+   "source": "pddlgym/pddl/blocks_medium_test/problem44.pddl",
+   "saved_as": "sources/blocks_medium/problems/test/problem44.pddl",
+   "sha256": "c890f9e5cd32701d5a8fb65d867e882b0213948379d81cc87f839f6056255e32",
+   "bytes": 1011
+  },
+  {
+   "source": "pddlgym/pddl/blocks_medium_test/problem45.pddl",
+   "saved_as": "sources/blocks_medium/problems/test/problem45.pddl",
+   "sha256": "5254e5cf99124bb3965b9f2b247d7f366f063e87907f0fc321f56a1a859f30c3",
+   "bytes": 900
+  },
+  {
+   "source": "pddlgym/pddl/blocks_medium_test/problem46.pddl",
+   "saved_as": "sources/blocks_medium/problems/test/problem46.pddl",
+   "sha256": "773c1a6decc7150c53d44506ef27f57ae9a888a2e2911707d06a6c82999a5bfc",
+   "bytes": 609
+  },
+  {
+   "source": "pddlgym/pddl/blocks_medium_test/problem47.pddl",
+   "saved_as": "sources/blocks_medium/problems/test/problem47.pddl",
+   "sha256": "1762b52c5429cdad3759b8950125a45bfaab236850e61651c4f6f8fabdc8ac70",
+   "bytes": 694
+  },
+  {
+   "source": "pddlgym/pddl/blocks_medium_test/problem48.pddl",
+   "saved_as": "sources/blocks_medium/problems/test/problem48.pddl",
+   "sha256": "9d0cdd4d93a5231a289978432dbdd9b71e403a5a0a2307903ce4df2e509c3c03",
+   "bytes": 959
+  },
+  {
+   "source": "pddlgym/pddl/blocks_medium_test/problem49.pddl",
+   "saved_as": "sources/blocks_medium/problems/test/problem49.pddl",
+   "sha256": "44b5303fe6d354d5a5592334e64a9fd674195db76364d801da37825e0b23fee1",
+   "bytes": 883
+  },
+  {
+   "source": "pddlgym/pddl/spannerlearning.pddl",
+   "saved_as": "sources/spannerlearning/domain.pddl",
+   "sha256": "d148e2fd247b69d7e0648c1d7a36477af294089846b52fbdff1eb6893eee0f62",
+   "bytes": 1376
+  },
+  {
+   "source": "pddlgym/pddl/spannerlearning/problem0.pddl",
+   "saved_as": "sources/spannerlearning/problems/train/problem0.pddl",
+   "sha256": "041571f3c66bf007dd2a3a56f52721ac4ac0f6b1f2ad793f4d232a0af04944bf",
+   "bytes": 464
+  },
+  {
+   "source": "pddlgym/pddl/spannerlearning/problem1.pddl",
+   "saved_as": "sources/spannerlearning/problems/train/problem1.pddl",
+   "sha256": "d6d8990256506e45bfc857f1b28bbcd06f8b8c404fe3ea8c97208aa81acd9f8d",
+   "bytes": 404
+  },
+  {
+   "source": "pddlgym/pddl/spannerlearning/problem2.pddl",
+   "saved_as": "sources/spannerlearning/problems/train/problem2.pddl",
+   "sha256": "ca1dc7cd35b801076c8c6fa81db6cd63edf881e0f1223da0a1b67f778c76c38d",
+   "bytes": 423
+  },
+  {
+   "source": "pddlgym/pddl/spannerlearning/problem3.pddl",
+   "saved_as": "sources/spannerlearning/problems/train/problem3.pddl",
+   "sha256": "a38561dbd579dc21ac89defc2c8a88443c9e361b4904a76db0a8b66d79dcf4ec",
+   "bytes": 626
+  },
+  {
+   "source": "pddlgym/pddl/spannerlearning/problem4.pddl",
+   "saved_as": "sources/spannerlearning/problems/train/problem4.pddl",
+   "sha256": "f68994fd87a5731ddd11dcb751f9204e7e89f4317a595ee2909791005e3f717e",
+   "bytes": 363
+  },
+  {
+   "source": "pddlgym/pddl/spannerlearning/problem5.pddl",
+   "saved_as": "sources/spannerlearning/problems/train/problem5.pddl",
+   "sha256": "ae1cd7b208458db518e032bff63e32da53b2a1b647e65e6803008f3e48ae3302",
+   "bytes": 566
+  },
+  {
+   "source": "pddlgym/pddl/spannerlearning/problem6.pddl",
+   "saved_as": "sources/spannerlearning/problems/train/problem6.pddl",
+   "sha256": "08d7a66dad5fc640860da2af759e182bfc716b350d1980e3f70fd06f157e9c46",
+   "bytes": 403
+  },
+  {
+   "source": "pddlgym/pddl/spannerlearning/problem7.pddl",
+   "saved_as": "sources/spannerlearning/problems/train/problem7.pddl",
+   "sha256": "558b12ff5d1b0ffdbecb368b5ab04dbab5ac209c02880fd805bc9ce1a314c8a0",
+   "bytes": 524
+  },
+  {
+   "source": "pddlgym/pddl/spannerlearning/problem8.pddl",
+   "saved_as": "sources/spannerlearning/problems/train/problem8.pddl",
+   "sha256": "63f4b5c233273003f20f38f32e4bbc55987848fac97dfe27416d72c0789bd891",
+   "bytes": 565
+  },
+  {
+   "source": "pddlgym/pddl/spannerlearning/problem9.pddl",
+   "saved_as": "sources/spannerlearning/problems/train/problem9.pddl",
+   "sha256": "baf4a23f093ec6f7b7586e82ed4e9c41c6eb92f20561d755e33d6f92e08455eb",
+   "bytes": 482
+  },
+  {
+   "source": "pddlgym/pddl/spannerlearning_test/problem10.pddl",
+   "saved_as": "sources/spannerlearning/problems/test/problem10.pddl",
+   "sha256": "847742c1579a7d0d88e2ff7fb1f0eef4892b4d497b1f275bfeebe3506f259e8a",
+   "bytes": 931
+  },
+  {
+   "source": "pddlgym/pddl/spannerlearning_test/problem11.pddl",
+   "saved_as": "sources/spannerlearning/problems/test/problem11.pddl",
+   "sha256": "977d014f56c17210d96e069cc56aa90993def0eff71613a41897dd63a4d6caf8",
+   "bytes": 970
+  },
+  {
+   "source": "pddlgym/pddl/spannerlearning_test/problem12.pddl",
+   "saved_as": "sources/spannerlearning/problems/test/problem12.pddl",
+   "sha256": "b76eb36b9177967002943fcf7c0df0fc21181ac558175f99a586c75289f8acc4",
+   "bytes": 1052
+  },
+  {
+   "source": "pddlgym/pddl/spannerlearning_test/problem13.pddl",
+   "saved_as": "sources/spannerlearning/problems/test/problem13.pddl",
+   "sha256": "ce8f80379bd820071b02448a0b5aafb3c08d42d8c678a18bfd221a334311faa3",
+   "bytes": 1112
+  },
+  {
+   "source": "pddlgym/pddl/spannerlearning_test/problem14.pddl",
+   "saved_as": "sources/spannerlearning/problems/test/problem14.pddl",
+   "sha256": "42d5854cf227c6e96e2cda0eaab15beb383aa4f509e52ed48ae60cb7b14719e1",
+   "bytes": 969
+  },
+  {
+   "source": "pddlgym/pddl/spannerlearning_test/problem15.pddl",
+   "saved_as": "sources/spannerlearning/problems/test/problem15.pddl",
+   "sha256": "5988950e90d4192d47dec276c4f5145edef68fc454a22c5c2866641aecd9acf6",
+   "bytes": 1091
+  },
+  {
+   "source": "pddlgym/pddl/spannerlearning_test/problem16.pddl",
+   "saved_as": "sources/spannerlearning/problems/test/problem16.pddl",
+   "sha256": "9b9572588bf796c7cfa59c5c68fb93dd44dfae1472ecd51b195ca38c7b2a95c6",
+   "bytes": 931
+  },
+  {
+   "source": "pddlgym/pddl/spannerlearning_test/problem17.pddl",
+   "saved_as": "sources/spannerlearning/problems/test/problem17.pddl",
+   "sha256": "6719bf4b400ad7b8a0dc7d8e7d755c6a5f6d7976b2d489749d52d3008b738a19",
+   "bytes": 1011
+  },
+  {
+   "source": "pddlgym/pddl/spannerlearning_test/problem18.pddl",
+   "saved_as": "sources/spannerlearning/problems/test/problem18.pddl",
+   "sha256": "ac98d7e3debc745b74a5b4549f66cf90f2de5332c132c48320d5f2a211006852",
+   "bytes": 1011
+  },
+  {
+   "source": "pddlgym/pddl/spannerlearning_test/problem19.pddl",
+   "saved_as": "sources/spannerlearning/problems/test/problem19.pddl",
+   "sha256": "d05550fc5f094f08352639f1d912b0be26086c4da142b0795a364cac7545fba6",
+   "bytes": 1052
+  },
+  {
+   "source": "pddlgym/pddl/spannerlearning_test/problem20.pddl",
+   "saved_as": "sources/spannerlearning/problems/test/problem20.pddl",
+   "sha256": "6e745c090848706303af1f44f69d96c45c95fb0da484ddddd40ed081066dd59a",
+   "bytes": 1456
+  },
+  {
+   "source": "pddlgym/pddl/spannerlearning_test/problem21.pddl",
+   "saved_as": "sources/spannerlearning/problems/test/problem21.pddl",
+   "sha256": "edb09b86f4b2881990d2c73eac9402dd453e075445561d81a5fc41a315d3db4e",
+   "bytes": 1376
+  },
+  {
+   "source": "pddlgym/pddl/spannerlearning_test/problem22.pddl",
+   "saved_as": "sources/spannerlearning/problems/test/problem22.pddl",
+   "sha256": "33316ab286d2d0ae6107e15bb4baacc13096d02903277aca6b8464b3e6154549",
+   "bytes": 1436
+  },
+  {
+   "source": "pddlgym/pddl/spannerlearning_test/problem23.pddl",
+   "saved_as": "sources/spannerlearning/problems/test/problem23.pddl",
+   "sha256": "9c3e0ed21ec7ab2b84267d4a173797bfc8cafb3ccdf0a60b6fe6a55a3170530a",
+   "bytes": 1436
+  },
+  {
+   "source": "pddlgym/pddl/spannerlearning_test/problem24.pddl",
+   "saved_as": "sources/spannerlearning/problems/test/problem24.pddl",
+   "sha256": "7d9ab40cfb6b7d6cb6a2fdfb4ebf82967d83c6bc185dc490d46b3a4b910bd73f",
+   "bytes": 1417
+  },
+  {
+   "source": "pddlgym/pddl/spannerlearning_test/problem25.pddl",
+   "saved_as": "sources/spannerlearning/problems/test/problem25.pddl",
+   "sha256": "8e57061e6c677b1a6514e4ceab3e129dccb986d8233d5dd53f040b450dec101f",
+   "bytes": 1456
+  },
+  {
+   "source": "pddlgym/pddl/spannerlearning_test/problem26.pddl",
+   "saved_as": "sources/spannerlearning/problems/test/problem26.pddl",
+   "sha256": "3587116ab1ff85c4112826ad6d0e71d379a673e281b09609af0d4116c57db299",
+   "bytes": 1557
+  },
+  {
+   "source": "pddlgym/pddl/spannerlearning_test/problem27.pddl",
+   "saved_as": "sources/spannerlearning/problems/test/problem27.pddl",
+   "sha256": "e5fa81e4c63cd0a63e29800b1f945ead12151737a15ba26279cb854e56849ac7",
+   "bytes": 1497
+  },
+  {
+   "source": "pddlgym/pddl/spannerlearning_test/problem28.pddl",
+   "saved_as": "sources/spannerlearning/problems/test/problem28.pddl",
+   "sha256": "a500e277fd9a63d0a84ecaf97cfcff8c2e1ebe2e0fe166fc9282f4203be1fd11",
+   "bytes": 1395
+  },
+  {
+   "source": "pddlgym/pddl/spannerlearning_test/problem29.pddl",
+   "saved_as": "sources/spannerlearning/problems/test/problem29.pddl",
+   "sha256": "df0caa275dcf0a7a463f8e6158dfaaa845c0172118076184cdecfc982a4a77eb",
+   "bytes": 1376
+  },
+  {
+   "source": "pddlgym/pddl/spannerlearning_test/problem30.pddl",
+   "saved_as": "sources/spannerlearning/problems/test/problem30.pddl",
+   "sha256": "41bb5ef8cf0a9f3ecf9e14988aac1f359b1ab97908c95a488ec5cab0d00bf84f",
+   "bytes": 2179
+  },
+  {
+   "source": "pddlgym/pddl/spannerlearning_test/problem31.pddl",
+   "saved_as": "sources/spannerlearning/problems/test/problem31.pddl",
+   "sha256": "70a34d07d89b09bf805b0afa9e6d2b14c01cb0a4b3f10eb311a0f05652e57328",
+   "bytes": 2135
+  },
+  {
+   "source": "pddlgym/pddl/spannerlearning_test/problem32.pddl",
+   "saved_as": "sources/spannerlearning/problems/test/problem32.pddl",
+   "sha256": "6facc3375dd5eab6d4118738a0d26c84cae91a5b85a5b04e7b748848d1578fb6",
+   "bytes": 2070
+  },
+  {
+   "source": "pddlgym/pddl/spannerlearning_test/problem33.pddl",
+   "saved_as": "sources/spannerlearning/problems/test/problem33.pddl",
+   "sha256": "1ae1ae4e8dbc19c3806ba5bc3f69fcf59ebf57bf7d31baa13dac2bcbc72ff8f9",
+   "bytes": 2134
+  },
+  {
+   "source": "pddlgym/pddl/spannerlearning_test/problem34.pddl",
+   "saved_as": "sources/spannerlearning/problems/test/problem34.pddl",
+   "sha256": "0314882dace1808902084b2b0ac40a18b981b6690a8dd2d61707d2e84a1b6134",
+   "bytes": 2241
+  },
+  {
+   "source": "pddlgym/pddl/spannerlearning_test/problem35.pddl",
+   "saved_as": "sources/spannerlearning/problems/test/problem35.pddl",
+   "sha256": "c691caf34bad662d058fe14e7b0001123bd0649d8b653401e47dac8084090ebf",
+   "bytes": 2198
+  },
+  {
+   "source": "pddlgym/pddl/spannerlearning_test/problem36.pddl",
+   "saved_as": "sources/spannerlearning/problems/test/problem36.pddl",
+   "sha256": "d86271ef94382289f7482c751c2c787460abe86b42369024148c30306821c1cf",
+   "bytes": 2222
+  },
+  {
+   "source": "pddlgym/pddl/spannerlearning_test/problem37.pddl",
+   "saved_as": "sources/spannerlearning/problems/test/problem37.pddl",
+   "sha256": "c049f2e4285b053e6a54fbce8da3e985616db6a99c148060810ec1465ae2583e",
+   "bytes": 2305
+  },
+  {
+   "source": "pddlgym/pddl/spannerlearning_test/problem38.pddl",
+   "saved_as": "sources/spannerlearning/problems/test/problem38.pddl",
+   "sha256": "b4a1f9ecbcc46d417d8b9ba28b71e99c10e40445ec7c97ac182fb2645f92fa4a",
+   "bytes": 2177
+  },
+  {
+   "source": "pddlgym/pddl/spannerlearning_test/problem39.pddl",
+   "saved_as": "sources/spannerlearning/problems/test/problem39.pddl",
+   "sha256": "5c4f2696ec91252368d0227ae0f279c342eb9e2ceb8304b55985d3470c841bef",
+   "bytes": 2095
+  },
+  {
+   "source": "pddlgym/pddl/spannerlearning_test/problem40.pddl",
+   "saved_as": "sources/spannerlearning/problems/test/problem40.pddl",
+   "sha256": "2759b459454876a975ad03c5f113f993312684d0b8c8fb1bf3ec5cb1afb0bf6f",
+   "bytes": 2480
+  },
+  {
+   "source": "pddlgym/pddl/spannerlearning_test/problem41.pddl",
+   "saved_as": "sources/spannerlearning/problems/test/problem41.pddl",
+   "sha256": "ed6867ade2c02215302a886459b63505a9f50f5116df48cab2b33ef67e158d0e",
+   "bytes": 2697
+  },
+  {
+   "source": "pddlgym/pddl/spannerlearning_test/problem42.pddl",
+   "saved_as": "sources/spannerlearning/problems/test/problem42.pddl",
+   "sha256": "0abb5f974bbd4d22271d6fd63e1a43a9ec2960359f9b6dfb9e498009492cf3dc",
+   "bytes": 2567
+  },
+  {
+   "source": "pddlgym/pddl/spannerlearning_test/problem43.pddl",
+   "saved_as": "sources/spannerlearning/problems/test/problem43.pddl",
+   "sha256": "d6b303b39b03eba0243b0dd06e262a5c3da0089943fee0ccb03a7fa8bbd8bf4c",
+   "bytes": 2417
+  },
+  {
+   "source": "pddlgym/pddl/spannerlearning_test/problem44.pddl",
+   "saved_as": "sources/spannerlearning/problems/test/problem44.pddl",
+   "sha256": "4ddc7195c1fd4a930c4dbb89a5eba70cf89614b2dec5f0246c05888f9c6de61c",
+   "bytes": 2477
+  },
+  {
+   "source": "pddlgym/pddl/spannerlearning_test/problem45.pddl",
+   "saved_as": "sources/spannerlearning/problems/test/problem45.pddl",
+   "sha256": "4e02b01020069024922c3491085dfd7738a8d9669ae8e60dffdd5c36fda4314f",
+   "bytes": 2568
+  },
+  {
+   "source": "pddlgym/pddl/spannerlearning_test/problem46.pddl",
+   "saved_as": "sources/spannerlearning/problems/test/problem46.pddl",
+   "sha256": "ba33bc709f14eb92c25493d55ad2506c4fbdd20d59075a1ce6e921817dcf7b49",
+   "bytes": 2398
+  },
+  {
+   "source": "pddlgym/pddl/spannerlearning_test/problem47.pddl",
+   "saved_as": "sources/spannerlearning/problems/test/problem47.pddl",
+   "sha256": "1049d918f62cc1f5ed840a8868392c3e104e5fe9c099f76e493d0212264574a6",
+   "bytes": 2441
+  },
+  {
+   "source": "pddlgym/pddl/spannerlearning_test/problem48.pddl",
+   "saved_as": "sources/spannerlearning/problems/test/problem48.pddl",
+   "sha256": "732d750070eb674e9cb5bdb982d74e14618bad8003f4a9951d19423a11154099",
+   "bytes": 2478
+  },
+  {
+   "source": "pddlgym/pddl/spannerlearning_test/problem49.pddl",
+   "saved_as": "sources/spannerlearning/problems/test/problem49.pddl",
+   "sha256": "7b17b560a331c0872f786b0c949c208c14c2b95157ef640a10d15c012572b231",
+   "bytes": 2461
+  },
+  {
+   "source": "pddlgym/pddl/maze.pddl",
+   "saved_as": "sources/maze/domain.pddl",
+   "sha256": "053fd879c1f0f1e6bb429852b17cfd3e225f796b5656af2feb233e379e4e7400",
+   "bytes": 2849
+  },
+  {
+   "source": "pddlgym/pddl/maze/problem0.pddl",
+   "saved_as": "sources/maze/problems/train/problem0.pddl",
+   "sha256": "d20efe82b10a9e331c84a8707e996e8eb07a7ae0202c91b05e63ed15aeeac71a",
+   "bytes": 1827
+  },
+  {
+   "source": "pddlgym/pddl/maze/problem1.pddl",
+   "saved_as": "sources/maze/problems/train/problem1.pddl",
+   "sha256": "d3f780ed4c141197f05225fc9975985ed4239db6a1977bbc94426a066468b537",
+   "bytes": 4538
+  },
+  {
+   "source": "pddlgym/pddl/maze/problem2.pddl",
+   "saved_as": "sources/maze/problems/train/problem2.pddl",
+   "sha256": "3ce2a432f36bce63192f6f52b659fea3f3a622b396d7ac41ddab9c85ba98b902",
+   "bytes": 3374
+  },
+  {
+   "source": "pddlgym/pddl/maze/problem3.pddl",
+   "saved_as": "sources/maze/problems/train/problem3.pddl",
+   "sha256": "e63f84d23fd9ae2a6016803c66855241633c96f7536eab9475c9bccdcf1ba8d0",
+   "bytes": 4289
+  },
+  {
+   "source": "pddlgym/pddl/maze/problem4.pddl",
+   "saved_as": "sources/maze/problems/train/problem4.pddl",
+   "sha256": "724f13e6fb5ecb2d936095d1529ce83fbc8e9d4efb419b038348b5becb9b04d0",
+   "bytes": 1826
+  },
+  {
+   "source": "pddlgym/pddl/maze/problem5.pddl",
+   "saved_as": "sources/maze/problems/train/problem5.pddl",
+   "sha256": "d2e34df3d63b9ae4ca5ca80b01535e21db20e1a0c7a0c09afa80da47e453f5c3",
+   "bytes": 1746
+  },
+  {
+   "source": "pddlgym/pddl/maze/problem6.pddl",
+   "saved_as": "sources/maze/problems/train/problem6.pddl",
+   "sha256": "05a470c44c7424c973e2e6806282720caadce6431d6d4a2440430b8855e04c14",
+   "bytes": 2495
+  },
+  {
+   "source": "pddlgym/pddl/maze/problem7.pddl",
+   "saved_as": "sources/maze/problems/train/problem7.pddl",
+   "sha256": "ee600208c6c52a115240c9a0730cebc86c72865fe5eab8deba68c62c417d2c26",
+   "bytes": 3373
+  },
+  {
+   "source": "pddlgym/pddl/maze/problem8.pddl",
+   "saved_as": "sources/maze/problems/train/problem8.pddl",
+   "sha256": "bc7a729c29a12ed7d7de4d0fa51a7d5b86d50275bef4c910134de2be715e622f",
+   "bytes": 1743
+  },
+  {
+   "source": "pddlgym/pddl/maze/problem9.pddl",
+   "saved_as": "sources/maze/problems/train/problem9.pddl",
+   "sha256": "e5d0a42e1a312350bc36efd18b99254f398adbfe95aba032832e6f70e7539aba",
+   "bytes": 2498
+  },
+  {
+   "source": "pddlgym/pddl/maze/problem10.pddl",
+   "saved_as": "sources/maze/problems/train/problem10.pddl",
+   "sha256": "a1ca28860c0af7654bef80bfbaab9a7e3dcc929d2ca13b965176969879a23ff1",
+   "bytes": 11555
+  },
+  {
+   "source": "pddlgym/pddl/maze/problem11.pddl",
+   "saved_as": "sources/maze/problems/train/problem11.pddl",
+   "sha256": "09d36908b79ed1a6e24ef22a71d4121a8e3fee0ee68242578a536176633657eb",
+   "bytes": 10084
+  },
+  {
+   "source": "pddlgym/pddl/maze/problem12.pddl",
+   "saved_as": "sources/maze/problems/train/problem12.pddl",
+   "sha256": "1fe0167d745e2cf0d446d4ec456b85dcd93441b5330d3e37c86c9c07f31691b6",
+   "bytes": 20652
+  },
+  {
+   "source": "pddlgym/pddl/maze/problem13.pddl",
+   "saved_as": "sources/maze/problems/train/problem13.pddl",
+   "sha256": "e6bb4b0a57db014548bd9243435bd8e6be6aad855800f6a5efc9dd39765d9e93",
+   "bytes": 20674
+  },
+  {
+   "source": "pddlgym/pddl/maze/problem14.pddl",
+   "saved_as": "sources/maze/problems/train/problem14.pddl",
+   "sha256": "fb5162568615b118ce20bd753257ebaaf98a7978d1e50626701c4bc3caf64ae0",
+   "bytes": 10074
+  },
+  {
+   "source": "pddlgym/pddl/maze/problem15.pddl",
+   "saved_as": "sources/maze/problems/train/problem15.pddl",
+   "sha256": "b7384d6c067cd975e2c955c603385ff0fa1f9b3e42a1e384377d4ce6e88b9482",
+   "bytes": 18117
+  },
+  {
+   "source": "pddlgym/pddl/maze/problem16.pddl",
+   "saved_as": "sources/maze/problems/train/problem16.pddl",
+   "sha256": "7e55cc50ec4f7c046b8ef9e19fabf13f99cf13ec8971dae38bbe86e41f9df622",
+   "bytes": 5358
+  },
+  {
+   "source": "pddlgym/pddl/maze/problem17.pddl",
+   "saved_as": "sources/maze/problems/train/problem17.pddl",
+   "sha256": "6ce8e5bd44367e93006cc30686f724a92a33ef15bfdf6d4d0a90a18235d7b9e1",
+   "bytes": 20990
+  },
+  {
+   "source": "pddlgym/pddl/maze/problem18.pddl",
+   "saved_as": "sources/maze/problems/train/problem18.pddl",
+   "sha256": "52a69165fcc792c42c9f8bd7f32aea99b2cc80d16e2fef5f862cbe9781865e09",
+   "bytes": 18482
+  },
+  {
+   "source": "pddlgym/pddl/maze/problem19.pddl",
+   "saved_as": "sources/maze/problems/train/problem19.pddl",
+   "sha256": "56b28c30110e036fa6e6f1861e153d6563d2d3ce1f3194fb115440c6a2f90ed9",
+   "bytes": 18361
+  },
+  {
+   "source": "pddlgym/pddl/maze/problem20.pddl",
+   "saved_as": "sources/maze/problems/train/problem20.pddl",
+   "sha256": "c2d121effdcab0f3607d6375adb0bcd7a312ae0cdf6f39220c60a7ee7050d410",
+   "bytes": 35236
+  },
+  {
+   "source": "pddlgym/pddl/maze/problem21.pddl",
+   "saved_as": "sources/maze/problems/train/problem21.pddl",
+   "sha256": "71a9a89407df36cdab6736934daf91c1ec7e5d21608f966b6ddb93370c2e4c01",
+   "bytes": 35364
+  },
+  {
+   "source": "pddlgym/pddl/maze/problem22.pddl",
+   "saved_as": "sources/maze/problems/train/problem22.pddl",
+   "sha256": "0b8c05a4d67fc46badf7540d1a56f128876ae7bae230dd96f7253beea95b1e95",
+   "bytes": 57203
+  },
+  {
+   "source": "pddlgym/pddl/maze/problem23.pddl",
+   "saved_as": "sources/maze/problems/train/problem23.pddl",
+   "sha256": "38ef1f1b89b7834a4770b1d79342a1ad1fb17e3929ae6ac01a3e17e2a6160043",
+   "bytes": 26274
+  },
+  {
+   "source": "pddlgym/pddl/maze/problem24.pddl",
+   "saved_as": "sources/maze/problems/train/problem24.pddl",
+   "sha256": "6621d571afb67f02cc411ccb84701d736f23d7f333ae29831e11fd6d01fd3ded",
+   "bytes": 26287
+  },
+  {
+   "source": "pddlgym/pddl/maze/problem25.pddl",
+   "saved_as": "sources/maze/problems/train/problem25.pddl",
+   "sha256": "e2199721b64231c017f72dd313b8d5ce7e16203d0fd370049c199eeb23acf956",
+   "bytes": 45981
+  },
+  {
+   "source": "pddlgym/pddl/maze/problem26.pddl",
+   "saved_as": "sources/maze/problems/train/problem26.pddl",
+   "sha256": "3bf1a7f40c414058c310b92ddac102293a6f3d91e5aeb7c92b646ddcd0c91688",
+   "bytes": 57748
+  },
+  {
+   "source": "pddlgym/pddl/maze/problem27.pddl",
+   "saved_as": "sources/maze/problems/train/problem27.pddl",
+   "sha256": "f9a4baa1a952376742dd08760cda82aa3a14fd9fd8525d0735ac0a3d6070e179",
+   "bytes": 32160
+  },
+  {
+   "source": "pddlgym/pddl/maze/problem28.pddl",
+   "saved_as": "sources/maze/problems/train/problem28.pddl",
+   "sha256": "59c40e6235c0f523c3949b8ca3de4a6d8e8dee4388395def58eb7676fae0ba14",
+   "bytes": 49436
+  },
+  {
+   "source": "pddlgym/pddl/maze/problem29.pddl",
+   "saved_as": "sources/maze/problems/train/problem29.pddl",
+   "sha256": "b13ffac21657137f69ffbcc4502ad37107a898efd3bfd5fdd43a45f958ab2b1c",
+   "bytes": 45734
+  },
+  {
+   "source": "pddlgym/pddl/maze/problem30.pddl",
+   "saved_as": "sources/maze/problems/train/problem30.pddl",
+   "sha256": "79546cd0922674c75170283b306c5c24f5ff3410578128cec54347245c8edbff",
+   "bytes": 95786
+  },
+  {
+   "source": "pddlgym/pddl/maze/problem31.pddl",
+   "saved_as": "sources/maze/problems/train/problem31.pddl",
+   "sha256": "96d706d7cad9fc6d19cabef5922db462293dc418834b3bc220cbb554b082f048",
+   "bytes": 86050
+  },
+  {
+   "source": "pddlgym/pddl/maze/problem32.pddl",
+   "saved_as": "sources/maze/problems/train/problem32.pddl",
+   "sha256": "2e65be721171940e1a92303dce415d354b4345ea328fb6463dd2887d0a0122af",
+   "bytes": 62016
+  },
+  {
+   "source": "pddlgym/pddl/maze/problem33.pddl",
+   "saved_as": "sources/maze/problems/train/problem33.pddl",
+   "sha256": "c908c9d79a047cdd432b5540cb348f5cabeb119f43530be956256145b5e97c5f",
+   "bytes": 86148
+  },
+  {
+   "source": "pddlgym/pddl/maze/problem34.pddl",
+   "saved_as": "sources/maze/problems/train/problem34.pddl",
+   "sha256": "6a0cd6da2759fb135ca5e19483aa486604a9c54419ac23a3ae57d8222d17ef3f",
+   "bytes": 71026
+  },
+  {
+   "source": "pddlgym/pddl/maze/problem35.pddl",
+   "saved_as": "sources/maze/problems/train/problem35.pddl",
+   "sha256": "9fbd2b12b495440f1633efbe0f4c15aaf0eca8440f532ebef208323a741aae67",
+   "bytes": 101643
+  },
+  {
+   "source": "pddlgym/pddl/maze/problem36.pddl",
+   "saved_as": "sources/maze/problems/train/problem36.pddl",
+   "sha256": "cac952e1c003097264a8a3ce3a6536e5c643efdc61e130bb187f2170a37d6394",
+   "bytes": 67030
+  },
+  {
+   "source": "pddlgym/pddl/maze/problem37.pddl",
+   "saved_as": "sources/maze/problems/train/problem37.pddl",
+   "sha256": "8da85279087e0e3c9c9bb5be229973eabf750f3ee326ce8d6f1ac6d200c2af08",
+   "bytes": 85193
+  },
+  {
+   "source": "pddlgym/pddl/maze/problem38.pddl",
+   "saved_as": "sources/maze/problems/train/problem38.pddl",
+   "sha256": "29702be8a416e88d3d6beabe9c27b47a98b6426e1abab7e727c18cbb1dcebc07",
+   "bytes": 81046
+  },
+  {
+   "source": "pddlgym/pddl/maze/problem39.pddl",
+   "saved_as": "sources/maze/problems/train/problem39.pddl",
+   "sha256": "a9cf26cdb43317d8f882bab9f82404439618ba7471e48850b1989073736b491d",
+   "bytes": 101640
+  },
+  {
+   "source": "pddlgym/pddl/maze_test/problem40.pddl",
+   "saved_as": "sources/maze/problems/test/problem40.pddl",
+   "sha256": "a692be67412ef368a71dc8bbae47b30a9191c9c4527d3322c53c2b11294385d7",
+   "bytes": 125091
+  },
+  {
+   "source": "pddlgym/pddl/maze_test/problem41.pddl",
+   "saved_as": "sources/maze/problems/test/problem41.pddl",
+   "sha256": "aed0d5aee02f5b26f3f92cc1aa647d375d4a2a69a9313e781467bbd672eea069",
+   "bytes": 158778
+  },
+  {
+   "source": "pddlgym/pddl/maze_test/problem42.pddl",
+   "saved_as": "sources/maze/problems/test/problem42.pddl",
+   "sha256": "64cbd4282fba86d599de87e9d178ace77151d3f4dd6d489d2db6e85e387cc8ad",
+   "bytes": 170839
+  },
+  {
+   "source": "pddlgym/pddl/maze_test/problem43.pddl",
+   "saved_as": "sources/maze/problems/test/problem43.pddl",
+   "sha256": "71b72efbf67ccf211cf6c64583f7f27f7a09ab26476bc1cd2c8cea0ce80c28dd",
+   "bytes": 158004
+  },
+  {
+   "source": "pddlgym/pddl/maze_test/problem44.pddl",
+   "saved_as": "sources/maze/problems/test/problem44.pddl",
+   "sha256": "610a4ecd6f769f77bc744a95c2aede9cf9d773234549aeac17621a00d4bde100",
+   "bytes": 113596
+  },
+  {
+   "source": "pddlgym/pddl/maze_test/problem45.pddl",
+   "saved_as": "sources/maze/problems/test/problem45.pddl",
+   "sha256": "0d35ab77618a7be52b17376fa144f5d3d2826d420452d8ffea521cb3b7a32cdc",
+   "bytes": 113896
+  },
+  {
+   "source": "pddlgym/pddl/maze_test/problem46.pddl",
+   "saved_as": "sources/maze/problems/test/problem46.pddl",
+   "sha256": "29a286224a62e4b9332eafe289746026a74a8c7d1b602dd9f311f1bc994223c1",
+   "bytes": 157428
+  },
+  {
+   "source": "pddlgym/pddl/maze_test/problem47.pddl",
+   "saved_as": "sources/maze/problems/test/problem47.pddl",
+   "sha256": "8861edd76e642f9f34d763870d11c051fdd54a53a6a5ff83bb55d7e091a972a7",
+   "bytes": 172183
+  },
+  {
+   "source": "pddlgym/pddl/maze_test/problem48.pddl",
+   "saved_as": "sources/maze/problems/test/problem48.pddl",
+   "sha256": "2e01c7f7a41c48174a40366ef1a1699c3cf30da981bdb77b08947b07209d0e83",
+   "bytes": 119218
+  },
+  {
+   "source": "pddlgym/pddl/maze_test/problem49.pddl",
+   "saved_as": "sources/maze/problems/test/problem49.pddl",
+   "sha256": "371846c0568971c4b01b26c592b37d5c89c9c345497eac58ed09bb2b5ff542b4",
+   "bytes": 157425
+  },
+  {
+   "source": "pddlgym/pddl/maze_test/problem50.pddl",
+   "saved_as": "sources/maze/problems/test/problem50.pddl",
+   "sha256": "089aa5fe4ef85409c98a7f9811bbb7299e0a233af1f783791b48278187815018",
+   "bytes": 5524
+  },
+  {
+   "source": "pddlgym/pddl/footwear.pddl",
+   "saved_as": "sources/footwear/domain.pddl",
+   "sha256": "ed0ec886aad73e82761bb7b1c56e7c6f53a5d71d817e238a3999dd0a72e5f871",
+   "bytes": 5102
+  },
+  {
+   "source": "pddlgym/pddl/footwear/problem0.pddl",
+   "saved_as": "sources/footwear/problems/train/problem0.pddl",
+   "sha256": "4cd9b306e7edf9cd72ac20d79ffb63225ea9928eaaa37322f99b6bc27b688a7b",
+   "bytes": 5991
+  },
+  {
+   "source": "pddlgym/pddl/footwear/problem1.pddl",
+   "saved_as": "sources/footwear/problems/train/problem1.pddl",
+   "sha256": "5703694a703028eba02cddf780c71951d2a8aafc46419fc48193810ca1f89b33",
+   "bytes": 6219
+  },
+  {
+   "source": "pddlgym/pddl/footwear/problem2.pddl",
+   "saved_as": "sources/footwear/problems/train/problem2.pddl",
+   "sha256": "88a33cbae407dc180ddc3beeae6d4cafd14accd8790517f482c108e74fddb7e7",
+   "bytes": 6732
+  },
+  {
+   "source": "pddlgym/pddl/footwear/problem3.pddl",
+   "saved_as": "sources/footwear/problems/train/problem3.pddl",
+   "sha256": "4d6a06770105982a059fa64ed1246f8a4103dfc178bcf6ceb9e36c69fb76dd97",
+   "bytes": 7365
+  },
+  {
+   "source": "pddlgym/pddl/footwear/problem4.pddl",
+   "saved_as": "sources/footwear/problems/train/problem4.pddl",
+   "sha256": "17c9554786e87e8d63ad2a91d48d22293d6cfb56d87c3a1c28098022fd61abc3",
+   "bytes": 6580
+  },
+  {
+   "source": "pddlgym/pddl/footwear/problem5.pddl",
+   "saved_as": "sources/footwear/problems/train/problem5.pddl",
+   "sha256": "08e7e135d6294cfac470cadc5b1d30f9abe869659359b6cc6f7afe23376f7d67",
+   "bytes": 5419
+  },
+  {
+   "source": "pddlgym/pddl/footwear/problem6.pddl",
+   "saved_as": "sources/footwear/problems/train/problem6.pddl",
+   "sha256": "8789641d9138b925fe88b673691dcd8498a46945dd3b2f49a57864f6f0692a7f",
+   "bytes": 6394
+  },
+  {
+   "source": "pddlgym/pddl/footwear/problem7.pddl",
+   "saved_as": "sources/footwear/problems/train/problem7.pddl",
+   "sha256": "27574f218ea0fed3d88212dfe9e7e10a03ab727670d8cfd0d51a85ff4064db98",
+   "bytes": 5814
+  },
+  {
+   "source": "pddlgym/pddl/footwear/problem8.pddl",
+   "saved_as": "sources/footwear/problems/train/problem8.pddl",
+   "sha256": "eead359d65b35da8d354f82810961d6086982546e3d43726651f56473f61982e",
+   "bytes": 6382
+  },
+  {
+   "source": "pddlgym/pddl/footwear/problem9.pddl",
+   "saved_as": "sources/footwear/problems/train/problem9.pddl",
+   "sha256": "896e666798c5e65943b24f4fdea87ed923df21c5f3b2c52815f6ab0af8755eae",
+   "bytes": 6239
+  },
+  {
+   "source": "pddlgym/pddl/footwear/problem10.pddl",
+   "saved_as": "sources/footwear/problems/train/problem10.pddl",
+   "sha256": "386d6abc9d1bb32c3296eb4dce171b40c03b2d5de147b892f086d02a9fccc1cf",
+   "bytes": 6418
+  },
+  {
+   "source": "pddlgym/pddl/footwear/problem11.pddl",
+   "saved_as": "sources/footwear/problems/train/problem11.pddl",
+   "sha256": "ad41e66a298aa5a89c10eda82aae6b8a0e2855806c2a46fccea97f0e331a61ab",
+   "bytes": 4979
+  },
+  {
+   "source": "pddlgym/pddl/footwear/problem12.pddl",
+   "saved_as": "sources/footwear/problems/train/problem12.pddl",
+   "sha256": "18f2f5892e8b16a76560f6fb54e46675a906f1b2cc9dbad7aa3e3fb04b099c3f",
+   "bytes": 5495
+  },
+  {
+   "source": "pddlgym/pddl/footwear/problem13.pddl",
+   "saved_as": "sources/footwear/problems/train/problem13.pddl",
+   "sha256": "eb2100ca44f2b8a6422bdcfe65333d8272a9cccaa5ccb9e8ff61821ff61de691",
+   "bytes": 6006
+  },
+  {
+   "source": "pddlgym/pddl/footwear/problem14.pddl",
+   "saved_as": "sources/footwear/problems/train/problem14.pddl",
+   "sha256": "7368efb388cf7ddbad9f67dd049821f8d186258bceba911da2dbe081eb54d62e",
+   "bytes": 6669
+  },
+  {
+   "source": "pddlgym/pddl/footwear/problem15.pddl",
+   "saved_as": "sources/footwear/problems/train/problem15.pddl",
+   "sha256": "82e3677d694db34a2600f73089655a45fa1980a24b35e4c50d5478882b0b8ad9",
+   "bytes": 6791
+  },
+  {
+   "source": "pddlgym/pddl/footwear/problem16.pddl",
+   "saved_as": "sources/footwear/problems/train/problem16.pddl",
+   "sha256": "778e6ebf6aece90b9bb5cfa7d0a8c8ff6db69a4b7a8d6d128a2d6b15512bd579",
+   "bytes": 5827
+  },
+  {
+   "source": "pddlgym/pddl/footwear/problem17.pddl",
+   "saved_as": "sources/footwear/problems/train/problem17.pddl",
+   "sha256": "e600e7b2151acc7ed651bc5fe3821480aea8aa569fdec9bdbccff31f1b2b36ab",
+   "bytes": 6571
+  },
+  {
+   "source": "pddlgym/pddl/footwear/problem18.pddl",
+   "saved_as": "sources/footwear/problems/train/problem18.pddl",
+   "sha256": "7235a351ad7809b22a056c3437e56fc4d9f03d030ee3561b8afa93da7f463882",
+   "bytes": 6168
+  },
+  {
+   "source": "pddlgym/pddl/footwear/problem19.pddl",
+   "saved_as": "sources/footwear/problems/train/problem19.pddl",
+   "sha256": "030277b89034ea0ad0509f903fbd9e7932f334dc3d4aae1700ab15afce2b0117",
+   "bytes": 5944
+  },
+  {
+   "source": "pddlgym/pddl/footwear/problem20.pddl",
+   "saved_as": "sources/footwear/problems/train/problem20.pddl",
+   "sha256": "b9949af6396af7645f50af16a564dc6f73586c6025a4eee31b5ed8043f1a613c",
+   "bytes": 7916
+  },
+  {
+   "source": "pddlgym/pddl/footwear/problem21.pddl",
+   "saved_as": "sources/footwear/problems/train/problem21.pddl",
+   "sha256": "c002746ee4a1eb1a8313535980f2e302f4b9337db83da8e6ba18101df65013dc",
+   "bytes": 6119
+  },
+  {
+   "source": "pddlgym/pddl/footwear/problem22.pddl",
+   "saved_as": "sources/footwear/problems/train/problem22.pddl",
+   "sha256": "2c64a2ee5ed687c7b4c37f43a9eeca06ea2d9cf041d84b896338c0e52eec45cb",
+   "bytes": 7837
+  },
+  {
+   "source": "pddlgym/pddl/footwear/problem23.pddl",
+   "saved_as": "sources/footwear/problems/train/problem23.pddl",
+   "sha256": "7e64b373c0327fd7e953468ec442948b2eb826a163396fe2000913c3c11c941d",
+   "bytes": 7946
+  },
+  {
+   "source": "pddlgym/pddl/footwear/problem24.pddl",
+   "saved_as": "sources/footwear/problems/train/problem24.pddl",
+   "sha256": "f16512c82859428d344c73067a202da2d0f4646836d777f010de59c1bfac33a5",
+   "bytes": 6280
+  },
+  {
+   "source": "pddlgym/pddl/footwear/problem25.pddl",
+   "saved_as": "sources/footwear/problems/train/problem25.pddl",
+   "sha256": "0f8eef9a5a28a8b39c34e51850971b270587ab4445e4af16653506ae5b759425",
+   "bytes": 5678
+  },
+  {
+   "source": "pddlgym/pddl/footwear/problem26.pddl",
+   "saved_as": "sources/footwear/problems/train/problem26.pddl",
+   "sha256": "94ca59c3efa64a70a0187d6c3ef116b1e2231eca17c118f834b9a7d98ce729c7",
+   "bytes": 5569
+  },
+  {
+   "source": "pddlgym/pddl/footwear/problem27.pddl",
+   "saved_as": "sources/footwear/problems/train/problem27.pddl",
+   "sha256": "d2bbe0047ff8e6bbcae696d86d587ad17bedbeb96105de9c6a490db547928798",
+   "bytes": 6431
+  },
+  {
+   "source": "pddlgym/pddl/footwear/problem28.pddl",
+   "saved_as": "sources/footwear/problems/train/problem28.pddl",
+   "sha256": "9fb6642355a061071b6a0d10da90086da9a4ac228afa0162af5bc327a634d040",
+   "bytes": 5147
+  },
+  {
+   "source": "pddlgym/pddl/footwear/problem29.pddl",
+   "saved_as": "sources/footwear/problems/train/problem29.pddl",
+   "sha256": "e8d7a8fccfa53baf40918a5de97403ac7d2574d6a051ff34cfea42623ffa0382",
+   "bytes": 6689
+  },
+  {
+   "source": "pddlgym/pddl/footwear/problem30.pddl",
+   "saved_as": "sources/footwear/problems/train/problem30.pddl",
+   "sha256": "bb0bc5b36bcaf38dcd5047b7ad0f3a5362d7db06bcba2a5cfced90181ea78d30",
+   "bytes": 5601
+  },
+  {
+   "source": "pddlgym/pddl/footwear/problem31.pddl",
+   "saved_as": "sources/footwear/problems/train/problem31.pddl",
+   "sha256": "e41aa45a82142498dbaadb94ae2a94ab77c630c9a210fd1e94f55af152bec70b",
+   "bytes": 5738
+  },
+  {
+   "source": "pddlgym/pddl/footwear/problem32.pddl",
+   "saved_as": "sources/footwear/problems/train/problem32.pddl",
+   "sha256": "9caf1ab8cbaae9870b48bfe7e596901ed1c508d28b6e6d6d4e449a213076d3fc",
+   "bytes": 6728
+  },
+  {
+   "source": "pddlgym/pddl/footwear/problem33.pddl",
+   "saved_as": "sources/footwear/problems/train/problem33.pddl",
+   "sha256": "a730dd42b477f175b113d39b4d4bf884b23464fb42fd7b17a68e1dc537bcdd53",
+   "bytes": 6987
+  },
+  {
+   "source": "pddlgym/pddl/footwear/problem34.pddl",
+   "saved_as": "sources/footwear/problems/train/problem34.pddl",
+   "sha256": "cba7e98b0712396dbd9a5cb315dcd4df1f292283485245f0e454c4844d0b8579",
+   "bytes": 6496
+  },
+  {
+   "source": "pddlgym/pddl/footwear/problem35.pddl",
+   "saved_as": "sources/footwear/problems/train/problem35.pddl",
+   "sha256": "47f5b60b4a95581a0dcd719aa21d47cf9a84c349b4041fcd09dadef0aa89a782",
+   "bytes": 5638
+  },
+  {
+   "source": "pddlgym/pddl/footwear/problem36.pddl",
+   "saved_as": "sources/footwear/problems/train/problem36.pddl",
+   "sha256": "76c27f5eeba368c5fa82894e65008eef024da01c0edcea5ae11801e390bb2f71",
+   "bytes": 5983
+  },
+  {
+   "source": "pddlgym/pddl/footwear/problem37.pddl",
+   "saved_as": "sources/footwear/problems/train/problem37.pddl",
+   "sha256": "7e6a0e48b46129bffcee847e8a8d1e586d0b7a9b7bba5b2d79731fae1079f6b4",
+   "bytes": 7706
+  },
+  {
+   "source": "pddlgym/pddl/footwear/problem38.pddl",
+   "saved_as": "sources/footwear/problems/train/problem38.pddl",
+   "sha256": "80679136e161a710197065b5cbe870008bbef0a09bfa42b0fa821ed654d95b55",
+   "bytes": 6172
+  },
+  {
+   "source": "pddlgym/pddl/footwear/problem39.pddl",
+   "saved_as": "sources/footwear/problems/train/problem39.pddl",
+   "sha256": "5a4e52c08b70d6712c28154114f993bc23b82da42aacfbbe2f3541efc1255671",
+   "bytes": 6325
+  },
+  {
+   "source": "pddlgym/pddl/footwear_test/problem40.pddl",
+   "saved_as": "sources/footwear/problems/test/problem40.pddl",
+   "sha256": "1ccecbd0f2eb639b6d2df4a9cd946b2f19aa99bdf58070a01f3a9d9d83426c06",
+   "bytes": 5521
+  },
+  {
+   "source": "pddlgym/pddl/footwear_test/problem41.pddl",
+   "saved_as": "sources/footwear/problems/test/problem41.pddl",
+   "sha256": "8c00cda4d326e9c6c6e966ffb1f53d4c779c02586483181da8e1eedc0e5c921e",
+   "bytes": 6767
+  },
+  {
+   "source": "pddlgym/pddl/footwear_test/problem42.pddl",
+   "saved_as": "sources/footwear/problems/test/problem42.pddl",
+   "sha256": "2b6aece92b5ed7b688e2c844b25da492a2fbf81ce858c517659dde52628b759b",
+   "bytes": 6011
+  },
+  {
+   "source": "pddlgym/pddl/footwear_test/problem43.pddl",
+   "saved_as": "sources/footwear/problems/test/problem43.pddl",
+   "sha256": "2edfdd0bc0d56cdca007a81d7f220bdec20540114b616a049325313015a4dcea",
+   "bytes": 7068
+  },
+  {
+   "source": "pddlgym/pddl/footwear_test/problem44.pddl",
+   "saved_as": "sources/footwear/problems/test/problem44.pddl",
+   "sha256": "13ec3c83732468e8f8a5f98da7744b786691644c53ea25691afa1ea925741f04",
+   "bytes": 6042
+  },
+  {
+   "source": "pddlgym/pddl/footwear_test/problem45.pddl",
+   "saved_as": "sources/footwear/problems/test/problem45.pddl",
+   "sha256": "9b48d125b78ba152b5924f8f5aae274d1e105b7971204099883d6050ac251374",
+   "bytes": 6205
+  },
+  {
+   "source": "pddlgym/pddl/footwear_test/problem46.pddl",
+   "saved_as": "sources/footwear/problems/test/problem46.pddl",
+   "sha256": "71d3d9e27a37d5c1d67c5900b84860179678d07e448c5d845130da8fa4f38b30",
+   "bytes": 5845
+  },
+  {
+   "source": "pddlgym/pddl/footwear_test/problem47.pddl",
+   "saved_as": "sources/footwear/problems/test/problem47.pddl",
+   "sha256": "832f447e1d7af10481b15530399c5e6343dcd5590d5e71508a5ae3cbe6c31f4a",
+   "bytes": 5860
+  },
+  {
+   "source": "pddlgym/pddl/footwear_test/problem48.pddl",
+   "saved_as": "sources/footwear/problems/test/problem48.pddl",
+   "sha256": "2a2e3181e426d27612c97d60d466932d7675febc92b5180d3644a93a3ccb60f5",
+   "bytes": 6642
+  },
+  {
+   "source": "pddlgym/pddl/footwear_test/problem49.pddl",
+   "saved_as": "sources/footwear/problems/test/problem49.pddl",
+   "sha256": "346bcb23fd7fcabac3ce910aa51f67ffd6cb845a3e0c79876b45d11ca9e9b3bf",
+   "bytes": 6426
+  },
+  {
+   "source": "pddlgym/pddl/hiking.pddl",
+   "saved_as": "sources/hiking/domain.pddl",
+   "sha256": "4550ad4adc44df8f444b2a37022d468428b78980d074f216fa4f29d18fe2dc28",
+   "bytes": 660
+  },
+  {
+   "source": "pddlgym/pddl/hiking/problem0.pddl",
+   "saved_as": "sources/hiking/problems/train/problem0.pddl",
+   "sha256": "c30fb0122034ff1cd3a7b00e784ca4917b44cb35923df9fc5739522aaee16e69",
+   "bytes": 8963
+  },
+  {
+   "source": "pddlgym/pddl/hiking/problem1.pddl",
+   "saved_as": "sources/hiking/problems/train/problem1.pddl",
+   "sha256": "947287da89bcc59714f6c943ff35de36fab69cd0a2c0e889225a2d1744b09031",
+   "bytes": 8740
+  },
+  {
+   "source": "pddlgym/pddl/hiking/problem2.pddl",
+   "saved_as": "sources/hiking/problems/train/problem2.pddl",
+   "sha256": "c23806cff15c8c36d391ff795f4ad4f266d073801cb878c33a13925694c7e2de",
+   "bytes": 9521
+  },
+  {
+   "source": "pddlgym/pddl/hiking/problem3.pddl",
+   "saved_as": "sources/hiking/problems/train/problem3.pddl",
+   "sha256": "141665814919fc33f895b3e36568ea439f505dbf6dd4655f2ccbdf84f248b168",
+   "bytes": 9521
+  },
+  {
+   "source": "pddlgym/pddl/hiking_test/problem2.pddl",
+   "saved_as": "sources/hiking/problems/test/problem2.pddl",
+   "sha256": "02b8ee67701bea8b16873b96d9f71e5f692862afe76bfc96c8a429443db6d430",
+   "bytes": 3918
+  },
+  {
+   "source": "pddlgym/pddl/hiking_test/problem3.pddl",
+   "saved_as": "sources/hiking/problems/test/problem3.pddl",
+   "sha256": "fa2e4a41c9f1f38d6b66ee8189f46c13e3618f5cd88eb62ff527a2875a037a5a",
+   "bytes": 3861
+  },
+  {
+   "source": "pddlgym/pddl/hiking_test/problem4.pddl",
+   "saved_as": "sources/hiking/problems/test/problem4.pddl",
+   "sha256": "02b8ee67701bea8b16873b96d9f71e5f692862afe76bfc96c8a429443db6d430",
+   "bytes": 3918
+  },
+  {
+   "source": "pddlgym/pddl/hiking_test/problem5.pddl",
+   "saved_as": "sources/hiking/problems/test/problem5.pddl",
+   "sha256": "fa2e4a41c9f1f38d6b66ee8189f46c13e3618f5cd88eb62ff527a2875a037a5a",
+   "bytes": 3861
+  },
+  {
+   "source": "pddlgym/pddl/hiking_test/problem6.pddl",
+   "saved_as": "sources/hiking/problems/test/problem6.pddl",
+   "sha256": "bb34e996a0ac3ebe3dfd234381c526372f10b83463c194da65c994b17ecf3d14",
+   "bytes": 12467
+  },
+  {
+   "source": "pddlgym/pddl/hiking_test/problem7.pddl",
+   "saved_as": "sources/hiking/problems/test/problem7.pddl",
+   "sha256": "9fec0b2ae0c7c6de0482d4c290220d2e47a4d872179bc6c09e8bdaf7c5f31e9b",
+   "bytes": 21873
+  },
+  {
+   "source": "pddlgym/pddl/hiking_test/problem8.pddl",
+   "saved_as": "sources/hiking/problems/test/problem8.pddl",
+   "sha256": "9436fbb0f096220550a2bca5b6f0f12f56f8e849d2da77fffc9ec2ee47910061",
+   "bytes": 16703
+  }
+ ]
+}

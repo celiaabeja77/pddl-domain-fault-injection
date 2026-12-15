@@ -1,0 +1,11 @@
+--- reference/domain.pddl
++++ BM-17/domain.pddl
+@@ -49,7 +49,7 @@
+   (:action refill-shot
+            :parameters (?s - shot ?i - ingredient ?h1 ?h2 - hand ?d - dispenser)
+            :precondition (and (holding ?h1 ?s)	   		      
+-                              (handempty ?h2)
++                              (handempty ?h1)
+ 	   		      (dispenses ?d ?i)
+                               (empty ?s)
+ 			      (used ?s ?i))

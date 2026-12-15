@@ -1,0 +1,67 @@
+{
+ "case": "FC-17",
+ "mutation": {
+  "mutant_id": "REP-PARAM#645",
+  "operator": "REP-PARAM",
+  "operator_name": "換參數",
+  "direction": "兩者皆可能",
+  "group": "main",
+  "note": "對調",
+  "action": "newcolfromfreecell",
+  "section": "precondition",
+  "index": 4,
+  "old": "(successor ?cols ?ncols)",
+  "new": "(successor ?ncols ?cols)",
+  "description": "newcolfromfreecell :precondition[4] (successor ?cols ?ncols) → (successor ?ncols ?cols)（對調）"
+ },
+ "uses_negative_precondition": false,
+ "reference_sha256": "de0daea291594ef5dc25e49e42b3f73cf7cb2a3bfa8491906635589868007089",
+ "mutant_sha256": "f1ca5f6d02905c48919c2264542ea9fc397c467c5722b275c67ae3b4d843e1d0",
+ "all_reference_plans": {
+  "passed": 70,
+  "failed": 3,
+  "symptoms": {
+   "當場失敗": 3
+  }
+ },
+ "traces": [
+  {
+   "trace_id": "S1",
+   "plan_id": "test_p01",
+   "ok": true,
+   "plan_length": 8
+  },
+  {
+   "trace_id": "S2",
+   "plan_id": "test_p02",
+   "ok": true,
+   "plan_length": 15
+  },
+  {
+   "trace_id": "F1",
+   "plan_id": "test_p13",
+   "ok": false,
+   "plan_length": 83,
+   "symptom": "當場失敗",
+   "fail_step": 45,
+   "fail_where": "precondition",
+   "fail_action": "newcolfromfreecell",
+   "unmet": [
+    "(successor n0 n1)"
+   ]
+  },
+  {
+   "trace_id": "F2",
+   "plan_id": "test_probfreecell-12-4",
+   "ok": false,
+   "plan_length": 111,
+   "symptom": "當場失敗",
+   "fail_step": 24,
+   "fail_where": "precondition",
+   "fail_action": "newcolfromfreecell",
+   "unmet": [
+    "(successor n0 n1)"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "case": "TB-20",
+ "mutation": {
+  "mutant_id": "REP-PARAM#497",
+  "operator": "REP-PARAM",
+  "operator_name": "換參數",
+  "direction": "兩者皆可能",
+  "group": "main",
+  "note": "換一個",
+  "action": "get-up",
+  "section": "precondition",
+  "index": 5,
+  "old": "(sum-y ?basey ?gyrel ?gyabs)",
+  "new": "(sum-y ?basey ?gyrel ?oy)",
+  "description": "get-up :precondition[5] (sum-y ?basey ?gyrel ?gyabs) → (sum-y ?basey ?gyrel ?oy)（換一個）"
+ },
+ "uses_negative_precondition": false,
+ "reference_sha256": "cffdec9b94ef4e2e3eb1ca86fd26ccc436d2cee5c40604167ed3c4991f0fd7ad",
+ "mutant_sha256": "285ee39aae364904b74c002c4b6af840a85872a828b7e8955a1b9aa426cfd4aa",
+ "all_reference_plans": {
+  "passed": 6,
+  "failed": 2,
+  "symptoms": {
+   "當場失敗": 2
+  }
+ },
+ "traces": [
+  {
+   "trace_id": "S1",
+   "plan_id": "test_p02",
+   "ok": true,
+   "plan_length": 74
+  },
+  {
+   "trace_id": "S2",
+   "plan_id": "test_p03",
+   "ok": true,
+   "plan_length": 47
+  },
+  {
+   "trace_id": "F1",
+   "plan_id": "test_p01",
+   "ok": false,
+   "plan_length": 91,
+   "symptom": "當場失敗",
+   "fail_step": 10,
+   "fail_where": "precondition",
+   "fail_action": "get-up",
+   "unmet": [
+    "(sum-y y3 yrel-1 y1)"
+   ]
+  },
+  {
+   "trace_id": "F2",
+   "plan_id": "test_p05",
+   "ok": false,
+   "plan_length": 64,
+   "symptom": "當場失敗",
+   "fail_step": 21,
+   "fail_where": "precondition",
+   "fail_action": "get-up",
+   "unmet": [
+    "(sum-y y3 yrel-1 y1)"
+   ]
+  }
+ ]
+}

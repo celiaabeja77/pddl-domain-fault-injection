@@ -1,0 +1,10 @@
+--- reference/domain.pddl
++++ FC-08/domain.pddl
+@@ -108,7 +108,6 @@
+ 			      (canstack ?card ?newcard)
+ 			      (on ?card ?oldcard))
+ 	   :effect (and
+-		    (on ?card ?newcard)
+ 		    (clear ?oldcard)
+ 		    (not (on ?card ?oldcard))
+ 		    (not (clear ?newcard))))

@@ -1,0 +1,49 @@
+{
+ "case": "MZ-N04",
+ "mutation": {
+  "mutant_id": "DEL-PRE#9",
+  "operator": "DEL-PRE",
+  "operator_name": "刪前提",
+  "direction": "變寬鬆",
+  "group": "relax",
+  "note": "",
+  "action": "move-left",
+  "section": "precondition",
+  "index": 3,
+  "old": "(move-dir-left ?from ?to)",
+  "new": null,
+  "description": "move-left :precondition[3] (move-dir-left ?from ?to) → 刪除"
+ },
+ "traces": [
+  {
+   "trace_id": "N1",
+   "problem": "train/problem8.pddl",
+   "method": "改寫成規劃題目（Lin 2025）",
+   "plan_length": 3,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 2,
+    "fail_action": "move-left",
+    "unmet": [
+     "(move-dir-left loc-4-4 loc-4-5)"
+    ]
+   }
+  },
+  {
+   "trace_id": "N2",
+   "problem": "train/problem5.pddl",
+   "method": "直接規劃",
+   "plan_length": 1,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 1,
+    "fail_action": "move-left",
+    "unmet": [
+     "(move-dir-left loc-3-4 loc-5-4)"
+    ]
+   }
+  }
+ ]
+}

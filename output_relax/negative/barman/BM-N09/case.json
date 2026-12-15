@@ -1,0 +1,49 @@
+{
+ "case": "BM-N09",
+ "mutation": {
+  "mutant_id": "ADD-ADD#7",
+  "operator": "ADD-ADD",
+  "operator_name": "多加新增效果",
+  "direction": "變寬鬆",
+  "group": "relax",
+  "note": "",
+  "action": "fill-shot",
+  "section": "effect",
+  "index": 5,
+  "old": null,
+  "new": "(holding ?h2 ?s)",
+  "description": "fill-shot :effect[5] 新增 → (holding ?h2 ?s)"
+ },
+ "traces": [
+  {
+   "trace_id": "N1",
+   "problem": "test/p3-10-4-13.pddl",
+   "method": "直接規劃",
+   "plan_length": 122,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 6,
+    "fail_action": "leave",
+    "unmet": [
+     "(holding left shot11)"
+    ]
+   }
+  },
+  {
+   "trace_id": "N2",
+   "problem": "test/p5-10-4-13.pddl",
+   "method": "直接規劃",
+   "plan_length": 111,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 6,
+    "fail_action": "leave",
+    "unmet": [
+     "(holding left shot11)"
+    ]
+   }
+  }
+ ]
+}

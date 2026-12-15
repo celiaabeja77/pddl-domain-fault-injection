@@ -1,0 +1,69 @@
+{
+ "case": "FC-11",
+ "mutation": {
+  "mutant_id": "ADD-DEL#179",
+  "operator": "ADD-DEL",
+  "operator_name": "多加刪除效果",
+  "direction": "變嚴格",
+  "group": "main",
+  "note": "",
+  "action": "sendtofree",
+  "section": "effect",
+  "index": 7,
+  "old": null,
+  "new": "(not (value ?card ?cells))",
+  "description": "sendtofree :effect[7] 新增 → (not (value ?card ?cells))"
+ },
+ "uses_negative_precondition": false,
+ "reference_sha256": "de0daea291594ef5dc25e49e42b3f73cf7cb2a3bfa8491906635589868007089",
+ "mutant_sha256": "37202c53a38b3499a8b34efb55acb9de91b8db8fc30a9f645e69e3a185262a6a",
+ "all_reference_plans": {
+  "passed": 54,
+  "failed": 19,
+  "symptoms": {
+   "延後失敗": 19
+  }
+ },
+ "traces": [
+  {
+   "trace_id": "S1",
+   "plan_id": "test_p01",
+   "ok": true,
+   "plan_length": 8
+  },
+  {
+   "trace_id": "S2",
+   "plan_id": "test_p02",
+   "ok": true,
+   "plan_length": 15
+  },
+  {
+   "trace_id": "F1",
+   "plan_id": "test_p04",
+   "ok": false,
+   "plan_length": 34,
+   "symptom": "延後失敗",
+   "fail_step": 14,
+   "fail_where": "precondition",
+   "fail_action": "sendtohome",
+   "unmet": [
+    "(value club2 n2)"
+   ],
+   "steps_after_mutated_action": 6
+  },
+  {
+   "trace_id": "F2",
+   "plan_id": "test_p08",
+   "ok": false,
+   "plan_length": 52,
+   "symptom": "延後失敗",
+   "fail_step": 45,
+   "fail_where": "precondition",
+   "fail_action": "homefromfreecell",
+   "unmet": [
+    "(value spade2 n2)"
+   ],
+   "steps_after_mutated_action": 7
+  }
+ ]
+}

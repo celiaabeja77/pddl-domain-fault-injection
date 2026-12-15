@@ -1,0 +1,69 @@
+{
+ "case": "BM-26",
+ "mutation": {
+  "mutant_id": "REP-PRED#84",
+  "operator": "REP-PRED",
+  "operator_name": "換 predicate",
+  "direction": "兩者皆可能",
+  "group": "main",
+  "note": "",
+  "action": "empty-shaker",
+  "section": "effect",
+  "index": 2,
+  "old": "(not (shaker-level ?s ?l))",
+  "new": "(not (shaker-empty-level ?s ?l))",
+  "description": "empty-shaker :effect[2] (not (shaker-level ?s ?l)) → (not (shaker-empty-level ?s ?l))"
+ },
+ "uses_negative_precondition": false,
+ "reference_sha256": "e12b6262316df53d51583c0c2441be66c51b82b55f9621fcfd03e6d658ed0081",
+ "mutant_sha256": "bcb9a5665852dd32030943f61ad4a1bc57c4b81d30ae6beb8ecea93f824fceac",
+ "all_reference_plans": {
+  "passed": 2,
+  "failed": 17,
+  "symptoms": {
+   "延後失敗": 17
+  }
+ },
+ "traces": [
+  {
+   "trace_id": "S1",
+   "plan_id": "test_p1-11-5-15",
+   "ok": true,
+   "plan_length": 221
+  },
+  {
+   "trace_id": "S2",
+   "plan_id": "test_p3-11-5-15",
+   "ok": true,
+   "plan_length": 222
+  },
+  {
+   "trace_id": "F1",
+   "plan_id": "test_p1-11-4-15",
+   "ok": false,
+   "plan_length": 240,
+   "symptom": "延後失敗",
+   "fail_step": 107,
+   "fail_where": "precondition",
+   "fail_action": "empty-shaker",
+   "unmet": [
+    "(shaker-empty-level shaker1 l0)"
+   ],
+   "steps_after_mutated_action": 22
+  },
+  {
+   "trace_id": "F2",
+   "plan_id": "test_p1-11-5-16",
+   "ok": false,
+   "plan_length": 168,
+   "symptom": "延後失敗",
+   "fail_step": 30,
+   "fail_where": "precondition",
+   "fail_action": "empty-shaker",
+   "unmet": [
+    "(shaker-empty-level shaker1 l0)"
+   ],
+   "steps_after_mutated_action": 15
+  }
+ ]
+}

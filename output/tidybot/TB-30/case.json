@@ -1,0 +1,67 @@
+{
+ "case": "TB-30",
+ "mutation": {
+  "mutant_id": "REP-PRED#1",
+  "operator": "REP-PRED",
+  "operator_name": "換 predicate",
+  "direction": "兩者皆可能",
+  "group": "main",
+  "note": "",
+  "action": "unpark",
+  "section": "precondition",
+  "index": 1,
+  "old": "(parked ?r)",
+  "new": "(gripper-empty ?r)",
+  "description": "unpark :precondition[1] (parked ?r) → (gripper-empty ?r)"
+ },
+ "uses_negative_precondition": false,
+ "reference_sha256": "cffdec9b94ef4e2e3eb1ca86fd26ccc436d2cee5c40604167ed3c4991f0fd7ad",
+ "mutant_sha256": "e7a2118384a484bbc87cee5728d2f26188afae8aca2aa38ae7ad7b3b0dd99c60",
+ "all_reference_plans": {
+  "passed": 2,
+  "failed": 6,
+  "symptoms": {
+   "當場失敗": 6
+  }
+ },
+ "traces": [
+  {
+   "trace_id": "S1",
+   "plan_id": "test_p07",
+   "ok": true,
+   "plan_length": 49
+  },
+  {
+   "trace_id": "S2",
+   "plan_id": "test_p08",
+   "ok": true,
+   "plan_length": 28
+  },
+  {
+   "trace_id": "F1",
+   "plan_id": "test_p01",
+   "ok": false,
+   "plan_length": 91,
+   "symptom": "當場失敗",
+   "fail_step": 65,
+   "fail_where": "precondition",
+   "fail_action": "unpark",
+   "unmet": [
+    "(gripper-empty pr2)"
+   ]
+  },
+  {
+   "trace_id": "F2",
+   "plan_id": "test_p02",
+   "ok": false,
+   "plan_length": 74,
+   "symptom": "當場失敗",
+   "fail_step": 26,
+   "fail_where": "precondition",
+   "fail_action": "unpark",
+   "unmet": [
+    "(gripper-empty pr2)"
+   ]
+  }
+ ]
+}

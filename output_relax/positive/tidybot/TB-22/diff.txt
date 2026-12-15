@@ -1,0 +1,12 @@
+--- reference/domain.pddl
++++ TB-22/domain.pddl
+@@ -209,8 +209,7 @@
+                       (sum-y ?basey ?cgyrel ?cgyabs)
+                       (sum-y ?basey ?dgyrel ?dgyabs)
+                       (not (gripper-obstacle ?gxabs ?dgyabs)))
+-   :effect       (and (not (gripper-rel ?r ?gxrel ?cgyrel)) (gripper-rel ?r ?gxrel ?dgyrel)
+-                      (not (gripper-obstacle ?gxabs ?cgyabs)) (gripper-obstacle ?gxabs ?dgyabs))
++   :effect       (and (not (gripper-rel ?r ?gxrel ?cgyrel)) (gripper-rel ?r ?gxrel ?dgyrel) (gripper-obstacle ?gxabs ?dgyabs))
+    )
+ 
+   ;; Cart grasping/ungrasping

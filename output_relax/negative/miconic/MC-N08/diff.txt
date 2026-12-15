@@ -1,0 +1,11 @@
+--- reference/domain.pddl
++++ MC-N08/domain.pddl
+@@ -46,7 +46,7 @@
+ (:action up
+   :parameters (?f1 ?f2)
+   :precondition (and (floor ?f1) (floor ?f2) (lift-at ?f1) (above ?f1 ?f2))
+-  :effect (and (lift-at ?f2) (not (lift-at ?f1))))
++  :effect (and (lift-at ?f2) (not (lift-at ?f1)) (above ?f2 ?f1)))
+ 
+ 
+ ;;drive down

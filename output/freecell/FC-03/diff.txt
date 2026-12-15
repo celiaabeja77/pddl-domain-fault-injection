@@ -1,0 +1,11 @@
+--- reference/domain.pddl
++++ FC-03/domain.pddl
+@@ -262,7 +262,7 @@
+ 			    (colspace ?cols)
+ 			    (cellspace ?cells)
+ 			    (successor ?cols ?ncols)
+-			    (successor ?ncells ?cells))
++			    (successor ?ncells ?cells) (value ?ncells ?cells))
+ 	 :effect (and (bottomcol ?card) 
+ 		      (clear ?card)
+ 		      (colspace ?ncols)

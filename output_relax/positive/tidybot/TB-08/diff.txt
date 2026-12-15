@@ -1,0 +1,11 @@
+--- reference/domain.pddl
++++ TB-08/domain.pddl
+@@ -373,7 +373,7 @@
+                       (object-pos ?o ?ox ?gyabs)
+                       (gripper-obstacle ?ox ?gyabs)
+                       (gripper-empty ?r)
+-                      )   
++                       (gripper-obstacle ?ox ?basey))   
+    )
+ 
+   (:action put-up

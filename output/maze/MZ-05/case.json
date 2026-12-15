@@ -1,0 +1,67 @@
+{
+ "case": "MZ-05",
+ "mutation": {
+  "mutant_id": "ADD-PRE#15",
+  "operator": "ADD-PRE",
+  "operator_name": "多加前提",
+  "direction": "變嚴格",
+  "group": "main",
+  "note": "",
+  "action": "move-up",
+  "section": "precondition",
+  "index": 4,
+  "old": null,
+  "new": "(is-goal ?to)",
+  "description": "move-up :precondition[4] 新增 → (is-goal ?to)"
+ },
+ "uses_negative_precondition": false,
+ "reference_sha256": "053fd879c1f0f1e6bb429852b17cfd3e225f796b5656af2feb233e379e4e7400",
+ "mutant_sha256": "e2a9b4e080f3340c587bf130c29e73ff473cd2c6ab27dc0b628145a8e67a8e7b",
+ "all_reference_plans": {
+  "passed": 12,
+  "failed": 29,
+  "symptoms": {
+   "當場失敗": 29
+  }
+ },
+ "traces": [
+  {
+   "trace_id": "S1",
+   "plan_id": "train_problem2",
+   "ok": true,
+   "plan_length": 9
+  },
+  {
+   "trace_id": "S2",
+   "plan_id": "train_problem5",
+   "ok": true,
+   "plan_length": 6
+  },
+  {
+   "trace_id": "F1",
+   "plan_id": "train_problem0",
+   "ok": false,
+   "plan_length": 6,
+   "symptom": "當場失敗",
+   "fail_step": 2,
+   "fail_where": "precondition",
+   "fail_action": "move-up",
+   "unmet": [
+    "(is-goal loc-4-5)"
+   ]
+  },
+  {
+   "trace_id": "F2",
+   "plan_id": "train_problem1",
+   "ok": false,
+   "plan_length": 10,
+   "symptom": "當場失敗",
+   "fail_step": 1,
+   "fail_where": "precondition",
+   "fail_action": "move-up",
+   "unmet": [
+    "(is-goal loc-7-2)"
+   ]
+  }
+ ]
+}

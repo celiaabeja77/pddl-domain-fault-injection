@@ -1,0 +1,69 @@
+{
+ "case": "FC-21",
+ "mutation": {
+  "mutant_id": "NEG#24",
+  "operator": "NEG",
+  "operator_name": "條件改成否定",
+  "direction": "兩者皆可能",
+  "group": "main",
+  "note": "",
+  "action": "sendtofree",
+  "section": "effect",
+  "index": 1,
+  "old": "(incell ?card)",
+  "new": "(not (incell ?card))",
+  "description": "sendtofree :effect[1] (incell ?card) → (not (incell ?card))"
+ },
+ "uses_negative_precondition": false,
+ "reference_sha256": "de0daea291594ef5dc25e49e42b3f73cf7cb2a3bfa8491906635589868007089",
+ "mutant_sha256": "307c0d9cab96536f6df0021721007fe468eba2af043fdb8a563321c5db43d2fd",
+ "all_reference_plans": {
+  "passed": 5,
+  "failed": 68,
+  "symptoms": {
+   "延後失敗": 68
+  }
+ },
+ "traces": [
+  {
+   "trace_id": "S1",
+   "plan_id": "test_p01",
+   "ok": true,
+   "plan_length": 8
+  },
+  {
+   "trace_id": "S2",
+   "plan_id": "test_probfreecell-2-2",
+   "ok": true,
+   "plan_length": 8
+  },
+  {
+   "trace_id": "F1",
+   "plan_id": "test_p02",
+   "ok": false,
+   "plan_length": 15,
+   "symptom": "延後失敗",
+   "fail_step": 10,
+   "fail_where": "precondition",
+   "fail_action": "homefromfreecell",
+   "unmet": [
+    "(incell diamond3)"
+   ],
+   "steps_after_mutated_action": 2
+  },
+  {
+   "trace_id": "F2",
+   "plan_id": "test_p03",
+   "ok": false,
+   "plan_length": 18,
+   "symptom": "延後失敗",
+   "fail_step": 16,
+   "fail_where": "precondition",
+   "fail_action": "homefromfreecell",
+   "unmet": [
+    "(incell heart3)"
+   ],
+   "steps_after_mutated_action": 8
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+--- reference/domain.pddl
++++ BM-N09/domain.pddl
+@@ -43,7 +43,7 @@
+            :effect (and (not (empty ?s))
+ 	   	   	(contains ?s ?i)
+ 	   	   	(not (clean ?s))
+-			(used ?s ?i)))
++			(used ?s ?i) (holding ?h2 ?s)))
+ 
+ 
+   (:action refill-shot

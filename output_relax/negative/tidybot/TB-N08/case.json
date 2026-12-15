@@ -1,0 +1,50 @@
+{
+ "case": "TB-N08",
+ "mutation": {
+  "mutant_id": "ADD-ADD#1035",
+  "operator": "ADD-ADD",
+  "operator_name": "多加新增效果",
+  "direction": "變寬鬆",
+  "group": "relax",
+  "note": "",
+  "action": "put-on-cart",
+  "section": "effect",
+  "index": 4,
+  "old": null,
+  "new": "(object-done ?o)",
+  "description": "put-on-cart :effect[4] 新增 → (object-done ?o)"
+ },
+ "traces": [
+  {
+   "trace_id": "N1",
+   "problem": "test/p05.pddl",
+   "method": "直接規劃",
+   "plan_length": 45,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "goal",
+    "fail_step": 46,
+    "fail_action": null,
+    "unmet": [
+     "(object-done object0)",
+     "(object-done object1)"
+    ]
+   }
+  },
+  {
+   "trace_id": "N2",
+   "problem": "test/p08.pddl",
+   "method": "直接規劃",
+   "plan_length": 28,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "goal",
+    "fail_step": 29,
+    "fail_action": null,
+    "unmet": [
+     "(object-done object1)"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "case": "TB-23",
+ "mutation": {
+  "mutant_id": "NEG#31",
+  "operator": "NEG",
+  "operator_name": "條件改成否定",
+  "direction": "兩者皆可能",
+  "group": "main",
+  "note": "",
+  "action": "base-up",
+  "section": "precondition",
+  "index": 5,
+  "old": "(not (base-obstacle ?x ?dy))",
+  "new": "(base-obstacle ?x ?dy)",
+  "description": "base-up :precondition[5] (not (base-obstacle ?x ?dy)) → (base-obstacle ?x ?dy)"
+ },
+ "uses_negative_precondition": false,
+ "reference_sha256": "cffdec9b94ef4e2e3eb1ca86fd26ccc436d2cee5c40604167ed3c4991f0fd7ad",
+ "mutant_sha256": "ddbf868ee8cb9ae5e1a7c3492f63aeff9cfe5f8163fc91f40960f8afe5494a82",
+ "all_reference_plans": {
+  "passed": 3,
+  "failed": 5,
+  "symptoms": {
+   "當場失敗": 5
+  }
+ },
+ "traces": [
+  {
+   "trace_id": "S1",
+   "plan_id": "test_p03",
+   "ok": true,
+   "plan_length": 47
+  },
+  {
+   "trace_id": "S2",
+   "plan_id": "test_p04",
+   "ok": true,
+   "plan_length": 24
+  },
+  {
+   "trace_id": "F1",
+   "plan_id": "test_p01",
+   "ok": false,
+   "plan_length": 91,
+   "symptom": "當場失敗",
+   "fail_step": 20,
+   "fail_where": "precondition",
+   "fail_action": "base-up",
+   "unmet": [
+    "(base-obstacle x2 y2)"
+   ]
+  },
+  {
+   "trace_id": "F2",
+   "plan_id": "test_p02",
+   "ok": false,
+   "plan_length": 74,
+   "symptom": "當場失敗",
+   "fail_step": 48,
+   "fail_where": "precondition",
+   "fail_action": "base-up",
+   "unmet": [
+    "(base-obstacle x7 y3)"
+   ]
+  }
+ ]
+}

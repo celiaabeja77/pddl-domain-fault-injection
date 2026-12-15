@@ -1,0 +1,11 @@
+--- reference/domain.pddl
++++ TB-05/domain.pddl
+@@ -352,7 +352,7 @@
+                       (object-pos ?o ?ox ?gyabs)
+                       (gripper-obstacle ?ox ?gyabs)
+                       (gripper-empty ?r)
+-                      )   
++                       (base-obstacle ?gxabs ?basey))   
+    )
+ 
+   (:action put-right

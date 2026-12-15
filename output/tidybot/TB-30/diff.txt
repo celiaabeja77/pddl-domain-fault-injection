@@ -1,0 +1,11 @@
+--- reference/domain.pddl
++++ TB-30/domain.pddl
+@@ -45,7 +45,7 @@
+   ;; Base movement actions
+   (:action unpark
+    :parameters (?r - robot ?x - xrel ?y - yrel)
+-   :precondition (and (parked ?r) (gripper-rel ?r ?x ?y) (zerox-rel ?x) (zeroy-rel ?y))
++   :precondition (and (gripper-empty ?r) (gripper-rel ?r ?x ?y) (zerox-rel ?x) (zeroy-rel ?y))
+    :effect       (not (parked ?r))
+    )
+ 

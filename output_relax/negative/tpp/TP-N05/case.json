@@ -1,0 +1,49 @@
+{
+ "case": "TP-N05",
+ "mutation": {
+  "mutant_id": "DEL-PRE#14",
+  "operator": "DEL-PRE",
+  "operator_name": "刪前提",
+  "direction": "變寬鬆",
+  "group": "relax",
+  "note": "",
+  "action": "buy",
+  "section": "precondition",
+  "index": 2,
+  "old": "(on-sale ?g ?m ?l2)",
+  "new": null,
+  "description": "buy :precondition[2] (on-sale ?g ?m ?l2) → 刪除"
+ },
+ "traces": [
+  {
+   "trace_id": "N1",
+   "problem": "test/p01.pddl",
+   "method": "改寫成規劃題目（Lin 2025）",
+   "plan_length": 7,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 7,
+    "fail_action": "buy",
+    "unmet": [
+     "(on-sale goods1 market1 level1)"
+    ]
+   }
+  },
+  {
+   "trace_id": "N2",
+   "problem": "test/p02.pddl",
+   "method": "改寫成規劃題目（Lin 2025）",
+   "plan_length": 10,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 10,
+    "fail_action": "buy",
+    "unmet": [
+     "(on-sale goods2 market1 level1)"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+--- reference/domain.pddl
++++ BM-19/domain.pddl
+@@ -61,7 +61,7 @@
+            :precondition (and (holding ?h ?p)
+                               (contains ?p ?b))
+            :effect (and (not (contains ?p ?b))
+-	   	   	(empty ?p)))
++	   	   	(not (empty ?p))))
+ 
+   (:action clean-shot
+   	   :parameters (?s - shot ?b - beverage ?h1 ?h2 - hand)

@@ -1,0 +1,10 @@
+--- reference/domain.pddl
++++ CS-N12/domain.pddl
+@@ -62,7 +62,6 @@
+ 			    )
+ 	 :effect (and
+ 		   (not (at_kitchen_bread ?b))
+-		   (not (at_kitchen_content ?c))
+ 		   (at_kitchen_sandwich ?s)
+                    (not (notexist ?s))
+ 		   ))

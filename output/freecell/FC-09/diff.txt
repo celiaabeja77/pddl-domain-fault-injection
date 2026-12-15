@@ -1,0 +1,10 @@
+--- reference/domain.pddl
++++ FC-09/domain.pddl
+@@ -140,7 +140,6 @@
+ 	   :effect (and
+ 		    (incell ?card) 
+ 		    (clear ?oldcard)
+-		    (cellspace ?ncells)
+ 		    (not (on ?card ?oldcard))
+ 		    (not (clear ?card))
+ 		    (not (cellspace ?cells))))

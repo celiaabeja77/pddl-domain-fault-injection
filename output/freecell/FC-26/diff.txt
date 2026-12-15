@@ -1,0 +1,11 @@
+--- reference/domain.pddl
++++ FC-26/domain.pddl
+@@ -116,7 +116,7 @@
+   (:action move-b
+ 	   :parameters (?card ?newcard ?cols ?ncols)
+ 	   :precondition (and (clear ?card) 
+-			      (bottomcol ?card)
++			      (colspace ?card)
+ 			      (clear ?newcard)
+ 			      (canstack ?card ?newcard)
+ 			      (colspace ?cols)

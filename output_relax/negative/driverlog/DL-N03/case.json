@@ -1,0 +1,49 @@
+{
+ "case": "DL-N03",
+ "mutation": {
+  "mutant_id": "DEL-PRE#14",
+  "operator": "DEL-PRE",
+  "operator_name": "刪前提",
+  "direction": "變寬鬆",
+  "group": "relax",
+  "note": "",
+  "action": "board-truck",
+  "section": "precondition",
+  "index": 4,
+  "old": "(at ?truck ?loc)",
+  "new": null,
+  "description": "board-truck :precondition[4] (at ?truck ?loc) → 刪除"
+ },
+ "traces": [
+  {
+   "trace_id": "N1",
+   "problem": "test/p01.pddl",
+   "method": "直接規劃",
+   "plan_length": 4,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 1,
+    "fail_action": "board-truck",
+    "unmet": [
+     "(at truck1 s2)"
+    ]
+   }
+  },
+  {
+   "trace_id": "N2",
+   "problem": "test/p02.pddl",
+   "method": "直接規劃",
+   "plan_length": 20,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 1,
+    "fail_action": "board-truck",
+    "unmet": [
+     "(at truck2 s0)"
+    ]
+   }
+  }
+ ]
+}

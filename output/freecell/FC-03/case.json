@@ -1,0 +1,67 @@
+{
+ "case": "FC-03",
+ "mutation": {
+  "mutant_id": "ADD-PRE#1255",
+  "operator": "ADD-PRE",
+  "operator_name": "多加前提",
+  "direction": "變嚴格",
+  "group": "main",
+  "note": "",
+  "action": "newcolfromfreecell",
+  "section": "precondition",
+  "index": 6,
+  "old": null,
+  "new": "(value ?ncells ?cells)",
+  "description": "newcolfromfreecell :precondition[6] 新增 → (value ?ncells ?cells)"
+ },
+ "uses_negative_precondition": false,
+ "reference_sha256": "de0daea291594ef5dc25e49e42b3f73cf7cb2a3bfa8491906635589868007089",
+ "mutant_sha256": "af9f5a4b4aad276ea9d017f5d760da22dabfff5bef88ccbf928a984cbe1567bd",
+ "all_reference_plans": {
+  "passed": 70,
+  "failed": 3,
+  "symptoms": {
+   "當場失敗": 3
+  }
+ },
+ "traces": [
+  {
+   "trace_id": "S1",
+   "plan_id": "test_p01",
+   "ok": true,
+   "plan_length": 8
+  },
+  {
+   "trace_id": "S2",
+   "plan_id": "test_p02",
+   "ok": true,
+   "plan_length": 15
+  },
+  {
+   "trace_id": "F1",
+   "plan_id": "test_p13",
+   "ok": false,
+   "plan_length": 83,
+   "symptom": "當場失敗",
+   "fail_step": 45,
+   "fail_where": "precondition",
+   "fail_action": "newcolfromfreecell",
+   "unmet": [
+    "(value n1 n0)"
+   ]
+  },
+  {
+   "trace_id": "F2",
+   "plan_id": "test_probfreecell-12-4",
+   "ok": false,
+   "plan_length": 111,
+   "symptom": "當場失敗",
+   "fail_step": 24,
+   "fail_where": "precondition",
+   "fail_action": "newcolfromfreecell",
+   "unmet": [
+    "(value n1 n0)"
+   ]
+  }
+ ]
+}

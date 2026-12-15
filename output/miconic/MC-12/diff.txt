@@ -1,0 +1,11 @@
+--- reference/domain.pddl
++++ MC-12/domain.pddl
+@@ -40,7 +40,7 @@
+   :precondition (and (floor ?f) (passenger ?p) (lift-at ?f) (destin ?p ?f)
+ 		     (boarded ?p))
+   :effect (and (not (boarded ?p))
+-	       (served ?p)))
++	       (served ?p) (not (lift-at ?f))))
+ ;;drive up
+ 
+ (:action up

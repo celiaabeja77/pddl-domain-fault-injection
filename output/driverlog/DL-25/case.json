@@ -1,0 +1,67 @@
+{
+ "case": "DL-25",
+ "mutation": {
+  "mutant_id": "NEG#27",
+  "operator": "NEG",
+  "operator_name": "條件改成否定",
+  "direction": "兩者皆可能",
+  "group": "main",
+  "note": "",
+  "action": "disembark-truck",
+  "section": "precondition",
+  "index": 4,
+  "old": "(at ?truck ?loc)",
+  "new": "(not (at ?truck ?loc))",
+  "description": "disembark-truck :precondition[4] (at ?truck ?loc) → (not (at ?truck ?loc))"
+ },
+ "uses_negative_precondition": true,
+ "reference_sha256": "fe916a1a25599951c222909990f439dd00eac15d16ddf25ef5d7b9d7a4e853d3",
+ "mutant_sha256": "4d8805fb6a780c20d783f7dc2feee25b76ed388e5626e2ee94e39d7147d024b6",
+ "all_reference_plans": {
+  "passed": 2,
+  "failed": 18,
+  "symptoms": {
+   "當場失敗": 18
+  }
+ },
+ "traces": [
+  {
+   "trace_id": "S1",
+   "plan_id": "test_p03",
+   "ok": true,
+   "plan_length": 13
+  },
+  {
+   "trace_id": "S2",
+   "plan_id": "test_p15",
+   "ok": true,
+   "plan_length": 48
+  },
+  {
+   "trace_id": "F1",
+   "plan_id": "test_p01",
+   "ok": false,
+   "plan_length": 7,
+   "symptom": "當場失敗",
+   "fail_step": 7,
+   "fail_where": "precondition",
+   "fail_action": "disembark-truck",
+   "unmet": [
+    "not (at truck1 s1)"
+   ]
+  },
+  {
+   "trace_id": "F2",
+   "plan_id": "test_p02",
+   "ok": false,
+   "plan_length": 23,
+   "symptom": "當場失敗",
+   "fail_step": 18,
+   "fail_where": "precondition",
+   "fail_action": "disembark-truck",
+   "unmet": [
+    "not (at truck1 s2)"
+   ]
+  }
+ ]
+}

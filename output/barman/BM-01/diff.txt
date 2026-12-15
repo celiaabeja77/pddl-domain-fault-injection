@@ -1,0 +1,11 @@
+--- reference/domain.pddl
++++ BM-01/domain.pddl
+@@ -109,7 +109,7 @@
+                               (contains ?s ?b)
+ 			      (shaked ?s)
+ 			      (shaker-level ?s ?l)
+-			      (shaker-empty-level ?s ?l1))
++			      (shaker-empty-level ?s ?l1) (next ?l1 ?l))
+            :effect (and (not (shaked ?s))
+ 	   	   	(not (shaker-level ?s ?l))
+ 	   	   	(shaker-level ?s ?l1)

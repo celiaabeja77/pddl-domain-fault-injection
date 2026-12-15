@@ -1,0 +1,12 @@
+--- reference/domain.pddl
++++ BM-N04/domain.pddl
+@@ -76,8 +76,7 @@
+            :parameters (?s - shot ?i - ingredient ?d - shaker ?h1 - hand ?l ?l1 - level)
+            :precondition (and (holding ?h1 ?s)
+ 			      (contains ?s ?i)
+-                              (empty ?d)
+-	   		      (clean ?d)                              
++                              (empty ?d)                              
+                               (shaker-level ?d ?l)
+                               (next ?l ?l1))
+            :effect (and (not (contains ?s ?i))

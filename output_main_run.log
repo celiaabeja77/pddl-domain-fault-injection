@@ -1,0 +1,53 @@
+錯誤種類（main）：ADD-PRE、DEL-ADD、ADD-DEL、REP-PARAM、NEG、REP-PRED
+
+===== maze =====
+步驟1 讀入：4 個動作、11 個 predicate、41 條參考計畫
+步驟2～5 列出 264 個變異體，其中合格 112 個
+步驟6～7 選出 30 個案例，寫到 output\maze
+
+===== rovers =====
+步驟1 讀入：9 個動作、25 個 predicate、38 條參考計畫
+步驟2～5 列出 567 個變異體，其中合格 263 個
+步驟6～7 選出 30 個案例，寫到 output\rovers
+
+===== driverlog =====
+步驟1 讀入：6 個動作、10 個 predicate、20 條參考計畫
+步驟2～5 列出 988 個變異體，其中合格 110 個
+步驟6～7 選出 30 個案例，寫到 output\driverlog
+
+===== freecell =====
+步驟1 讀入：10 個動作、11 個 predicate、73 條參考計畫
+步驟2～5 列出 3930 個變異體，其中合格 1422 個
+步驟6～7 選出 30 個案例，寫到 output\freecell
+
+===== tidybot =====
+步驟1 讀入：30 個動作、24 個 predicate、8 條參考計畫
+步驟2～5 列出 3329 個變異體，其中合格 1010 個
+步驟6～7 選出 30 個案例，寫到 output\tidybot
+
+===== barman =====
+步驟1 讀入：12 個動作、15 個 predicate、19 條參考計畫
+步驟2～5 列出 525 個變異體，其中合格 46 個
+步驟6～7 選出 30 個案例，寫到 output\barman
+
+===== tpp =====
+步驟1 讀入：4 個動作、7 個 predicate、30 條參考計畫
+步驟2～5 列出 284 個變異體，其中合格 56 個
+步驟6～7 選出 30 個案例，寫到 output\tpp
+
+===== miconic =====
+步驟1 讀入：4 個動作、8 個 predicate、150 條參考計畫
+步驟2～5 列出 252 個變異體，其中合格 47 個
+步驟6～7 選出 30 個案例，寫到 output\miconic
+
+===== hiking =====
+步驟1 讀入：2 個動作、6 個 predicate、11 條參考計畫
+步驟2～5 列出 98 個變異體，其中合格 28 個
+步驟6～7 選出 28 個案例，寫到 output\hiking
+
+===== childsnack =====
+步驟1 讀入：6 個動作、13 個 predicate、6 條參考計畫
+步驟2～5 列出 125 個變異體，其中合格 0 個
+步驟6～7 選出 0 個案例，寫到 output\childsnack
+
+完成。總表：output\CASES.md；統計：output\summary.md

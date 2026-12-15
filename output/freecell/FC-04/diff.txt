@@ -1,0 +1,11 @@
+--- reference/domain.pddl
++++ FC-04/domain.pddl
+@@ -120,7 +120,7 @@
+ 			      (clear ?newcard)
+ 			      (canstack ?card ?newcard)
+ 			      (colspace ?cols)
+-			      (successor ?ncols ?cols))
++			      (successor ?ncols ?cols) (on ?newcard ?ncols))
+ 	   :effect (and (on ?card ?newcard)
+ 			(colspace ?ncols)
+ 			(not (bottomcol ?card))

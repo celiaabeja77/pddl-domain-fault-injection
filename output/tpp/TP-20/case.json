@@ -1,0 +1,70 @@
+{
+ "case": "TP-20",
+ "mutation": {
+  "mutant_id": "REP-PARAM#66",
+  "operator": "REP-PARAM",
+  "operator_name": "換參數",
+  "direction": "兩者皆可能",
+  "group": "main",
+  "note": "換一個",
+  "action": "unload",
+  "section": "effect",
+  "index": 3,
+  "old": "(stored ?g ?l4)",
+  "new": "(stored ?g ?l2)",
+  "description": "unload :effect[3] (stored ?g ?l4) → (stored ?g ?l2)（換一個）"
+ },
+ "uses_negative_precondition": false,
+ "reference_sha256": "4013ca7d095008157584306b57143d0e341d040af8d2a5327b341f64be07cb3e",
+ "mutant_sha256": "d285977bdd26b726e895d68ac87d8752727dc7ee3600b46c374bf71e9fa1571d",
+ "all_reference_plans": {
+  "passed": 5,
+  "failed": 25,
+  "symptoms": {
+   "終點失敗": 5,
+   "延後失敗": 20
+  }
+ },
+ "traces": [
+  {
+   "trace_id": "S1",
+   "plan_id": "test_p01",
+   "ok": true,
+   "plan_length": 5
+  },
+  {
+   "trace_id": "S2",
+   "plan_id": "test_p02",
+   "ok": true,
+   "plan_length": 8
+  },
+  {
+   "trace_id": "F1",
+   "plan_id": "test_p06",
+   "ok": false,
+   "plan_length": 29,
+   "symptom": "終點失敗",
+   "fail_step": 30,
+   "fail_where": "goal",
+   "fail_action": null,
+   "unmet": [
+    "(stored goods2 level2)"
+   ]
+  },
+  {
+   "trace_id": "F2",
+   "plan_id": "test_p07",
+   "ok": false,
+   "plan_length": 46,
+   "symptom": "終點失敗",
+   "fail_step": 47,
+   "fail_where": "goal",
+   "fail_action": null,
+   "unmet": [
+    "(stored goods4 level2)",
+    "(stored goods5 level2)",
+    "(stored goods7 level2)"
+   ]
+  }
+ ]
+}

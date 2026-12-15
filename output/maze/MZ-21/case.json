@@ -1,0 +1,67 @@
+{
+ "case": "MZ-21",
+ "mutation": {
+  "mutant_id": "NEG#1",
+  "operator": "NEG",
+  "operator_name": "條件改成否定",
+  "direction": "兩者皆可能",
+  "group": "main",
+  "note": "",
+  "action": "move-up",
+  "section": "precondition",
+  "index": 1,
+  "old": "(at ?p ?from)",
+  "new": "(not (at ?p ?from))",
+  "description": "move-up :precondition[1] (at ?p ?from) → (not (at ?p ?from))"
+ },
+ "uses_negative_precondition": true,
+ "reference_sha256": "053fd879c1f0f1e6bb429852b17cfd3e225f796b5656af2feb233e379e4e7400",
+ "mutant_sha256": "f6472b4204ecf5da9083cdccb33a42bd6cb9fae127de01147781737e59928e6d",
+ "all_reference_plans": {
+  "passed": 11,
+  "failed": 30,
+  "symptoms": {
+   "當場失敗": 30
+  }
+ },
+ "traces": [
+  {
+   "trace_id": "S1",
+   "plan_id": "train_problem2",
+   "ok": true,
+   "plan_length": 9
+  },
+  {
+   "trace_id": "S2",
+   "plan_id": "train_problem5",
+   "ok": true,
+   "plan_length": 6
+  },
+  {
+   "trace_id": "F1",
+   "plan_id": "train_problem0",
+   "ok": false,
+   "plan_length": 6,
+   "symptom": "當場失敗",
+   "fail_step": 2,
+   "fail_where": "precondition",
+   "fail_action": "move-up",
+   "unmet": [
+    "not (at player-1 loc-5-5)"
+   ]
+  },
+  {
+   "trace_id": "F2",
+   "plan_id": "train_problem1",
+   "ok": false,
+   "plan_length": 10,
+   "symptom": "當場失敗",
+   "fail_step": 1,
+   "fail_where": "precondition",
+   "fail_action": "move-up",
+   "unmet": [
+    "not (at player-1 loc-8-2)"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "case": "BM-N10",
+ "mutation": {
+  "mutant_id": "ADD-ADD#99",
+  "operator": "ADD-ADD",
+  "operator_name": "多加新增效果",
+  "direction": "變寬鬆",
+  "group": "relax",
+  "note": "",
+  "action": "pour-shaker-to-shot",
+  "section": "effect",
+  "index": 6,
+  "old": null,
+  "new": "(clean ?s)",
+  "description": "pour-shaker-to-shot :effect[6] 新增 → (clean ?s)"
+ },
+ "traces": [
+  {
+   "trace_id": "N1",
+   "problem": "test/p3-10-4-13.pddl",
+   "method": "直接規劃",
+   "plan_length": 200,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 23,
+    "fail_action": "pour-shot-to-clean-shaker",
+    "unmet": [
+     "(clean shaker1)"
+    ]
+   }
+  },
+  {
+   "trace_id": "N2",
+   "problem": "test/p5-10-4-13.pddl",
+   "method": "直接規劃",
+   "plan_length": 189,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 23,
+    "fail_action": "pour-shot-to-clean-shaker",
+    "unmet": [
+     "(clean shaker1)"
+    ]
+   }
+  }
+ ]
+}

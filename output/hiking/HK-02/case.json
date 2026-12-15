@@ -1,0 +1,67 @@
+{
+ "case": "HK-02",
+ "mutation": {
+  "mutant_id": "ADD-PRE#12",
+  "operator": "ADD-PRE",
+  "operator_name": "多加前提",
+  "direction": "變嚴格",
+  "group": "main",
+  "note": "",
+  "action": "climb",
+  "section": "precondition",
+  "index": 5,
+  "old": null,
+  "new": "(isgoal ?from)",
+  "description": "climb :precondition[5] 新增 → (isgoal ?from)"
+ },
+ "uses_negative_precondition": false,
+ "reference_sha256": "4550ad4adc44df8f444b2a37022d468428b78980d074f216fa4f29d18fe2dc28",
+ "mutant_sha256": "fe26e45a0f7fe2c3c75409d1931f544e98dddb285ee49faacdc0219e1586c60a",
+ "all_reference_plans": {
+  "passed": 7,
+  "failed": 4,
+  "symptoms": {
+   "當場失敗": 4
+  }
+ },
+ "traces": [
+  {
+   "trace_id": "S1",
+   "plan_id": "train_problem0",
+   "ok": true,
+   "plan_length": 15
+  },
+  {
+   "trace_id": "S2",
+   "plan_id": "train_problem1",
+   "ok": true,
+   "plan_length": 13
+  },
+  {
+   "trace_id": "F1",
+   "plan_id": "test_problem3",
+   "ok": false,
+   "plan_length": 10,
+   "symptom": "當場失敗",
+   "fail_step": 5,
+   "fail_where": "precondition",
+   "fail_action": "climb",
+   "unmet": [
+    "(isgoal r2_c0)"
+   ]
+  },
+  {
+   "trace_id": "F2",
+   "plan_id": "test_problem5",
+   "ok": false,
+   "plan_length": 10,
+   "symptom": "當場失敗",
+   "fail_step": 5,
+   "fail_where": "precondition",
+   "fail_action": "climb",
+   "unmet": [
+    "(isgoal r2_c0)"
+   ]
+  }
+ ]
+}

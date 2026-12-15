@@ -1,0 +1,67 @@
+{
+ "case": "BM-23",
+ "mutation": {
+  "mutant_id": "NEG#26",
+  "operator": "NEG",
+  "operator_name": "條件改成否定",
+  "direction": "兩者皆可能",
+  "group": "main",
+  "note": "",
+  "action": "empty-shot",
+  "section": "precondition",
+  "index": 1,
+  "old": "(holding ?h ?p)",
+  "new": "(not (holding ?h ?p))",
+  "description": "empty-shot :precondition[1] (holding ?h ?p) → (not (holding ?h ?p))"
+ },
+ "uses_negative_precondition": true,
+ "reference_sha256": "e12b6262316df53d51583c0c2441be66c51b82b55f9621fcfd03e6d658ed0081",
+ "mutant_sha256": "200433d108243e048ee1be1cf4b7e2e92b60036edd81951c00f33feede7261e3",
+ "all_reference_plans": {
+  "passed": 9,
+  "failed": 10,
+  "symptoms": {
+   "當場失敗": 10
+  }
+ },
+ "traces": [
+  {
+   "trace_id": "S1",
+   "plan_id": "test_p1-11-5-16",
+   "ok": true,
+   "plan_length": 168
+  },
+  {
+   "trace_id": "S2",
+   "plan_id": "test_p2-11-4-15",
+   "ok": true,
+   "plan_length": 204
+  },
+  {
+   "trace_id": "F1",
+   "plan_id": "test_p1-11-4-15",
+   "ok": false,
+   "plan_length": 240,
+   "symptom": "當場失敗",
+   "fail_step": 188,
+   "fail_where": "precondition",
+   "fail_action": "empty-shot",
+   "unmet": [
+    "not (holding right shot1)"
+   ]
+  },
+  {
+   "trace_id": "F2",
+   "plan_id": "test_p1-11-5-15",
+   "ok": false,
+   "plan_length": 221,
+   "symptom": "當場失敗",
+   "fail_step": 163,
+   "fail_where": "precondition",
+   "fail_action": "empty-shot",
+   "unmet": [
+    "not (holding right shot11)"
+   ]
+  }
+ ]
+}

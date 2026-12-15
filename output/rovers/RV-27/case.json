@@ -1,0 +1,67 @@
+{
+ "case": "RV-27",
+ "mutation": {
+  "mutant_id": "REP-PRED#94",
+  "operator": "REP-PRED",
+  "operator_name": "換 predicate",
+  "direction": "兩者皆可能",
+  "group": "main",
+  "note": "",
+  "action": "communicate_image_data",
+  "section": "precondition",
+  "index": 5,
+  "old": "(available ?r)",
+  "new": "(equipped_for_soil_analysis ?r)",
+  "description": "communicate_image_data :precondition[5] (available ?r) → (equipped_for_soil_analysis ?r)"
+ },
+ "uses_negative_precondition": false,
+ "reference_sha256": "f24c89663c1ac203b7f66767fa02df0a4a37e70b7e801a09fb24ba77a844fcd9",
+ "mutant_sha256": "5221a08d2d2e3244240a71d463d914896aac9303475be753403a1676eeebe2f0",
+ "all_reference_plans": {
+  "passed": 19,
+  "failed": 19,
+  "symptoms": {
+   "當場失敗": 19
+  }
+ },
+ "traces": [
+  {
+   "trace_id": "S1",
+   "plan_id": "test_p01",
+   "ok": true,
+   "plan_length": 10
+  },
+  {
+   "trace_id": "S2",
+   "plan_id": "test_p02",
+   "ok": true,
+   "plan_length": 8
+  },
+  {
+   "trace_id": "F1",
+   "plan_id": "test_p05",
+   "ok": false,
+   "plan_length": 22,
+   "symptom": "當場失敗",
+   "fail_step": 15,
+   "fail_where": "precondition",
+   "fail_action": "communicate_image_data",
+   "unmet": [
+    "(equipped_for_soil_analysis rover0)"
+   ]
+  },
+  {
+   "trace_id": "F2",
+   "plan_id": "test_p06",
+   "ok": false,
+   "plan_length": 37,
+   "symptom": "當場失敗",
+   "fail_step": 8,
+   "fail_where": "precondition",
+   "fail_action": "communicate_image_data",
+   "unmet": [
+    "(equipped_for_soil_analysis rover0)"
+   ]
+  }
+ ]
+}

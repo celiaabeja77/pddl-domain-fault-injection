@@ -1,0 +1,67 @@
+{
+ "case": "BM-18",
+ "mutation": {
+  "mutant_id": "REP-PARAM#3",
+  "operator": "REP-PARAM",
+  "operator_name": "換參數",
+  "direction": "兩者皆可能",
+  "group": "main",
+  "note": "換一個",
+  "action": "refill-shot",
+  "section": "precondition",
+  "index": 1,
+  "old": "(holding ?h1 ?s)",
+  "new": "(holding ?h2 ?s)",
+  "description": "refill-shot :precondition[1] (holding ?h1 ?s) → (holding ?h2 ?s)（換一個）"
+ },
+ "uses_negative_precondition": false,
+ "reference_sha256": "e12b6262316df53d51583c0c2441be66c51b82b55f9621fcfd03e6d658ed0081",
+ "mutant_sha256": "7a74904fdec666358268947028fd038fdfc72852fcfbc705a74a554869c7e076",
+ "all_reference_plans": {
+  "passed": 2,
+  "failed": 17,
+  "symptoms": {
+   "當場失敗": 17
+  }
+ },
+ "traces": [
+  {
+   "trace_id": "S1",
+   "plan_id": "test_p1-11-5-16",
+   "ok": true,
+   "plan_length": 168
+  },
+  {
+   "trace_id": "S2",
+   "plan_id": "test_p2-11-5-15",
+   "ok": true,
+   "plan_length": 159
+  },
+  {
+   "trace_id": "F1",
+   "plan_id": "test_p1-11-4-15",
+   "ok": false,
+   "plan_length": 240,
+   "symptom": "當場失敗",
+   "fail_step": 33,
+   "fail_where": "precondition",
+   "fail_action": "refill-shot",
+   "unmet": [
+    "(holding left shot13)"
+   ]
+  },
+  {
+   "trace_id": "F2",
+   "plan_id": "test_p1-11-5-15",
+   "ok": false,
+   "plan_length": 221,
+   "symptom": "當場失敗",
+   "fail_step": 38,
+   "fail_where": "precondition",
+   "fail_action": "refill-shot",
+   "unmet": [
+    "(holding left shot12)"
+   ]
+  }
+ ]
+}

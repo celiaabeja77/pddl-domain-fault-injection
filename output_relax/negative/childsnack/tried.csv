@@ -1,0 +1,67 @@
+﻿mutant_id,operator,change,problem,result,method
+DEL-PRE#17,DEL-PRE,serve_sandwich :precondition[2] (waiting ?c ?p) → 刪除,test/child-snack_pfile05.pddl,反例,直接規劃
+DEL-PRE#17,DEL-PRE,serve_sandwich :precondition[2] (waiting ?c ?p) → 刪除,test/child-snack_pfile05-2.pddl,反例,直接規劃
+DEL-PRE#19,DEL-PRE,serve_sandwich :precondition[4] (at ?t ?p) → 刪除,test/child-snack_pfile05.pddl,反例,直接規劃
+DEL-PRE#19,DEL-PRE,serve_sandwich :precondition[4] (at ?t ?p) → 刪除,test/child-snack_pfile05-2.pddl,反例,直接規劃
+DEL-PRE#15,DEL-PRE,serve_sandwich_no_gluten :precondition[5] (at ?t ?p) → 刪除,test/child-snack_pfile05.pddl,反例,改寫成規劃題目（Lin 2025）
+DEL-PRE#15,DEL-PRE,serve_sandwich_no_gluten :precondition[5] (at ?t ?p) → 刪除,test/child-snack_pfile05-2.pddl,反例,改寫成規劃題目（Lin 2025）
+DEL-PRE#14,DEL-PRE,serve_sandwich_no_gluten :precondition[4] (no_gluten_sandwich ?s) → 刪除,test/child-snack_pfile05.pddl,反例,直接規劃
+DEL-PRE#14,DEL-PRE,serve_sandwich_no_gluten :precondition[4] (no_gluten_sandwich ?s) → 刪除,test/child-snack_pfile05-2.pddl,反例,直接規劃
+DEL-PRE#6,DEL-PRE,make_sandwich :precondition[1] (at_kitchen_bread ?b) → 刪除,test/child-snack_pfile05.pddl,反例,直接規劃
+DEL-PRE#6,DEL-PRE,make_sandwich :precondition[1] (at_kitchen_bread ?b) → 刪除,test/child-snack_pfile05-2.pddl,反例,直接規劃
+ADD-ADD#12,ADD-ADD,serve_sandwich_no_gluten :effect[3] 新增 → (waiting ?c ?p),test/child-snack_pfile05.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#12,ADD-ADD,serve_sandwich_no_gluten :effect[3] 新增 → (waiting ?c ?p),test/child-snack_pfile05-2.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#12,ADD-ADD,serve_sandwich_no_gluten :effect[3] 新增 → (waiting ?c ?p),test/child-snack_pfile06-2.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#12,ADD-ADD,serve_sandwich_no_gluten :effect[3] 新增 → (waiting ?c ?p),test/child-snack_pfile07-2.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#12,ADD-ADD,serve_sandwich_no_gluten :effect[3] 新增 → (waiting ?c ?p),test/child-snack_pfile08-2.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#12,ADD-ADD,serve_sandwich_no_gluten :effect[3] 新增 → (waiting ?c ?p),test/child-snack_pfile11-2.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#21,ADD-ADD,serve_sandwich :effect[3] 新增 → (notexist ?s),test/child-snack_pfile05.pddl,反例,改寫成規劃題目（Lin 2025）
+ADD-ADD#21,ADD-ADD,serve_sandwich :effect[3] 新增 → (notexist ?s),test/child-snack_pfile05-2.pddl,反例,改寫成規劃題目（Lin 2025）
+ADD-ADD#9,ADD-ADD,serve_sandwich_no_gluten :effect[3] 新增 → (no_gluten_sandwich ?s),test/child-snack_pfile05.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#9,ADD-ADD,serve_sandwich_no_gluten :effect[3] 新增 → (no_gluten_sandwich ?s),test/child-snack_pfile05-2.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#9,ADD-ADD,serve_sandwich_no_gluten :effect[3] 新增 → (no_gluten_sandwich ?s),test/child-snack_pfile06-2.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#9,ADD-ADD,serve_sandwich_no_gluten :effect[3] 新增 → (no_gluten_sandwich ?s),test/child-snack_pfile07-2.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#9,ADD-ADD,serve_sandwich_no_gluten :effect[3] 新增 → (no_gluten_sandwich ?s),test/child-snack_pfile08-2.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#9,ADD-ADD,serve_sandwich_no_gluten :effect[3] 新增 → (no_gluten_sandwich ?s),test/child-snack_pfile11-2.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#20,ADD-ADD,serve_sandwich :effect[3] 新增 → (at ?t ?p),test/child-snack_pfile05.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#20,ADD-ADD,serve_sandwich :effect[3] 新增 → (at ?t ?p),test/child-snack_pfile05-2.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#20,ADD-ADD,serve_sandwich :effect[3] 新增 → (at ?t ?p),test/child-snack_pfile06-2.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#20,ADD-ADD,serve_sandwich :effect[3] 新增 → (at ?t ?p),test/child-snack_pfile07-2.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#20,ADD-ADD,serve_sandwich :effect[3] 新增 → (at ?t ?p),test/child-snack_pfile08-2.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#20,ADD-ADD,serve_sandwich :effect[3] 新增 → (at ?t ?p),test/child-snack_pfile11-2.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#5,ADD-ADD,make_sandwich :effect[5] 新增 → (no_gluten_sandwich ?s),test/child-snack_pfile05.pddl,反例,直接規劃
+ADD-ADD#5,ADD-ADD,make_sandwich :effect[5] 新增 → (no_gluten_sandwich ?s),test/child-snack_pfile05-2.pddl,反例,直接規劃
+ADD-ADD#19,ADD-ADD,serve_sandwich :effect[3] 新增 → (waiting ?c ?p),test/child-snack_pfile05.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#19,ADD-ADD,serve_sandwich :effect[3] 新增 → (waiting ?c ?p),test/child-snack_pfile05-2.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#19,ADD-ADD,serve_sandwich :effect[3] 新增 → (waiting ?c ?p),test/child-snack_pfile06-2.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#19,ADD-ADD,serve_sandwich :effect[3] 新增 → (waiting ?c ?p),test/child-snack_pfile07-2.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#19,ADD-ADD,serve_sandwich :effect[3] 新增 → (waiting ?c ?p),test/child-snack_pfile08-2.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#19,ADD-ADD,serve_sandwich :effect[3] 新增 → (waiting ?c ?p),test/child-snack_pfile11-2.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#18,ADD-ADD,serve_sandwich :effect[3] 新增 → (not_allergic_gluten ?c),test/child-snack_pfile05.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#18,ADD-ADD,serve_sandwich :effect[3] 新增 → (not_allergic_gluten ?c),test/child-snack_pfile05-2.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#18,ADD-ADD,serve_sandwich :effect[3] 新增 → (not_allergic_gluten ?c),test/child-snack_pfile06-2.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#18,ADD-ADD,serve_sandwich :effect[3] 新增 → (not_allergic_gluten ?c),test/child-snack_pfile07-2.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#18,ADD-ADD,serve_sandwich :effect[3] 新增 → (not_allergic_gluten ?c),test/child-snack_pfile08-2.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#18,ADD-ADD,serve_sandwich :effect[3] 新增 → (not_allergic_gluten ?c),test/child-snack_pfile11-2.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#15,ADD-ADD,serve_sandwich :effect[3] 新增 → (at_kitchen_sandwich ?s),test/child-snack_pfile05.pddl,反例,直接規劃
+ADD-ADD#15,ADD-ADD,serve_sandwich :effect[3] 新增 → (at_kitchen_sandwich ?s),test/child-snack_pfile05-2.pddl,反例,直接規劃
+ADD-ADD#10,ADD-ADD,serve_sandwich_no_gluten :effect[3] 新增 → (allergic_gluten ?c),test/child-snack_pfile05.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#10,ADD-ADD,serve_sandwich_no_gluten :effect[3] 新增 → (allergic_gluten ?c),test/child-snack_pfile05-2.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#10,ADD-ADD,serve_sandwich_no_gluten :effect[3] 新增 → (allergic_gluten ?c),test/child-snack_pfile06-2.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#10,ADD-ADD,serve_sandwich_no_gluten :effect[3] 新增 → (allergic_gluten ?c),test/child-snack_pfile07-2.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#10,ADD-ADD,serve_sandwich_no_gluten :effect[3] 新增 → (allergic_gluten ?c),test/child-snack_pfile08-2.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#10,ADD-ADD,serve_sandwich_no_gluten :effect[3] 新增 → (allergic_gluten ?c),test/child-snack_pfile11-2.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#14,ADD-ADD,serve_sandwich_no_gluten :effect[3] 新增 → (notexist ?s),test/child-snack_pfile05.pddl,反例,直接規劃
+ADD-ADD#14,ADD-ADD,serve_sandwich_no_gluten :effect[3] 新增 → (notexist ?s),test/child-snack_pfile05-2.pddl,反例,直接規劃
+ADD-ADD#7,ADD-ADD,put_on_tray :effect[3] 新增 → (notexist ?s),test/child-snack_pfile05.pddl,反例,直接規劃
+ADD-ADD#7,ADD-ADD,put_on_tray :effect[3] 新增 → (notexist ?s),test/child-snack_pfile05-2.pddl,反例,直接規劃
+DEL-DEL#1,DEL-DEL,make_sandwich_no_gluten :effect[1] (not (at_kitchen_bread ?b)) → 刪除,test/child-snack_pfile05.pddl,反例,直接規劃
+DEL-DEL#1,DEL-DEL,make_sandwich_no_gluten :effect[1] (not (at_kitchen_bread ?b)) → 刪除,test/child-snack_pfile05-2.pddl,反例,直接規劃
+DEL-DEL#5,DEL-DEL,make_sandwich :effect[2] (not (at_kitchen_content ?c)) → 刪除,test/child-snack_pfile05.pddl,反例,直接規劃
+DEL-DEL#5,DEL-DEL,make_sandwich :effect[2] (not (at_kitchen_content ?c)) → 刪除,test/child-snack_pfile05-2.pddl,反例,直接規劃
+DEL-DEL#8,DEL-DEL,serve_sandwich_no_gluten :effect[1] (not (ontray ?s ?t)) → 刪除,test/child-snack_pfile05.pddl,反例,直接規劃
+DEL-DEL#8,DEL-DEL,serve_sandwich_no_gluten :effect[1] (not (ontray ?s ?t)) → 刪除,test/child-snack_pfile05-2.pddl,反例,直接規劃
+DEL-DEL#7,DEL-DEL,put_on_tray :effect[1] (not (at_kitchen_sandwich ?s)) → 刪除,test/child-snack_pfile05.pddl,反例,直接規劃
+DEL-DEL#7,DEL-DEL,put_on_tray :effect[1] (not (at_kitchen_sandwich ?s)) → 刪除,test/child-snack_pfile05-2.pddl,反例,直接規劃
+DEL-DEL#2,DEL-DEL,make_sandwich_no_gluten :effect[2] (not (at_kitchen_content ?c)) → 刪除,test/child-snack_pfile05.pddl,反例,直接規劃
+DEL-DEL#2,DEL-DEL,make_sandwich_no_gluten :effect[2] (not (at_kitchen_content ?c)) → 刪除,test/child-snack_pfile05-2.pddl,反例,直接規劃

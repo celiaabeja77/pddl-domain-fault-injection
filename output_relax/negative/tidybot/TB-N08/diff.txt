@@ -1,0 +1,11 @@
+--- reference/domain.pddl
++++ TB-N08/domain.pddl
+@@ -426,7 +426,7 @@
+                       (sum-x ?x ?gxrel ?cx) (sum-y ?y ?gyrel ?cy) (cart-pos ?c ?cx ?cy)
+                       (holding ?r ?o))
+ 
+-   :effect (and (not (holding ?r ?o)) (on-cart ?o ?c) (gripper-empty ?r)))
++   :effect (and (not (holding ?r ?o)) (on-cart ?o ?c) (gripper-empty ?r) (object-done ?o)))
+ 
+   (:action finish-object
+    :parameters (?o - object ?x - xc ?y - yc)

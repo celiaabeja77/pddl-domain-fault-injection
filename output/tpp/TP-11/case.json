@@ -1,0 +1,69 @@
+{
+ "case": "TP-11",
+ "mutation": {
+  "mutant_id": "ADD-DEL#39",
+  "operator": "ADD-DEL",
+  "operator_name": "多加刪除效果",
+  "direction": "變嚴格",
+  "group": "main",
+  "note": "",
+  "action": "unload",
+  "section": "effect",
+  "index": 5,
+  "old": null,
+  "new": "(not (next ?l3 ?l2))",
+  "description": "unload :effect[5] 新增 → (not (next ?l3 ?l2))"
+ },
+ "uses_negative_precondition": false,
+ "reference_sha256": "4013ca7d095008157584306b57143d0e341d040af8d2a5327b341f64be07cb3e",
+ "mutant_sha256": "3ac1cd0a2e855dd5bb69c0bb7d6e88e8b585c70fecece5e44baab848ac9f6b65",
+ "all_reference_plans": {
+  "passed": 10,
+  "failed": 20,
+  "symptoms": {
+   "延後失敗": 20
+  }
+ },
+ "traces": [
+  {
+   "trace_id": "S1",
+   "plan_id": "test_p01",
+   "ok": true,
+   "plan_length": 5
+  },
+  {
+   "trace_id": "S2",
+   "plan_id": "test_p02",
+   "ok": true,
+   "plan_length": 8
+  },
+  {
+   "trace_id": "F1",
+   "plan_id": "test_p11",
+   "ok": false,
+   "plan_length": 103,
+   "symptom": "延後失敗",
+   "fail_step": 51,
+   "fail_where": "precondition",
+   "fail_action": "buy",
+   "unmet": [
+    "(next level2 level1)"
+   ],
+   "steps_after_mutated_action": 4
+  },
+  {
+   "trace_id": "F2",
+   "plan_id": "test_p12",
+   "ok": false,
+   "plan_length": 91,
+   "symptom": "延後失敗",
+   "fail_step": 77,
+   "fail_where": "precondition",
+   "fail_action": "buy",
+   "unmet": [
+    "(next level2 level1)"
+   ],
+   "steps_after_mutated_action": 4
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "case": "MC-12",
+ "mutation": {
+  "mutant_id": "ADD-DEL#28",
+  "operator": "ADD-DEL",
+  "operator_name": "多加刪除效果",
+  "direction": "變嚴格",
+  "group": "main",
+  "note": "",
+  "action": "depart",
+  "section": "effect",
+  "index": 3,
+  "old": null,
+  "new": "(not (lift-at ?f))",
+  "description": "depart :effect[3] 新增 → (not (lift-at ?f))"
+ },
+ "uses_negative_precondition": false,
+ "reference_sha256": "bc25d67785b7fc140854c0be770572c2f6b0389141442637e52ef8f3b97ca704",
+ "mutant_sha256": "d2b44e5d55066b50d67b02888460774caac35dd2bba37ac1e131a60ab1e486f8",
+ "all_reference_plans": {
+  "passed": 5,
+  "failed": 145,
+  "symptoms": {
+   "延後失敗": 145
+  }
+ },
+ "traces": [
+  {
+   "trace_id": "S1",
+   "plan_id": "test_s1-0",
+   "ok": true,
+   "plan_length": 4
+  },
+  {
+   "trace_id": "S2",
+   "plan_id": "test_s1-1",
+   "ok": true,
+   "plan_length": 3
+  },
+  {
+   "trace_id": "F1",
+   "plan_id": "test_s2-0",
+   "ok": false,
+   "plan_length": 8,
+   "symptom": "延後失敗",
+   "fail_step": 7,
+   "fail_where": "precondition",
+   "fail_action": "down",
+   "unmet": [
+    "(lift-at f3)"
+   ],
+   "steps_after_mutated_action": 1
+  },
+  {
+   "trace_id": "F2",
+   "plan_id": "test_s2-1",
+   "ok": false,
+   "plan_length": 8,
+   "symptom": "延後失敗",
+   "fail_step": 4,
+   "fail_where": "precondition",
+   "fail_action": "down",
+   "unmet": [
+    "(lift-at f1)"
+   ],
+   "steps_after_mutated_action": 1
+  }
+ ]
+}

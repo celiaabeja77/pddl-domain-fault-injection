@@ -1,0 +1,67 @@
+{
+ "case": "RV-02",
+ "mutation": {
+  "mutant_id": "ADD-PRE#111",
+  "operator": "ADD-PRE",
+  "operator_name": "多加前提",
+  "direction": "變嚴格",
+  "group": "main",
+  "note": "",
+  "action": "communicate_rock_data",
+  "section": "precondition",
+  "index": 7,
+  "old": null,
+  "new": "(equipped_for_imaging ?r)",
+  "description": "communicate_rock_data :precondition[7] 新增 → (equipped_for_imaging ?r)"
+ },
+ "uses_negative_precondition": false,
+ "reference_sha256": "f24c89663c1ac203b7f66767fa02df0a4a37e70b7e801a09fb24ba77a844fcd9",
+ "mutant_sha256": "f592cd054b3ddf7aa200845f88d4c4ad2d95b3fc5039d756c452319a78ac164d",
+ "all_reference_plans": {
+  "passed": 20,
+  "failed": 18,
+  "symptoms": {
+   "當場失敗": 18
+  }
+ },
+ "traces": [
+  {
+   "trace_id": "S1",
+   "plan_id": "test_p01",
+   "ok": true,
+   "plan_length": 10
+  },
+  {
+   "trace_id": "S2",
+   "plan_id": "test_p02",
+   "ok": true,
+   "plan_length": 8
+  },
+  {
+   "trace_id": "F1",
+   "plan_id": "test_p07",
+   "ok": false,
+   "plan_length": 20,
+   "symptom": "當場失敗",
+   "fail_step": 5,
+   "fail_where": "precondition",
+   "fail_action": "communicate_rock_data",
+   "unmet": [
+    "(equipped_for_imaging rover1)"
+   ]
+  },
+  {
+   "trace_id": "F2",
+   "plan_id": "test_p10",
+   "ok": false,
+   "plan_length": 39,
+   "symptom": "當場失敗",
+   "fail_step": 31,
+   "fail_where": "precondition",
+   "fail_action": "communicate_rock_data",
+   "unmet": [
+    "(equipped_for_imaging rover0)"
+   ]
+  }
+ ]
+}

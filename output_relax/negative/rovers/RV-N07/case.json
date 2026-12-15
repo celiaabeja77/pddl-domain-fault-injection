@@ -1,0 +1,49 @@
+{
+ "case": "RV-N07",
+ "mutation": {
+  "mutant_id": "ADD-ADD#124",
+  "operator": "ADD-ADD",
+  "operator_name": "多加新增效果",
+  "direction": "變寬鬆",
+  "group": "relax",
+  "note": "",
+  "action": "communicate_rock_data",
+  "section": "effect",
+  "index": 6,
+  "old": null,
+  "new": "(can_traverse ?r ?y ?p)",
+  "description": "communicate_rock_data :effect[6] 新增 → (can_traverse ?r ?y ?p)"
+ },
+ "traces": [
+  {
+   "trace_id": "N1",
+   "problem": "test/p01.pddl",
+   "method": "改寫成規劃題目（Lin 2025）",
+   "plan_length": 17,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 17,
+    "fail_action": "navigate",
+    "unmet": [
+     "(can_traverse rover0 waypoint0 waypoint2)"
+    ]
+   }
+  },
+  {
+   "trace_id": "N2",
+   "problem": "test/p03.pddl",
+   "method": "改寫成規劃題目（Lin 2025）",
+   "plan_length": 18,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 18,
+    "fail_action": "navigate",
+    "unmet": [
+     "(can_traverse rover1 waypoint0 waypoint2)"
+    ]
+   }
+  }
+ ]
+}

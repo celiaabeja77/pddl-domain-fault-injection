@@ -1,0 +1,12 @@
+--- reference/domain.pddl
++++ TB-28/domain.pddl
+@@ -95,8 +95,7 @@
+                       (above ?cy ?dy)
+                       (base-pos ?r ?x ?cy)
+                       (not (base-obstacle ?x ?dy)))
+-   :effect       (and (not (base-pos ?r ?x ?cy)) (base-pos ?r ?x ?dy)
+-                      (not (base-obstacle ?x ?cy)) (base-obstacle ?x ?dy))
++   :effect       (and (not (base-pos ?r ?x ?cy)) (base-pos ?r ?x ?dy) (base-obstacle ?x ?dy))
+    )
+ 
+   ;; Base movement with cart

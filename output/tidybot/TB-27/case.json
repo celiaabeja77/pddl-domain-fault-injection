@@ -1,0 +1,67 @@
+{
+ "case": "TB-27",
+ "mutation": {
+  "mutant_id": "REP-PRED#107",
+  "operator": "REP-PRED",
+  "operator_name": "換 predicate",
+  "direction": "兩者皆可能",
+  "group": "main",
+  "note": "",
+  "action": "gripper-right",
+  "section": "precondition",
+  "index": 1,
+  "old": "(parked ?r)",
+  "new": "(gripper-empty ?r)",
+  "description": "gripper-right :precondition[1] (parked ?r) → (gripper-empty ?r)"
+ },
+ "uses_negative_precondition": false,
+ "reference_sha256": "cffdec9b94ef4e2e3eb1ca86fd26ccc436d2cee5c40604167ed3c4991f0fd7ad",
+ "mutant_sha256": "afb2132f89e2711dbafb87e0d632ae7452c2577b4c2b502a9334c3b81c4c59f1",
+ "all_reference_plans": {
+  "passed": 2,
+  "failed": 6,
+  "symptoms": {
+   "當場失敗": 6
+  }
+ },
+ "traces": [
+  {
+   "trace_id": "S1",
+   "plan_id": "test_p04",
+   "ok": true,
+   "plan_length": 24
+  },
+  {
+   "trace_id": "S2",
+   "plan_id": "test_p07",
+   "ok": true,
+   "plan_length": 49
+  },
+  {
+   "trace_id": "F1",
+   "plan_id": "test_p01",
+   "ok": false,
+   "plan_length": 91,
+   "symptom": "當場失敗",
+   "fail_step": 63,
+   "fail_where": "precondition",
+   "fail_action": "gripper-right",
+   "unmet": [
+    "(gripper-empty pr2)"
+   ]
+  },
+  {
+   "trace_id": "F2",
+   "plan_id": "test_p02",
+   "ok": false,
+   "plan_length": 74,
+   "symptom": "當場失敗",
+   "fail_step": 22,
+   "fail_where": "precondition",
+   "fail_action": "gripper-right",
+   "unmet": [
+    "(gripper-empty pr2)"
+   ]
+  }
+ ]
+}

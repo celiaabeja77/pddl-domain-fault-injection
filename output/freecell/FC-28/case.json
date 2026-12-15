@@ -1,0 +1,67 @@
+{
+ "case": "FC-28",
+ "mutation": {
+  "mutant_id": "REP-PRED#102",
+  "operator": "REP-PRED",
+  "operator_name": "換 predicate",
+  "direction": "兩者皆可能",
+  "group": "main",
+  "note": "",
+  "action": "sendtofree",
+  "section": "precondition",
+  "index": 3,
+  "old": "(cellspace ?cells)",
+  "new": "(bottomcol ?cells)",
+  "description": "sendtofree :precondition[3] (cellspace ?cells) → (bottomcol ?cells)"
+ },
+ "uses_negative_precondition": false,
+ "reference_sha256": "de0daea291594ef5dc25e49e42b3f73cf7cb2a3bfa8491906635589868007089",
+ "mutant_sha256": "ee7e45f6ee3d2546b9220198f27f7388ad10939058fe1a5c29fecd76ede89e02",
+ "all_reference_plans": {
+  "passed": 5,
+  "failed": 68,
+  "symptoms": {
+   "當場失敗": 68
+  }
+ },
+ "traces": [
+  {
+   "trace_id": "S1",
+   "plan_id": "test_p01",
+   "ok": true,
+   "plan_length": 8
+  },
+  {
+   "trace_id": "S2",
+   "plan_id": "test_probfreecell-2-2",
+   "ok": true,
+   "plan_length": 8
+  },
+  {
+   "trace_id": "F1",
+   "plan_id": "test_p02",
+   "ok": false,
+   "plan_length": 15,
+   "symptom": "當場失敗",
+   "fail_step": 4,
+   "fail_where": "precondition",
+   "fail_action": "sendtofree",
+   "unmet": [
+    "(bottomcol n2)"
+   ]
+  },
+  {
+   "trace_id": "F2",
+   "plan_id": "test_p03",
+   "ok": false,
+   "plan_length": 18,
+   "symptom": "當場失敗",
+   "fail_step": 4,
+   "fail_where": "precondition",
+   "fail_action": "sendtofree",
+   "unmet": [
+    "(bottomcol n2)"
+   ]
+  }
+ ]
+}

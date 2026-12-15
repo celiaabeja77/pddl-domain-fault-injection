@@ -1,0 +1,69 @@
+{
+ "case": "TB-07",
+ "mutation": {
+  "mutant_id": "DEL-ADD#42",
+  "operator": "DEL-ADD",
+  "operator_name": "刪新增效果",
+  "direction": "變嚴格",
+  "group": "main",
+  "note": "",
+  "action": "get-up",
+  "section": "effect",
+  "index": 4,
+  "old": "(holding ?r ?o)",
+  "new": null,
+  "description": "get-up :effect[4] (holding ?r ?o) → 刪除"
+ },
+ "uses_negative_precondition": false,
+ "reference_sha256": "cffdec9b94ef4e2e3eb1ca86fd26ccc436d2cee5c40604167ed3c4991f0fd7ad",
+ "mutant_sha256": "5181bc35b572fc89f6eb64f4765c74db453be15b93f71401d57825a19b8ae223",
+ "all_reference_plans": {
+  "passed": 6,
+  "failed": 2,
+  "symptoms": {
+   "延後失敗": 2
+  }
+ },
+ "traces": [
+  {
+   "trace_id": "S1",
+   "plan_id": "test_p02",
+   "ok": true,
+   "plan_length": 74
+  },
+  {
+   "trace_id": "S2",
+   "plan_id": "test_p03",
+   "ok": true,
+   "plan_length": 47
+  },
+  {
+   "trace_id": "F1",
+   "plan_id": "test_p01",
+   "ok": false,
+   "plan_length": 91,
+   "symptom": "延後失敗",
+   "fail_step": 15,
+   "fail_where": "precondition",
+   "fail_action": "put-down",
+   "unmet": [
+    "(holding pr2 object2)"
+   ],
+   "steps_after_mutated_action": 5
+  },
+  {
+   "trace_id": "F2",
+   "plan_id": "test_p05",
+   "ok": false,
+   "plan_length": 64,
+   "symptom": "延後失敗",
+   "fail_step": 29,
+   "fail_where": "precondition",
+   "fail_action": "put-right",
+   "unmet": [
+    "(holding pr2 object1)"
+   ],
+   "steps_after_mutated_action": 8
+  }
+ ]
+}

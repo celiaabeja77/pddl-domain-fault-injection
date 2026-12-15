@@ -1,0 +1,11 @@
+--- reference/domain.pddl
++++ TB-18/domain.pddl
+@@ -284,7 +284,7 @@
+    :effect       (and (not (object-pos ?o ?ox ?gyabs))
+                       (not (gripper-obstacle ?ox ?gyabs))
+                       (not (gripper-empty ?r))
+-                      (holding ?r ?o))
++                      (holding ?r ?o) (object-done ?o))
+    )
+ 
+   (:action get-up

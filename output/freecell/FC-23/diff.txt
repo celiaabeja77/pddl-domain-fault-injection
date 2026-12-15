@@ -1,0 +1,11 @@
+--- reference/domain.pddl
++++ FC-23/domain.pddl
+@@ -229,7 +229,7 @@
+ 			(incell ?card)
+ 			(home ?homecard) 
+ 			(suit ?card ?suit)
+-			(suit ?homecard ?suit)
++			(not (suit ?homecard ?suit))
+ 			(value ?card ?vcard)
+ 			(value ?homecard ?vhomecard)
+ 			(successor ?vcard ?vhomecard)

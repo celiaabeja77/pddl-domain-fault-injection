@@ -1,0 +1,67 @@
+{
+ "case": "BM-30",
+ "mutation": {
+  "mutant_id": "REP-PRED#18",
+  "operator": "REP-PRED",
+  "operator_name": "換 predicate",
+  "direction": "兩者皆可能",
+  "group": "main",
+  "note": "",
+  "action": "refill-shot",
+  "section": "precondition",
+  "index": 4,
+  "old": "(empty ?s)",
+  "new": "(clean ?s)",
+  "description": "refill-shot :precondition[4] (empty ?s) → (clean ?s)"
+ },
+ "uses_negative_precondition": false,
+ "reference_sha256": "e12b6262316df53d51583c0c2441be66c51b82b55f9621fcfd03e6d658ed0081",
+ "mutant_sha256": "39a0c0106048f2be27be447bf828808aea0258fde40a59ffc8d4e5f261595821",
+ "all_reference_plans": {
+  "passed": 2,
+  "failed": 17,
+  "symptoms": {
+   "當場失敗": 17
+  }
+ },
+ "traces": [
+  {
+   "trace_id": "S1",
+   "plan_id": "test_p1-11-5-16",
+   "ok": true,
+   "plan_length": 168
+  },
+  {
+   "trace_id": "S2",
+   "plan_id": "test_p2-11-5-15",
+   "ok": true,
+   "plan_length": 159
+  },
+  {
+   "trace_id": "F1",
+   "plan_id": "test_p1-11-4-15",
+   "ok": false,
+   "plan_length": 240,
+   "symptom": "當場失敗",
+   "fail_step": 33,
+   "fail_where": "precondition",
+   "fail_action": "refill-shot",
+   "unmet": [
+    "(clean shot13)"
+   ]
+  },
+  {
+   "trace_id": "F2",
+   "plan_id": "test_p1-11-5-15",
+   "ok": false,
+   "plan_length": 221,
+   "symptom": "當場失敗",
+   "fail_step": 38,
+   "fail_where": "precondition",
+   "fail_action": "refill-shot",
+   "unmet": [
+    "(clean shot12)"
+   ]
+  }
+ ]
+}

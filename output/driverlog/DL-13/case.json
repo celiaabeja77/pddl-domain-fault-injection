@@ -1,0 +1,69 @@
+{
+ "case": "DL-13",
+ "mutation": {
+  "mutant_id": "ADD-DEL#44",
+  "operator": "ADD-DEL",
+  "operator_name": "多加刪除效果",
+  "direction": "變嚴格",
+  "group": "main",
+  "note": "",
+  "action": "unload-truck",
+  "section": "effect",
+  "index": 3,
+  "old": null,
+  "new": "(not (obj ?obj))",
+  "description": "unload-truck :effect[3] 新增 → (not (obj ?obj))"
+ },
+ "uses_negative_precondition": false,
+ "reference_sha256": "fe916a1a25599951c222909990f439dd00eac15d16ddf25ef5d7b9d7a4e853d3",
+ "mutant_sha256": "3e4dabf9d26aac9ea02b469b795783ee7e2e7af2485dcce1fac92ec485cf8578",
+ "all_reference_plans": {
+  "passed": 18,
+  "failed": 2,
+  "symptoms": {
+   "延後失敗": 2
+  }
+ },
+ "traces": [
+  {
+   "trace_id": "S1",
+   "plan_id": "test_p01",
+   "ok": true,
+   "plan_length": 7
+  },
+  {
+   "trace_id": "S2",
+   "plan_id": "test_p02",
+   "ok": true,
+   "plan_length": 23
+  },
+  {
+   "trace_id": "F1",
+   "plan_id": "test_p16",
+   "ok": false,
+   "plan_length": 158,
+   "symptom": "延後失敗",
+   "fail_step": 54,
+   "fail_where": "precondition",
+   "fail_action": "load-truck",
+   "unmet": [
+    "(obj package9)"
+   ],
+   "steps_after_mutated_action": 1
+  },
+  {
+   "trace_id": "F2",
+   "plan_id": "test_p19",
+   "ok": false,
+   "plan_length": 212,
+   "symptom": "延後失敗",
+   "fail_step": 121,
+   "fail_where": "precondition",
+   "fail_action": "load-truck",
+   "unmet": [
+    "(obj package18)"
+   ],
+   "steps_after_mutated_action": 7
+  }
+ ]
+}

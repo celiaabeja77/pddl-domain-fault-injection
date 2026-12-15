@@ -1,0 +1,49 @@
+{
+ "case": "RV-N14",
+ "mutation": {
+  "mutant_id": "DEL-DEL#4",
+  "operator": "DEL-DEL",
+  "operator_name": "刪刪除效果",
+  "direction": "變寬鬆",
+  "group": "relax",
+  "note": "",
+  "action": "sample_rock",
+  "section": "effect",
+  "index": 1,
+  "old": "(not (empty ?s))",
+  "new": null,
+  "description": "sample_rock :effect[1] (not (empty ?s)) → 刪除"
+ },
+ "traces": [
+  {
+   "trace_id": "N1",
+   "problem": "test/p02.pddl",
+   "method": "直接規劃",
+   "plan_length": 7,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 6,
+    "fail_action": "sample_soil",
+    "unmet": [
+     "(empty rover0store)"
+    ]
+   }
+  },
+  {
+   "trace_id": "N2",
+   "problem": "test/p01.pddl",
+   "method": "直接規劃",
+   "plan_length": 9,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 8,
+    "fail_action": "sample_soil",
+    "unmet": [
+     "(empty rover0store)"
+    ]
+   }
+  }
+ ]
+}

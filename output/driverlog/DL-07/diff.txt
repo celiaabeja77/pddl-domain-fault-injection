@@ -1,0 +1,11 @@
+--- reference/domain.pddl
++++ DL-07/domain.pddl
+@@ -54,7 +54,7 @@
+    (and (DRIVER ?driver) (TRUCK ?truck) (LOCATION ?loc)
+         (at ?truck ?loc) (driving ?driver ?truck))
+   :effect
+-   (and (not (driving ?driver ?truck)) (at ?driver ?loc) (empty ?truck)))
++   (and (not (driving ?driver ?truck)) (at ?driver ?loc)))
+ 
+ (:action DRIVE-TRUCK
+   :parameters

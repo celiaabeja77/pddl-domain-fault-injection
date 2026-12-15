@@ -1,0 +1,12 @@
+--- reference/domain.pddl
++++ FC-N09/domain.pddl
+@@ -142,8 +142,7 @@
+ 		    (clear ?oldcard)
+ 		    (cellspace ?ncells)
+ 		    (not (on ?card ?oldcard))
+-		    (not (clear ?card))
+-		    (not (cellspace ?cells))))
++		    (not (clear ?card))))
+ 
+   (:action sendtofree-b 
+ 	   :parameters (?card ?cells ?ncells ?cols ?ncols)

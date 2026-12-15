@@ -1,0 +1,67 @@
+{
+ "case": "BM-01",
+ "mutation": {
+  "mutant_id": "ADD-PRE#67",
+  "operator": "ADD-PRE",
+  "operator_name": "多加前提",
+  "direction": "變嚴格",
+  "group": "main",
+  "note": "",
+  "action": "empty-shaker",
+  "section": "precondition",
+  "index": 6,
+  "old": null,
+  "new": "(next ?l1 ?l)",
+  "description": "empty-shaker :precondition[6] 新增 → (next ?l1 ?l)"
+ },
+ "uses_negative_precondition": false,
+ "reference_sha256": "e12b6262316df53d51583c0c2441be66c51b82b55f9621fcfd03e6d658ed0081",
+ "mutant_sha256": "7bcb5db30073fbd79c4b4045ff3638bea56d2b4ba6f542d8194e818e497bfb10",
+ "all_reference_plans": {
+  "passed": 2,
+  "failed": 17,
+  "symptoms": {
+   "當場失敗": 17
+  }
+ },
+ "traces": [
+  {
+   "trace_id": "S1",
+   "plan_id": "test_p1-11-5-15",
+   "ok": true,
+   "plan_length": 221
+  },
+  {
+   "trace_id": "S2",
+   "plan_id": "test_p3-11-5-15",
+   "ok": true,
+   "plan_length": 222
+  },
+  {
+   "trace_id": "F1",
+   "plan_id": "test_p1-11-4-15",
+   "ok": false,
+   "plan_length": 240,
+   "symptom": "當場失敗",
+   "fail_step": 85,
+   "fail_where": "precondition",
+   "fail_action": "empty-shaker",
+   "unmet": [
+    "(next l0 l0)"
+   ]
+  },
+  {
+   "trace_id": "F2",
+   "plan_id": "test_p1-11-5-16",
+   "ok": false,
+   "plan_length": 168,
+   "symptom": "當場失敗",
+   "fail_step": 15,
+   "fail_where": "precondition",
+   "fail_action": "empty-shaker",
+   "unmet": [
+    "(next l0 l0)"
+   ]
+  }
+ ]
+}

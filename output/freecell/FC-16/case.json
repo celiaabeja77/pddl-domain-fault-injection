@@ -1,0 +1,69 @@
+{
+ "case": "FC-16",
+ "mutation": {
+  "mutant_id": "REP-PARAM#199",
+  "operator": "REP-PARAM",
+  "operator_name": "換參數",
+  "direction": "兩者皆可能",
+  "group": "main",
+  "note": "換一個",
+  "action": "sendtonewcol",
+  "section": "effect",
+  "index": 1,
+  "old": "(bottomcol ?card)",
+  "new": "(bottomcol ?cols)",
+  "description": "sendtonewcol :effect[1] (bottomcol ?card) → (bottomcol ?cols)（換一個）"
+ },
+ "uses_negative_precondition": false,
+ "reference_sha256": "de0daea291594ef5dc25e49e42b3f73cf7cb2a3bfa8491906635589868007089",
+ "mutant_sha256": "a97861fc06ad66f9e93a7a7ca42be5ae32ef13d651372b182fadc368aad8ad2b",
+ "all_reference_plans": {
+  "passed": 25,
+  "failed": 48,
+  "symptoms": {
+   "延後失敗": 48
+  }
+ },
+ "traces": [
+  {
+   "trace_id": "S1",
+   "plan_id": "test_p01",
+   "ok": true,
+   "plan_length": 8
+  },
+  {
+   "trace_id": "S2",
+   "plan_id": "test_p02",
+   "ok": true,
+   "plan_length": 15
+  },
+  {
+   "trace_id": "F1",
+   "plan_id": "test_p04",
+   "ok": false,
+   "plan_length": 34,
+   "symptom": "延後失敗",
+   "fail_step": 15,
+   "fail_where": "precondition",
+   "fail_action": "sendtohome-b",
+   "unmet": [
+    "(bottomcol heart3)"
+   ],
+   "steps_after_mutated_action": 9
+  },
+  {
+   "trace_id": "F2",
+   "plan_id": "test_p05",
+   "ok": false,
+   "plan_length": 33,
+   "symptom": "延後失敗",
+   "fail_step": 22,
+   "fail_where": "precondition",
+   "fail_action": "sendtohome-b",
+   "unmet": [
+    "(bottomcol diamond3)"
+   ],
+   "steps_after_mutated_action": 13
+  }
+ ]
+}

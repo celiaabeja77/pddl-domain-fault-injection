@@ -1,0 +1,49 @@
+{
+ "case": "TB-N04",
+ "mutation": {
+  "mutant_id": "DEL-PRE#162",
+  "operator": "DEL-PRE",
+  "operator_name": "刪前提",
+  "direction": "變寬鬆",
+  "group": "relax",
+  "note": "",
+  "action": "put-left",
+  "section": "precondition",
+  "index": 7,
+  "old": "(leftof ?ox ?gxabs)",
+  "new": null,
+  "description": "put-left :precondition[7] (leftof ?ox ?gxabs) → 刪除"
+ },
+ "traces": [
+  {
+   "trace_id": "N1",
+   "problem": "test/p05.pddl",
+   "method": "直接規劃",
+   "plan_length": 61,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 12,
+    "fail_action": "put-left",
+    "unmet": [
+     "(leftof x5 x2)"
+    ]
+   }
+  },
+  {
+   "trace_id": "N2",
+   "problem": "test/p04.pddl",
+   "method": "直接規劃",
+   "plan_length": 28,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 27,
+    "fail_action": "put-left",
+    "unmet": [
+     "(leftof x2 x5)"
+    ]
+   }
+  }
+ ]
+}

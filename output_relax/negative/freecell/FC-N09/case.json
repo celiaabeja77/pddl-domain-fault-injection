@@ -1,0 +1,49 @@
+{
+ "case": "FC-N09",
+ "mutation": {
+  "mutant_id": "DEL-DEL#8",
+  "operator": "DEL-DEL",
+  "operator_name": "刪刪除效果",
+  "direction": "變寬鬆",
+  "group": "relax",
+  "note": "",
+  "action": "sendtofree",
+  "section": "effect",
+  "index": 6,
+  "old": "(not (cellspace ?cells))",
+  "new": null,
+  "description": "sendtofree :effect[6] (not (cellspace ?cells)) → 刪除"
+ },
+ "traces": [
+  {
+   "trace_id": "N1",
+   "problem": "test/p01.pddl",
+   "method": "改寫成規劃題目（Lin 2025）",
+   "plan_length": 9,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 9,
+    "fail_action": "homefromfreecell",
+    "unmet": [
+     "(cellspace n2)"
+    ]
+   }
+  },
+  {
+   "trace_id": "N2",
+   "problem": "test/probfreecell-2-1.pddl",
+   "method": "直接規劃",
+   "plan_length": 9,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 9,
+    "fail_action": "homefromfreecell",
+    "unmet": [
+     "(cellspace n4)"
+    ]
+   }
+  }
+ ]
+}

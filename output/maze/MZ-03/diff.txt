@@ -1,0 +1,11 @@
+--- reference/domain.pddl
++++ MZ-03/domain.pddl
+@@ -51,7 +51,7 @@
+             :parameters (?p - player ?from - location ?to - location)
+             :precondition (and (at ?p ?from)
+                     (clear ?to)
+-                    (move-dir-left ?from ?to))
++                    (move-dir-left ?from ?to) (clear ?from))
+             :effect (and
+                     (not (at ?p ?from))
+                     (not (clear ?to))

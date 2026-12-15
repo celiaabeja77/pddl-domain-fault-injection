@@ -1,0 +1,10 @@
+--- reference/domain.pddl
++++ BM-N02/domain.pddl
+@@ -36,7 +36,6 @@
+   (:action fill-shot
+            :parameters (?s - shot ?i - ingredient ?h1 ?h2 - hand ?d - dispenser)
+            :precondition (and (holding ?h1 ?s)
+-                              (handempty ?h2)
+ 	   		      (dispenses ?d ?i)
+                               (empty ?s)
+ 			      (clean ?s))

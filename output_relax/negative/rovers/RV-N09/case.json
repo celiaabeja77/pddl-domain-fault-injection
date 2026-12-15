@@ -1,0 +1,49 @@
+{
+ "case": "RV-N09",
+ "mutation": {
+  "mutant_id": "ADD-ADD#92",
+  "operator": "ADD-ADD",
+  "operator_name": "多加新增效果",
+  "direction": "變寬鬆",
+  "group": "relax",
+  "note": "",
+  "action": "communicate_soil_data",
+  "section": "effect",
+  "index": 6,
+  "old": null,
+  "new": "(have_rock_analysis ?r ?x)",
+  "description": "communicate_soil_data :effect[6] 新增 → (have_rock_analysis ?r ?x)"
+ },
+ "traces": [
+  {
+   "trace_id": "N1",
+   "problem": "test/p02.pddl",
+   "method": "直接規劃",
+   "plan_length": 6,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 6,
+    "fail_action": "communicate_rock_data",
+    "unmet": [
+     "(have_rock_analysis rover0 waypoint0)"
+    ]
+   }
+  },
+  {
+   "trace_id": "N2",
+   "problem": "test/p01.pddl",
+   "method": "直接規劃",
+   "plan_length": 10,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 10,
+    "fail_action": "communicate_rock_data",
+    "unmet": [
+     "(have_rock_analysis rover0 waypoint3)"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+--- reference/domain.pddl
++++ FC-20/domain.pddl
+@@ -227,7 +227,7 @@
+     ;;Send a card home from a free cell.
+ 	 :precondition (and 
+ 			(incell ?card)
+-			(home ?homecard) 
++			(home ?cells) 
+ 			(suit ?card ?suit)
+ 			(suit ?homecard ?suit)
+ 			(value ?card ?vcard)

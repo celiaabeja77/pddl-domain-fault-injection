@@ -1,0 +1,11 @@
+--- reference/domain.pddl
++++ FC-16/domain.pddl
+@@ -172,7 +172,7 @@
+ 			(successor ?cols ?ncols)
+ 			(on ?card ?oldcard))
+ 	 :effect (and
+-		  (bottomcol ?card) 
++		  (bottomcol ?cols) 
+ 		  (clear ?oldcard)
+ 		  (colspace ?ncols)
+ 		  (not (on ?card ?oldcard))

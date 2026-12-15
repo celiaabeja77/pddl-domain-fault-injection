@@ -1,0 +1,11 @@
+--- reference/domain.pddl
++++ MZ-N06/domain.pddl
+@@ -28,7 +28,7 @@
+                     (not (oriented-down ?p))
+                     (not (oriented-left ?p))
+                     (not (oriented-right ?p))
+-                    (oriented-up ?p))
++                    (oriented-up ?p) (move-dir-right ?from ?to))
+     )
+ 
+     (:action move-down

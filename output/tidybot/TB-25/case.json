@@ -1,0 +1,69 @@
+{
+ "case": "TB-25",
+ "mutation": {
+  "mutant_id": "NEG#279",
+  "operator": "NEG",
+  "operator_name": "條件改成否定",
+  "direction": "兩者皆可能",
+  "group": "main",
+  "note": "",
+  "action": "put-right",
+  "section": "effect",
+  "index": 2,
+  "old": "(object-pos ?o ?ox ?gyabs)",
+  "new": "(not (object-pos ?o ?ox ?gyabs))",
+  "description": "put-right :effect[2] (object-pos ?o ?ox ?gyabs) → (not (object-pos ?o ?ox ?gyabs))"
+ },
+ "uses_negative_precondition": false,
+ "reference_sha256": "cffdec9b94ef4e2e3eb1ca86fd26ccc436d2cee5c40604167ed3c4991f0fd7ad",
+ "mutant_sha256": "82300dc4ede1eb05e6ab26b06a93e69da1bf1402d2a4f3165c7957725d801d05",
+ "all_reference_plans": {
+  "passed": 3,
+  "failed": 5,
+  "symptoms": {
+   "延後失敗": 5
+  }
+ },
+ "traces": [
+  {
+   "trace_id": "S1",
+   "plan_id": "test_p01",
+   "ok": true,
+   "plan_length": 91
+  },
+  {
+   "trace_id": "S2",
+   "plan_id": "test_p02",
+   "ok": true,
+   "plan_length": 74
+  },
+  {
+   "trace_id": "F1",
+   "plan_id": "test_p03",
+   "ok": false,
+   "plan_length": 47,
+   "symptom": "延後失敗",
+   "fail_step": 24,
+   "fail_where": "precondition",
+   "fail_action": "finish-object",
+   "unmet": [
+    "(object-pos object1 x4 y1)"
+   ],
+   "steps_after_mutated_action": 2
+  },
+  {
+   "trace_id": "F2",
+   "plan_id": "test_p05",
+   "ok": false,
+   "plan_length": 64,
+   "symptom": "延後失敗",
+   "fail_step": 14,
+   "fail_where": "precondition",
+   "fail_action": "finish-object",
+   "unmet": [
+    "(object-pos object2 x4 y4)"
+   ],
+   "steps_after_mutated_action": 2
+  }
+ ]
+}

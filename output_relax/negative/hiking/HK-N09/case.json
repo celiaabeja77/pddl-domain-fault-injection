@@ -1,0 +1,49 @@
+{
+ "case": "HK-N09",
+ "mutation": {
+  "mutant_id": "DEL-DEL#1",
+  "operator": "DEL-DEL",
+  "operator_name": "刪刪除效果",
+  "direction": "變寬鬆",
+  "group": "relax",
+  "note": "",
+  "action": "walk",
+  "section": "effect",
+  "index": 2,
+  "old": "(not (at ?from))",
+  "new": null,
+  "description": "walk :effect[2] (not (at ?from)) → 刪除"
+ },
+ "traces": [
+  {
+   "trace_id": "N1",
+   "problem": "test/problem3.pddl",
+   "method": "改寫成規劃題目（Lin 2025）",
+   "plan_length": 11,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 11,
+    "fail_action": "walk",
+    "unmet": [
+     "(at r0_c2)"
+    ]
+   }
+  },
+  {
+   "trace_id": "N2",
+   "problem": "test/problem5.pddl",
+   "method": "改寫成規劃題目（Lin 2025）",
+   "plan_length": 11,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 11,
+    "fail_action": "walk",
+    "unmet": [
+     "(at r0_c2)"
+    ]
+   }
+  }
+ ]
+}

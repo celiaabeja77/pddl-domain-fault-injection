@@ -1,0 +1,10 @@
+--- reference/domain.pddl
++++ BM-N11/domain.pddl
+@@ -86,7 +86,6 @@
+                         (not (empty ?d))
+ 			(not (clean ?d))
+ 			(unshaked ?d)
+-			(not (shaker-level ?d ?l))
+ 			(shaker-level ?d ?l1)))
+ 
+ 

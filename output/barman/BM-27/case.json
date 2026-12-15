@@ -1,0 +1,67 @@
+{
+ "case": "BM-27",
+ "mutation": {
+  "mutant_id": "REP-PRED#62",
+  "operator": "REP-PRED",
+  "operator_name": "換 predicate",
+  "direction": "兩者皆可能",
+  "group": "main",
+  "note": "",
+  "action": "pour-shot-to-used-shaker",
+  "section": "precondition",
+  "index": 3,
+  "old": "(unshaked ?d)",
+  "new": "(ontable ?d)",
+  "description": "pour-shot-to-used-shaker :precondition[3] (unshaked ?d) → (ontable ?d)"
+ },
+ "uses_negative_precondition": false,
+ "reference_sha256": "e12b6262316df53d51583c0c2441be66c51b82b55f9621fcfd03e6d658ed0081",
+ "mutant_sha256": "1bf7ddbd3df3e48bfa4a2c3d6fe10507dcf2f29adc06bcaee1769c12a62e0e67",
+ "all_reference_plans": {
+  "passed": 3,
+  "failed": 16,
+  "symptoms": {
+   "當場失敗": 16
+  }
+ },
+ "traces": [
+  {
+   "trace_id": "S1",
+   "plan_id": "test_p2-11-5-17",
+   "ok": true,
+   "plan_length": 235
+  },
+  {
+   "trace_id": "S2",
+   "plan_id": "test_p3-11-5-16",
+   "ok": true,
+   "plan_length": 196
+  },
+  {
+   "trace_id": "F1",
+   "plan_id": "test_p1-11-4-15",
+   "ok": false,
+   "plan_length": 240,
+   "symptom": "當場失敗",
+   "fail_step": 54,
+   "fail_where": "precondition",
+   "fail_action": "pour-shot-to-used-shaker",
+   "unmet": [
+    "(ontable shaker1)"
+   ]
+  },
+  {
+   "trace_id": "F2",
+   "plan_id": "test_p1-11-5-15",
+   "ok": false,
+   "plan_length": 221,
+   "symptom": "當場失敗",
+   "fail_step": 76,
+   "fail_where": "precondition",
+   "fail_action": "pour-shot-to-used-shaker",
+   "unmet": [
+    "(ontable shaker1)"
+   ]
+  }
+ ]
+}

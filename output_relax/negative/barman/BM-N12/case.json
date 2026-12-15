@@ -1,0 +1,49 @@
+{
+ "case": "BM-N12",
+ "mutation": {
+  "mutant_id": "DEL-DEL#18",
+  "operator": "DEL-DEL",
+  "operator_name": "刪刪除效果",
+  "direction": "變寬鬆",
+  "group": "relax",
+  "note": "",
+  "action": "shake",
+  "section": "effect",
+  "index": 1,
+  "old": "(not (unshaked ?s))",
+  "new": null,
+  "description": "shake :effect[1] (not (unshaked ?s)) → 刪除"
+ },
+ "traces": [
+  {
+   "trace_id": "N1",
+   "problem": "test/p3-10-4-13.pddl",
+   "method": "直接規劃",
+   "plan_length": 139,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 20,
+    "fail_action": "pour-shot-to-used-shaker",
+    "unmet": [
+     "(unshaked shaker1)"
+    ]
+   }
+  },
+  {
+   "trace_id": "N2",
+   "problem": "test/p5-10-4-13.pddl",
+   "method": "直接規劃",
+   "plan_length": 147,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 22,
+    "fail_action": "pour-shot-to-used-shaker",
+    "unmet": [
+     "(unshaked shaker1)"
+    ]
+   }
+  }
+ ]
+}

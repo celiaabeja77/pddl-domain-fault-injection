@@ -1,0 +1,11 @@
+--- reference/domain.pddl
++++ RV-N10/domain.pddl
+@@ -95,7 +95,7 @@
+             )
+  :effect (and (not (available ?r))(not (channel_free ?l))(channel_free ?l)
+ 		(communicated_soil_data ?p)(available ?r)
+-	)
++	 (at ?r ?y))
+ )
+ 
+ (:action communicate_rock_data

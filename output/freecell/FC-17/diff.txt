@@ -1,0 +1,11 @@
+--- reference/domain.pddl
++++ FC-17/domain.pddl
+@@ -261,7 +261,7 @@
+ 	 :precondition (and (incell ?card)
+ 			    (colspace ?cols)
+ 			    (cellspace ?cells)
+-			    (successor ?cols ?ncols)
++			    (successor ?ncols ?cols)
+ 			    (successor ?ncells ?cells))
+ 	 :effect (and (bottomcol ?card) 
+ 		      (clear ?card)

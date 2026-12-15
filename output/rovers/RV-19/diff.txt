@@ -1,0 +1,11 @@
+--- reference/domain.pddl
++++ RV-19/domain.pddl
+@@ -101,7 +101,7 @@
+ (:action communicate_rock_data
+  :parameters (?r - rover ?l - lander ?p - waypoint ?x - waypoint ?y - waypoint)
+  :precondition (and (at ?r ?x)(at_lander ?l ?y)(have_rock_analysis ?r ?p)
+-                   (visible ?x ?y)(available ?r)(channel_free ?l)
++                   (visible ?x ?p)(available ?r)(channel_free ?l)
+             )
+  :effect (and (not (available ?r))(not (channel_free ?l))(channel_free ?l)(communicated_rock_data ?p)(available ?r)
+           )

@@ -1,0 +1,11 @@
+--- reference/domain.pddl
++++ TB-23/domain.pddl
+@@ -83,7 +83,7 @@
+                       (not-pushing ?r)
+                       (above ?dy ?cy)
+                       (base-pos ?r ?x ?cy)
+-                      (not (base-obstacle ?x ?dy)))
++                      (base-obstacle ?x ?dy))
+    :effect       (and (not (base-pos ?r ?x ?cy)) (base-pos ?r ?x ?dy)
+                       (not (base-obstacle ?x ?cy)) (base-obstacle ?x ?dy))
+    )

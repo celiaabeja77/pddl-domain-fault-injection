@@ -1,0 +1,69 @@
+{
+ "case": "DL-12",
+ "mutation": {
+  "mutant_id": "ADD-DEL#42",
+  "operator": "ADD-DEL",
+  "operator_name": "多加刪除效果",
+  "direction": "變嚴格",
+  "group": "main",
+  "note": "",
+  "action": "load-truck",
+  "section": "effect",
+  "index": 3,
+  "old": null,
+  "new": "(not (empty ?truck))",
+  "description": "load-truck :effect[3] 新增 → (not (empty ?truck))"
+ },
+ "uses_negative_precondition": false,
+ "reference_sha256": "fe916a1a25599951c222909990f439dd00eac15d16ddf25ef5d7b9d7a4e853d3",
+ "mutant_sha256": "bf1ef3676b07edad03efaf1ea98afaa87a2fe0846fc69a689373063d338e3235",
+ "all_reference_plans": {
+  "passed": 10,
+  "failed": 10,
+  "symptoms": {
+   "延後失敗": 10
+  }
+ },
+ "traces": [
+  {
+   "trace_id": "S1",
+   "plan_id": "test_p01",
+   "ok": true,
+   "plan_length": 7
+  },
+  {
+   "trace_id": "S2",
+   "plan_id": "test_p02",
+   "ok": true,
+   "plan_length": 23
+  },
+  {
+   "trace_id": "F1",
+   "plan_id": "test_p04",
+   "ok": false,
+   "plan_length": 19,
+   "symptom": "延後失敗",
+   "fail_step": 12,
+   "fail_where": "precondition",
+   "fail_action": "board-truck",
+   "unmet": [
+    "(empty truck2)"
+   ],
+   "steps_after_mutated_action": 2
+  },
+  {
+   "trace_id": "F2",
+   "plan_id": "test_p09",
+   "ok": false,
+   "plan_length": 56,
+   "symptom": "延後失敗",
+   "fail_step": 5,
+   "fail_where": "precondition",
+   "fail_action": "board-truck",
+   "unmet": [
+    "(empty truck1)"
+   ],
+   "steps_after_mutated_action": 4
+  }
+ ]
+}

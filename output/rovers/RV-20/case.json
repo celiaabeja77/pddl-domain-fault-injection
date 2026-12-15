@@ -1,0 +1,67 @@
+{
+ "case": "RV-20",
+ "mutation": {
+  "mutant_id": "REP-PARAM#10",
+  "operator": "REP-PARAM",
+  "operator_name": "換參數",
+  "direction": "兩者皆可能",
+  "group": "main",
+  "note": "換一個",
+  "action": "communicate_soil_data",
+  "section": "precondition",
+  "index": 1,
+  "old": "(at ?r ?x)",
+  "new": "(at ?r ?p)",
+  "description": "communicate_soil_data :precondition[1] (at ?r ?x) → (at ?r ?p)（換一個）"
+ },
+ "uses_negative_precondition": false,
+ "reference_sha256": "f24c89663c1ac203b7f66767fa02df0a4a37e70b7e801a09fb24ba77a844fcd9",
+ "mutant_sha256": "e647f7caa1baae5a95dc5d41f0934a923a67a18991cb041f49c7bc3a159c48e1",
+ "all_reference_plans": {
+  "passed": 6,
+  "failed": 32,
+  "symptoms": {
+   "當場失敗": 32
+  }
+ },
+ "traces": [
+  {
+   "trace_id": "S1",
+   "plan_id": "test_p01",
+   "ok": true,
+   "plan_length": 10
+  },
+  {
+   "trace_id": "S2",
+   "plan_id": "test_p02",
+   "ok": true,
+   "plan_length": 8
+  },
+  {
+   "trace_id": "F1",
+   "plan_id": "test_p05",
+   "ok": false,
+   "plan_length": 22,
+   "symptom": "當場失敗",
+   "fail_step": 8,
+   "fail_where": "precondition",
+   "fail_action": "communicate_soil_data",
+   "unmet": [
+    "(at rover1 waypoint1)"
+   ]
+  },
+  {
+   "trace_id": "F2",
+   "plan_id": "test_p06",
+   "ok": false,
+   "plan_length": 37,
+   "symptom": "當場失敗",
+   "fail_step": 21,
+   "fail_where": "precondition",
+   "fail_action": "communicate_soil_data",
+   "unmet": [
+    "(at rover1 waypoint1)"
+   ]
+  }
+ ]
+}

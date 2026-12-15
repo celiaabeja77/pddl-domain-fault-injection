@@ -1,0 +1,67 @@
+{
+ "case": "BM-02",
+ "mutation": {
+  "mutant_id": "ADD-PRE#29",
+  "operator": "ADD-PRE",
+  "operator_name": "多加前提",
+  "direction": "變嚴格",
+  "group": "main",
+  "note": "",
+  "action": "pour-shot-to-clean-shaker",
+  "section": "precondition",
+  "index": 7,
+  "old": null,
+  "new": "(ontable ?d)",
+  "description": "pour-shot-to-clean-shaker :precondition[7] 新增 → (ontable ?d)"
+ },
+ "uses_negative_precondition": false,
+ "reference_sha256": "e12b6262316df53d51583c0c2441be66c51b82b55f9621fcfd03e6d658ed0081",
+ "mutant_sha256": "c448f93fa11d11923f7b3aaa929f93ba8cecd082c5379a6381ac0d31f9723ff2",
+ "all_reference_plans": {
+  "passed": 2,
+  "failed": 17,
+  "symptoms": {
+   "當場失敗": 17
+  }
+ },
+ "traces": [
+  {
+   "trace_id": "S1",
+   "plan_id": "test_p1-11-5-16",
+   "ok": true,
+   "plan_length": 168
+  },
+  {
+   "trace_id": "S2",
+   "plan_id": "test_p2-11-5-15",
+   "ok": true,
+   "plan_length": 159
+  },
+  {
+   "trace_id": "F1",
+   "plan_id": "test_p1-11-4-15",
+   "ok": false,
+   "plan_length": 240,
+   "symptom": "當場失敗",
+   "fail_step": 6,
+   "fail_where": "precondition",
+   "fail_action": "pour-shot-to-clean-shaker",
+   "unmet": [
+    "(ontable shaker1)"
+   ]
+  },
+  {
+   "trace_id": "F2",
+   "plan_id": "test_p1-11-5-15",
+   "ok": false,
+   "plan_length": 221,
+   "symptom": "當場失敗",
+   "fail_step": 6,
+   "fail_where": "precondition",
+   "fail_action": "pour-shot-to-clean-shaker",
+   "unmet": [
+    "(ontable shaker1)"
+   ]
+  }
+ ]
+}

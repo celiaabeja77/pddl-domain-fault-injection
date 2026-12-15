@@ -1,0 +1,49 @@
+{
+ "case": "DL-N04",
+ "mutation": {
+  "mutant_id": "DEL-PRE#21",
+  "operator": "DEL-PRE",
+  "operator_name": "刪前提",
+  "direction": "變寬鬆",
+  "group": "relax",
+  "note": "",
+  "action": "disembark-truck",
+  "section": "precondition",
+  "index": 5,
+  "old": "(driving ?driver ?truck)",
+  "new": null,
+  "description": "disembark-truck :precondition[5] (driving ?driver ?truck) → 刪除"
+ },
+ "traces": [
+  {
+   "trace_id": "N1",
+   "problem": "test/p01.pddl",
+   "method": "直接規劃",
+   "plan_length": 5,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 3,
+    "fail_action": "disembark-truck",
+    "unmet": [
+     "(driving driver1 truck2)"
+    ]
+   }
+  },
+  {
+   "trace_id": "N2",
+   "problem": "test/p02.pddl",
+   "method": "直接規劃",
+   "plan_length": 18,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 3,
+    "fail_action": "disembark-truck",
+    "unmet": [
+     "(driving driver1 truck2)"
+    ]
+   }
+  }
+ ]
+}

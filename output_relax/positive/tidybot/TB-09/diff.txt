@@ -1,0 +1,10 @@
+--- reference/domain.pddl
++++ TB-09/domain.pddl
+@@ -431,6 +431,6 @@
+   (:action finish-object
+    :parameters (?o - object ?x - xc ?y - yc)
+    :precondition (and (not (object-done ?o)) (object-pos ?o ?x ?y) (object-goal ?o ?x ?y))
+-   :effect (and (object-done ?o)))
++   :effect (and (object-done ?o) (base-obstacle ?x ?y)))
+ )
+ 

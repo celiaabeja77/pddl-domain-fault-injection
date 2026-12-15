@@ -1,0 +1,67 @@
+{
+ "case": "FC-20",
+ "mutation": {
+  "mutant_id": "REP-PARAM#472",
+  "operator": "REP-PARAM",
+  "operator_name": "換參數",
+  "direction": "兩者皆可能",
+  "group": "main",
+  "note": "換一個",
+  "action": "homefromfreecell",
+  "section": "precondition",
+  "index": 2,
+  "old": "(home ?homecard)",
+  "new": "(home ?cells)",
+  "description": "homefromfreecell :precondition[2] (home ?homecard) → (home ?cells)（換一個）"
+ },
+ "uses_negative_precondition": false,
+ "reference_sha256": "de0daea291594ef5dc25e49e42b3f73cf7cb2a3bfa8491906635589868007089",
+ "mutant_sha256": "876b2d9b67039c7d6c2f3e519c188b5dad005377ea72ee8d6d0ba90a00c1501d",
+ "all_reference_plans": {
+  "passed": 5,
+  "failed": 68,
+  "symptoms": {
+   "當場失敗": 68
+  }
+ },
+ "traces": [
+  {
+   "trace_id": "S1",
+   "plan_id": "test_p01",
+   "ok": true,
+   "plan_length": 8
+  },
+  {
+   "trace_id": "S2",
+   "plan_id": "test_probfreecell-2-2",
+   "ok": true,
+   "plan_length": 8
+  },
+  {
+   "trace_id": "F1",
+   "plan_id": "test_p02",
+   "ok": false,
+   "plan_length": 15,
+   "symptom": "當場失敗",
+   "fail_step": 10,
+   "fail_where": "precondition",
+   "fail_action": "homefromfreecell",
+   "unmet": [
+    "(home n0)"
+   ]
+  },
+  {
+   "trace_id": "F2",
+   "plan_id": "test_p03",
+   "ok": false,
+   "plan_length": 18,
+   "symptom": "當場失敗",
+   "fail_step": 16,
+   "fail_where": "precondition",
+   "fail_action": "homefromfreecell",
+   "unmet": [
+    "(home n0)"
+   ]
+  }
+ ]
+}

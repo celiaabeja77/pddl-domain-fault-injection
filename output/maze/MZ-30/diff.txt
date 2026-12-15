@@ -1,0 +1,11 @@
+--- reference/domain.pddl
++++ MZ-30/domain.pddl
+@@ -67,7 +67,7 @@
+     (:action move-right
+             :parameters (?p - player ?from - location ?to - location)
+             :precondition (and (at ?p ?from)
+-                    (clear ?to)
++                    (is-goal ?to)
+                     (move-dir-right ?from ?to))
+             :effect (and
+                     (not (at ?p ?from))

@@ -1,0 +1,49 @@
+{
+ "case": "FC-N08",
+ "mutation": {
+  "mutant_id": "ADD-ADD#144",
+  "operator": "ADD-ADD",
+  "operator_name": "多加新增效果",
+  "direction": "變寬鬆",
+  "group": "relax",
+  "note": "",
+  "action": "sendtofree",
+  "section": "effect",
+  "index": 7,
+  "old": null,
+  "new": "(colspace ?cells)",
+  "description": "sendtofree :effect[7] 新增 → (colspace ?cells)"
+ },
+ "traces": [
+  {
+   "trace_id": "N1",
+   "problem": "test/p01.pddl",
+   "method": "改寫成規劃題目（Lin 2025）",
+   "plan_length": 9,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 9,
+    "fail_action": "sendtohome-b",
+    "unmet": [
+     "(colspace n2)"
+    ]
+   }
+  },
+  {
+   "trace_id": "N2",
+   "problem": "test/probfreecell-2-1.pddl",
+   "method": "直接規劃",
+   "plan_length": 9,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 7,
+    "fail_action": "sendtohome-b",
+    "unmet": [
+     "(colspace n4)"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+--- reference/domain.pddl
++++ RV-15/domain.pddl
+@@ -37,7 +37,7 @@
+                 (visible ?y ?z)
+ 	    )
+ :effect (and (not (at ?x ?y)) (at ?x ?z)
+-		)
++		 (not (communicated_rock_data ?y)))
+ )
+ 
+ (:action sample_soil

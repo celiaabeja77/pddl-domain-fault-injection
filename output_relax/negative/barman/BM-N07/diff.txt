@@ -1,0 +1,11 @@
+--- reference/domain.pddl
++++ BM-N07/domain.pddl
+@@ -101,7 +101,7 @@
+                         (contains ?d ?i)
+ 	   	   	(empty ?s)     
+   			(not (shaker-level ?d ?l))
+-			(shaker-level ?d ?l1)))
++			(shaker-level ?d ?l1) (next ?l1 ?l)))
+ 
+   (:action empty-shaker
+            :parameters (?h - hand ?s - shaker ?b - cocktail ?l ?l1 - level)

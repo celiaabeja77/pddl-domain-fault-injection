@@ -1,0 +1,10 @@
+--- reference/domain.pddl
++++ FC-N03/domain.pddl
+@@ -231,7 +231,6 @@
+ 			(suit ?card ?suit)
+ 			(suit ?homecard ?suit)
+ 			(value ?card ?vcard)
+-			(value ?homecard ?vhomecard)
+ 			(successor ?vcard ?vhomecard)
+ 			(cellspace ?cells)
+ 			(successor ?ncells ?cells))

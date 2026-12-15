@@ -1,0 +1,49 @@
+{
+ "case": "DL-N06",
+ "mutation": {
+  "mutant_id": "ADD-ADD#87",
+  "operator": "ADD-ADD",
+  "operator_name": "多加新增效果",
+  "direction": "變寬鬆",
+  "group": "relax",
+  "note": "",
+  "action": "board-truck",
+  "section": "effect",
+  "index": 4,
+  "old": null,
+  "new": "(obj ?driver)",
+  "description": "board-truck :effect[4] 新增 → (obj ?driver)"
+ },
+ "traces": [
+  {
+   "trace_id": "N1",
+   "problem": "test/p01.pddl",
+   "method": "改寫成規劃題目（Lin 2025）",
+   "plan_length": 9,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 8,
+    "fail_action": "load-truck",
+    "unmet": [
+     "(obj driver1)"
+    ]
+   }
+  },
+  {
+   "trace_id": "N2",
+   "problem": "test/p02.pddl",
+   "method": "改寫成規劃題目（Lin 2025）",
+   "plan_length": 29,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 13,
+    "fail_action": "load-truck",
+    "unmet": [
+     "(obj driver1)"
+    ]
+   }
+  }
+ ]
+}

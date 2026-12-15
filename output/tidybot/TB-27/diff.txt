@@ -1,0 +1,11 @@
+--- reference/domain.pddl
++++ TB-27/domain.pddl
+@@ -169,7 +169,7 @@
+    :parameters (?r - robot ?basex - xc ?basey - yc
+                 ?cgxrel - xrel ?dgxrel - xrel ?cgxabs - xc ?dgxabs - xc
+                 ?gyrel - yrel ?gyabs - yc)
+-   :precondition (and (parked ?r)
++   :precondition (and (gripper-empty ?r)
+                       (base-pos ?r ?basex ?basey)
+                       (gripper-rel ?r ?cgxrel ?gyrel)
+                       (leftof-rel ?cgxrel ?dgxrel)

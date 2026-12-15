@@ -1,0 +1,11 @@
+--- reference/domain.pddl
++++ TB-13/domain.pddl
+@@ -415,7 +415,7 @@
+                       (object-pos ?o ?gxabs ?oy)
+                       (gripper-obstacle ?gxabs ?oy)
+                       (gripper-empty ?r)
+-                      )   
++                       (not (above ?basey ?oy)))   
+    )
+ 
+   (:action put-on-cart

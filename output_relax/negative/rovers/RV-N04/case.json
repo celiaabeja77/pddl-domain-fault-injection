@@ -1,0 +1,49 @@
+{
+ "case": "RV-N04",
+ "mutation": {
+  "mutant_id": "DEL-PRE#25",
+  "operator": "DEL-PRE",
+  "operator_name": "刪前提",
+  "direction": "變寬鬆",
+  "group": "relax",
+  "note": "",
+  "action": "take_image",
+  "section": "precondition",
+  "index": 4,
+  "old": "(supports ?i ?m)",
+  "new": null,
+  "description": "take_image :precondition[4] (supports ?i ?m) → 刪除"
+ },
+ "traces": [
+  {
+   "trace_id": "N1",
+   "problem": "test/p02.pddl",
+   "method": "改寫成規劃題目（Lin 2025）",
+   "plan_length": 8,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 2,
+    "fail_action": "take_image",
+    "unmet": [
+     "(supports camera1 low_res)"
+    ]
+   }
+  },
+  {
+   "trace_id": "N2",
+   "problem": "test/p01.pddl",
+   "method": "改寫成規劃題目（Lin 2025）",
+   "plan_length": 12,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 9,
+    "fail_action": "take_image",
+    "unmet": [
+     "(supports camera0 low_res)"
+    ]
+   }
+  }
+ ]
+}

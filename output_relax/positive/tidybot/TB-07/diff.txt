@@ -1,0 +1,11 @@
+--- reference/domain.pddl
++++ TB-07/domain.pddl
+@@ -178,7 +178,7 @@
+                       (sum-y ?basey ?gyrel  ?gyabs)
+                       (not (gripper-obstacle ?dgxabs ?gyabs)))
+    :effect       (and (not (gripper-rel ?r ?cgxrel ?gyrel)) (gripper-rel ?r ?dgxrel ?gyrel)
+-                      (not (gripper-obstacle ?cgxabs ?gyabs)) (gripper-obstacle ?dgxabs ?gyabs))
++                      (not (gripper-obstacle ?cgxabs ?gyabs)) (gripper-obstacle ?dgxabs ?gyabs) (base-obstacle ?basex ?gyabs))
+    )
+ 
+   (:action gripper-up

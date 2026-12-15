@@ -1,0 +1,11 @@
+--- reference/domain.pddl
++++ FC-30/domain.pddl
+@@ -168,7 +168,7 @@
+ 	 :parameters (?card ?oldcard ?cols ?ncols)
+ 	 :precondition (and
+ 			(clear ?card)
+-			(colspace ?cols)
++			(bottomcol ?cols)
+ 			(successor ?cols ?ncols)
+ 			(on ?card ?oldcard))
+ 	 :effect (and

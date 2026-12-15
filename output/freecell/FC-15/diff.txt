@@ -1,0 +1,11 @@
+--- reference/domain.pddl
++++ FC-15/domain.pddl
+@@ -111,7 +111,7 @@
+ 		    (on ?card ?newcard)
+ 		    (clear ?oldcard)
+ 		    (not (on ?card ?oldcard))
+-		    (not (clear ?newcard))))
++		    (not (clear ?newcard)) (not (clear ?card))))
+ 
+   (:action move-b
+ 	   :parameters (?card ?newcard ?cols ?ncols)

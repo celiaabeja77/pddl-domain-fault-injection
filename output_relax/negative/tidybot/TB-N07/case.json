@@ -1,0 +1,49 @@
+{
+ "case": "TB-N07",
+ "mutation": {
+  "mutant_id": "ADD-ADD#702",
+  "operator": "ADD-ADD",
+  "operator_name": "多加新增效果",
+  "direction": "變寬鬆",
+  "group": "relax",
+  "note": "",
+  "action": "get-down",
+  "section": "effect",
+  "index": 5,
+  "old": null,
+  "new": "(object-goal ?o ?basex ?basey)",
+  "description": "get-down :effect[5] 新增 → (object-goal ?o ?basex ?basey)"
+ },
+ "traces": [
+  {
+   "trace_id": "N1",
+   "problem": "test/p03.pddl",
+   "method": "直接規劃",
+   "plan_length": 56,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 27,
+    "fail_action": "finish-object",
+    "unmet": [
+     "(object-goal object2 x3 y4)"
+    ]
+   }
+  },
+  {
+   "trace_id": "N2",
+   "problem": "test/p07.pddl",
+   "method": "直接規劃",
+   "plan_length": 45,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 29,
+    "fail_action": "finish-object",
+    "unmet": [
+     "(object-goal object1 x5 y3)"
+    ]
+   }
+  }
+ ]
+}

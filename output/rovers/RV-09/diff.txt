@@ -1,0 +1,11 @@
+--- reference/domain.pddl
++++ RV-09/domain.pddl
+@@ -93,7 +93,7 @@
+  :precondition (and (at ?r ?x)(at_lander ?l ?y)(have_soil_analysis ?r ?p) 
+                    (visible ?x ?y)(available ?r)(channel_free ?l)
+             )
+- :effect (and (not (available ?r))(not (channel_free ?l))(channel_free ?l)
++ :effect (and (not (available ?r))(not (channel_free ?l))
+ 		(communicated_soil_data ?p)(available ?r)
+ 	)
+ )

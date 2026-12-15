@@ -1,0 +1,11 @@
+--- reference/domain.pddl
++++ HK-28/domain.pddl
+@@ -24,7 +24,7 @@
+ (:action climb
+   :parameters (?from - loc ?to - loc)
+   :precondition (and
+-    (isHill ?to)
++    (iswater ?to)
+     (at ?from)
+     (adjacent ?from ?to)
+     (not (isWater ?from)))

@@ -1,0 +1,11 @@
+--- reference/domain.pddl
++++ TB-03/domain.pddl
+@@ -72,7 +72,7 @@
+                       (not-pushing ?r)
+                       (leftof ?cx ?dx)
+                       (base-pos ?r ?cx ?y)
+-                      (not (base-obstacle ?dx ?y)))
++                      (not (base-obstacle ?dx ?y)) (gripper-empty ?r))
+    :effect       (and (not (base-pos ?r ?cx ?y)) (base-pos ?r ?dx ?y)
+                       (not (base-obstacle ?cx ?y)) (base-obstacle ?dx ?y))
+    )

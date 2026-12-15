@@ -1,0 +1,10 @@
+--- reference/domain.pddl
++++ FC-07/domain.pddl
+@@ -236,7 +236,6 @@
+ 			(cellspace ?cells)
+ 			(successor ?ncells ?cells))
+ 	 :effect (and
+-		  (home ?card)
+ 		  (cellspace ?ncells)
+ 		  (not (incell ?card))
+ 		  (not (cellspace ?cells))

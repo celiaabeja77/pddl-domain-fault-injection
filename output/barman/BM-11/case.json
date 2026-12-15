@@ -1,0 +1,69 @@
+{
+ "case": "BM-11",
+ "mutation": {
+  "mutant_id": "ADD-DEL#88",
+  "operator": "ADD-DEL",
+  "operator_name": "多加刪除效果",
+  "direction": "變嚴格",
+  "group": "main",
+  "note": "",
+  "action": "shake",
+  "section": "effect",
+  "index": 6,
+  "old": null,
+  "new": "(not (cocktail-part1 ?b ?d1))",
+  "description": "shake :effect[6] 新增 → (not (cocktail-part1 ?b ?d1))"
+ },
+ "uses_negative_precondition": false,
+ "reference_sha256": "e12b6262316df53d51583c0c2441be66c51b82b55f9621fcfd03e6d658ed0081",
+ "mutant_sha256": "1e11e51da1784c17bbc20aa4d06cb2bf90a0d3d1103c5266e0cb1448fcbbc458",
+ "all_reference_plans": {
+  "passed": 10,
+  "failed": 9,
+  "symptoms": {
+   "延後失敗": 9
+  }
+ },
+ "traces": [
+  {
+   "trace_id": "S1",
+   "plan_id": "test_p1-11-4-15",
+   "ok": true,
+   "plan_length": 240
+  },
+  {
+   "trace_id": "S2",
+   "plan_id": "test_p1-11-5-15",
+   "ok": true,
+   "plan_length": 221
+  },
+  {
+   "trace_id": "F1",
+   "plan_id": "test_p2-10-4-13",
+   "ok": false,
+   "plan_length": 258,
+   "symptom": "延後失敗",
+   "fail_step": 121,
+   "fail_where": "precondition",
+   "fail_action": "shake",
+   "unmet": [
+    "(cocktail-part1 cocktail1 ingredient3)"
+   ],
+   "steps_after_mutated_action": 32
+  },
+  {
+   "trace_id": "F2",
+   "plan_id": "test_p2-11-5-17",
+   "ok": false,
+   "plan_length": 235,
+   "symptom": "延後失敗",
+   "fail_step": 166,
+   "fail_where": "precondition",
+   "fail_action": "shake",
+   "unmet": [
+    "(cocktail-part1 cocktail5 ingredient1)"
+   ],
+   "steps_after_mutated_action": 38
+  }
+ ]
+}

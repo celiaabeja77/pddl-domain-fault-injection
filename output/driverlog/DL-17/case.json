@@ -1,0 +1,69 @@
+{
+ "case": "DL-17",
+ "mutation": {
+  "mutant_id": "REP-PARAM#104",
+  "operator": "REP-PARAM",
+  "operator_name": "換參數",
+  "direction": "兩者皆可能",
+  "group": "main",
+  "note": "對調",
+  "action": "disembark-truck",
+  "section": "effect",
+  "index": 2,
+  "old": "(at ?driver ?loc)",
+  "new": "(at ?loc ?driver)",
+  "description": "disembark-truck :effect[2] (at ?driver ?loc) → (at ?loc ?driver)（對調）"
+ },
+ "uses_negative_precondition": false,
+ "reference_sha256": "fe916a1a25599951c222909990f439dd00eac15d16ddf25ef5d7b9d7a4e853d3",
+ "mutant_sha256": "d8c584a77ee6a2571874e1cd2c3b7d7ac71c375eb3bda5cb76367a305918b202",
+ "all_reference_plans": {
+  "passed": 2,
+  "failed": 18,
+  "symptoms": {
+   "終點失敗": 3,
+   "延後失敗": 15
+  }
+ },
+ "traces": [
+  {
+   "trace_id": "S1",
+   "plan_id": "test_p03",
+   "ok": true,
+   "plan_length": 13
+  },
+  {
+   "trace_id": "S2",
+   "plan_id": "test_p15",
+   "ok": true,
+   "plan_length": 48
+  },
+  {
+   "trace_id": "F1",
+   "plan_id": "test_p01",
+   "ok": false,
+   "plan_length": 7,
+   "symptom": "終點失敗",
+   "fail_step": 8,
+   "fail_where": "goal",
+   "fail_action": null,
+   "unmet": [
+    "(at driver1 s1)"
+   ]
+  },
+  {
+   "trace_id": "F2",
+   "plan_id": "test_p02",
+   "ok": false,
+   "plan_length": 23,
+   "symptom": "延後失敗",
+   "fail_step": 19,
+   "fail_where": "precondition",
+   "fail_action": "walk",
+   "unmet": [
+    "(at driver1 s2)"
+   ],
+   "steps_after_mutated_action": 1
+  }
+ ]
+}

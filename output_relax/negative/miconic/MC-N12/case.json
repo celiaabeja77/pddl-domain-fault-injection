@@ -1,0 +1,49 @@
+{
+ "case": "MC-N12",
+ "mutation": {
+  "mutant_id": "DEL-DEL#2",
+  "operator": "DEL-DEL",
+  "operator_name": "刪刪除效果",
+  "direction": "變寬鬆",
+  "group": "relax",
+  "note": "",
+  "action": "up",
+  "section": "effect",
+  "index": 2,
+  "old": "(not (lift-at ?f1))",
+  "new": null,
+  "description": "up :effect[2] (not (lift-at ?f1)) → 刪除"
+ },
+ "traces": [
+  {
+   "trace_id": "N1",
+   "problem": "test/s1-0.pddl",
+   "method": "直接規劃",
+   "plan_length": 3,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 3,
+    "fail_action": "depart",
+    "unmet": [
+     "(lift-at f0)"
+    ]
+   }
+  },
+  {
+   "trace_id": "N2",
+   "problem": "test/s1-4.pddl",
+   "method": "直接規劃",
+   "plan_length": 3,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 3,
+    "fail_action": "depart",
+    "unmet": [
+     "(lift-at f0)"
+    ]
+   }
+  }
+ ]
+}

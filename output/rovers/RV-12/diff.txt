@@ -1,0 +1,11 @@
+--- reference/domain.pddl
++++ RV-12/domain.pddl
+@@ -61,7 +61,7 @@
+ :precondition (and (store_of ?y ?x) (full ?y)
+ 		)
+ :effect (and (not (full ?y)) (empty ?y)
+-	)
++	 (not (store_of ?y ?x)))
+ )
+ 
+ (:action calibrate

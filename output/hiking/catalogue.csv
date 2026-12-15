@@ -1,0 +1,99 @@
+﻿mutant_id,operator,action,section,index,change,status,reason,passed,failed,當場失敗,延後失敗,終點失敗,selected_as
+ADD-PRE#1,ADD-PRE,walk,precondition,5,walk :precondition[5] 新增 → (at ?to),計畫數不足,成功 0、失敗 11,0,11,11,0,0,
+ADD-PRE#2,ADD-PRE,walk,precondition,5,walk :precondition[5] 新增 → (iswater ?to),計畫數不足,成功 0、失敗 11,0,11,11,0,0,
+ADD-PRE#3,ADD-PRE,walk,precondition,5,walk :precondition[5] 新增 → (ishill ?from),計畫數不足,成功 0、失敗 11,0,11,11,0,0,
+ADD-PRE#4,ADD-PRE,walk,precondition,5,walk :precondition[5] 新增 → (isgoal ?from),計畫數不足,成功 0、失敗 11,0,11,11,0,0,
+ADD-PRE#5,ADD-PRE,walk,precondition,5,walk :precondition[5] 新增 → (isgoal ?to),計畫數不足,成功 0、失敗 11,0,11,11,0,0,
+ADD-PRE#6,ADD-PRE,walk,precondition,5,walk :precondition[5] 新增 → (adjacent ?to ?from),測不出來,所有參考計畫都還是成功,11,0,0,0,0,
+ADD-PRE#7,ADD-PRE,walk,precondition,5,walk :precondition[5] 新增 → (ontrail ?from ?to),合格,,2,9,9,0,0,HK-01
+ADD-PRE#8,ADD-PRE,walk,precondition,5,walk :precondition[5] 新增 → (ontrail ?to ?from),計畫數不足,成功 0、失敗 11,0,11,11,0,0,
+ADD-PRE#9,ADD-PRE,climb,precondition,5,climb :precondition[5] 新增 → (at ?to),合格,,7,4,4,0,0,HK-07
+ADD-PRE#10,ADD-PRE,climb,precondition,5,climb :precondition[5] 新增 → (iswater ?to),合格,,7,4,4,0,0,HK-03
+ADD-PRE#11,ADD-PRE,climb,precondition,5,climb :precondition[5] 新增 → (ishill ?from),合格,,7,4,4,0,0,HK-05
+ADD-PRE#12,ADD-PRE,climb,precondition,5,climb :precondition[5] 新增 → (isgoal ?from),合格,,7,4,4,0,0,HK-02
+ADD-PRE#13,ADD-PRE,climb,precondition,5,climb :precondition[5] 新增 → (isgoal ?to),合格,,7,4,4,0,0,HK-06
+ADD-PRE#14,ADD-PRE,climb,precondition,5,climb :precondition[5] 新增 → (adjacent ?to ?from),測不出來,所有參考計畫都還是成功,11,0,0,0,0,
+ADD-PRE#15,ADD-PRE,climb,precondition,5,climb :precondition[5] 新增 → (ontrail ?from ?to),測不出來,所有參考計畫都還是成功,11,0,0,0,0,
+ADD-PRE#16,ADD-PRE,climb,precondition,5,climb :precondition[5] 新增 → (ontrail ?to ?from),合格,,7,4,4,0,0,HK-04
+DEL-ADD#1,DEL-ADD,walk,effect,1,walk :effect[1] (at ?to) → 刪除,計畫數不足,成功 0、失敗 11,0,11,0,11,0,
+DEL-ADD#2,DEL-ADD,climb,effect,1,climb :effect[1] (at ?to) → 刪除,合格,,7,4,0,4,0,HK-08
+ADD-DEL#1,ADD-DEL,walk,effect,3,walk :effect[3] 新增 → (not (iswater ?from)),測不出來,所有參考計畫都還是成功,11,0,0,0,0,
+ADD-DEL#2,ADD-DEL,walk,effect,3,walk :effect[3] 新增 → (not (iswater ?to)),測不出來,所有參考計畫都還是成功,11,0,0,0,0,
+ADD-DEL#3,ADD-DEL,walk,effect,3,walk :effect[3] 新增 → (not (ishill ?from)),測不出來,所有參考計畫都還是成功,11,0,0,0,0,
+ADD-DEL#4,ADD-DEL,walk,effect,3,walk :effect[3] 新增 → (not (ishill ?to)),測不出來,所有參考計畫都還是成功,11,0,0,0,0,
+ADD-DEL#5,ADD-DEL,walk,effect,3,walk :effect[3] 新增 → (not (isgoal ?from)),測不出來,所有參考計畫都還是成功,11,0,0,0,0,
+ADD-DEL#6,ADD-DEL,walk,effect,3,walk :effect[3] 新增 → (not (isgoal ?to)),測不出來,所有參考計畫都還是成功,11,0,0,0,0,
+ADD-DEL#7,ADD-DEL,walk,effect,3,walk :effect[3] 新增 → (not (adjacent ?from ?to)),測不出來,所有參考計畫都還是成功,11,0,0,0,0,
+ADD-DEL#8,ADD-DEL,walk,effect,3,walk :effect[3] 新增 → (not (adjacent ?to ?from)),測不出來,所有參考計畫都還是成功,11,0,0,0,0,
+ADD-DEL#9,ADD-DEL,walk,effect,3,walk :effect[3] 新增 → (not (ontrail ?from ?to)),測不出來,所有參考計畫都還是成功,11,0,0,0,0,
+ADD-DEL#10,ADD-DEL,walk,effect,3,walk :effect[3] 新增 → (not (ontrail ?to ?from)),測不出來,所有參考計畫都還是成功,11,0,0,0,0,
+ADD-DEL#11,ADD-DEL,climb,effect,3,climb :effect[3] 新增 → (not (iswater ?from)),測不出來,所有參考計畫都還是成功,11,0,0,0,0,
+ADD-DEL#12,ADD-DEL,climb,effect,3,climb :effect[3] 新增 → (not (iswater ?to)),測不出來,所有參考計畫都還是成功,11,0,0,0,0,
+ADD-DEL#13,ADD-DEL,climb,effect,3,climb :effect[3] 新增 → (not (ishill ?from)),測不出來,所有參考計畫都還是成功,11,0,0,0,0,
+ADD-DEL#14,ADD-DEL,climb,effect,3,climb :effect[3] 新增 → (not (ishill ?to)),測不出來,所有參考計畫都還是成功,11,0,0,0,0,
+ADD-DEL#15,ADD-DEL,climb,effect,3,climb :effect[3] 新增 → (not (isgoal ?from)),測不出來,所有參考計畫都還是成功,11,0,0,0,0,
+ADD-DEL#16,ADD-DEL,climb,effect,3,climb :effect[3] 新增 → (not (isgoal ?to)),測不出來,所有參考計畫都還是成功,11,0,0,0,0,
+ADD-DEL#17,ADD-DEL,climb,effect,3,climb :effect[3] 新增 → (not (adjacent ?from ?to)),測不出來,所有參考計畫都還是成功,11,0,0,0,0,
+ADD-DEL#18,ADD-DEL,climb,effect,3,climb :effect[3] 新增 → (not (adjacent ?to ?from)),測不出來,所有參考計畫都還是成功,11,0,0,0,0,
+ADD-DEL#19,ADD-DEL,climb,effect,3,climb :effect[3] 新增 → (not (ontrail ?from ?to)),測不出來,所有參考計畫都還是成功,11,0,0,0,0,
+ADD-DEL#20,ADD-DEL,climb,effect,3,climb :effect[3] 新增 → (not (ontrail ?to ?from)),測不出來,所有參考計畫都還是成功,11,0,0,0,0,
+REP-PARAM#1,REP-PARAM,walk,precondition,1,walk :precondition[1] (not (ishill ?to)) → (not (ishill ?from))（換一個）,合格,,7,4,4,0,0,HK-09
+REP-PARAM#2,REP-PARAM,walk,precondition,2,walk :precondition[2] (at ?from) → (at ?to)（換一個）,計畫數不足,成功 0、失敗 11,0,11,11,0,0,
+REP-PARAM#3,REP-PARAM,walk,precondition,3,walk :precondition[3] (adjacent ?from ?to) → (adjacent ?to ?from)（對調）,測不出來,所有參考計畫都還是成功,11,0,0,0,0,
+REP-PARAM#4,REP-PARAM,walk,precondition,3,walk :precondition[3] (adjacent ?from ?to) → (adjacent ?to ?to)（換一個）,計畫數不足,成功 0、失敗 11,0,11,11,0,0,
+REP-PARAM#5,REP-PARAM,walk,precondition,3,walk :precondition[3] (adjacent ?from ?to) → (adjacent ?from ?from)（換一個）,計畫數不足,成功 0、失敗 11,0,11,11,0,0,
+REP-PARAM#6,REP-PARAM,walk,precondition,4,walk :precondition[4] (not (iswater ?from)) → (not (iswater ?to))（換一個）,測不出來,所有參考計畫都還是成功,11,0,0,0,0,
+REP-PARAM#7,REP-PARAM,walk,effect,1,walk :effect[1] (at ?to) → (at ?from)（換一個）,靜態檢查不合格,效果同時新增和刪除同一條,,,,,,
+REP-PARAM#8,REP-PARAM,walk,effect,2,walk :effect[2] (not (at ?from)) → (not (at ?to))（換一個）,靜態檢查不合格,效果同時新增和刪除同一條,,,,,,
+REP-PARAM#9,REP-PARAM,climb,precondition,1,climb :precondition[1] (ishill ?to) → (ishill ?from)（換一個）,合格,,7,4,4,0,0,HK-10
+REP-PARAM#10,REP-PARAM,climb,precondition,2,climb :precondition[2] (at ?from) → (at ?to)（換一個）,合格,,7,4,4,0,0,HK-13
+REP-PARAM#11,REP-PARAM,climb,precondition,3,climb :precondition[3] (adjacent ?from ?to) → (adjacent ?to ?from)（對調）,測不出來,所有參考計畫都還是成功,11,0,0,0,0,
+REP-PARAM#12,REP-PARAM,climb,precondition,3,climb :precondition[3] (adjacent ?from ?to) → (adjacent ?to ?to)（換一個）,合格,,7,4,4,0,0,HK-11
+REP-PARAM#13,REP-PARAM,climb,precondition,3,climb :precondition[3] (adjacent ?from ?to) → (adjacent ?from ?from)（換一個）,合格,,7,4,4,0,0,HK-12
+REP-PARAM#14,REP-PARAM,climb,precondition,4,climb :precondition[4] (not (iswater ?from)) → (not (iswater ?to))（換一個）,測不出來,所有參考計畫都還是成功,11,0,0,0,0,
+REP-PARAM#15,REP-PARAM,climb,effect,1,climb :effect[1] (at ?to) → (at ?from)（換一個）,靜態檢查不合格,效果同時新增和刪除同一條,,,,,,
+REP-PARAM#16,REP-PARAM,climb,effect,2,climb :effect[2] (not (at ?from)) → (not (at ?to))（換一個）,靜態檢查不合格,效果同時新增和刪除同一條,,,,,,
+NEG#1,NEG,walk,precondition,1,walk :precondition[1] (not (ishill ?to)) → (ishill ?to),計畫數不足,成功 0、失敗 11,0,11,11,0,0,
+NEG#2,NEG,walk,precondition,2,walk :precondition[2] (at ?from) → (not (at ?from)),計畫數不足,成功 0、失敗 11,0,11,11,0,0,
+NEG#3,NEG,walk,precondition,3,walk :precondition[3] (adjacent ?from ?to) → (not (adjacent ?from ?to)),計畫數不足,成功 0、失敗 11,0,11,11,0,0,
+NEG#4,NEG,walk,precondition,4,walk :precondition[4] (not (iswater ?from)) → (iswater ?from),計畫數不足,成功 0、失敗 11,0,11,11,0,0,
+NEG#5,NEG,walk,effect,1,walk :effect[1] (at ?to) → (not (at ?to)),計畫數不足,成功 0、失敗 11,0,11,0,11,0,
+NEG#6,NEG,walk,effect,2,walk :effect[2] (not (at ?from)) → (at ?from),測不出來,所有參考計畫都還是成功,11,0,0,0,0,
+NEG#7,NEG,climb,precondition,1,climb :precondition[1] (ishill ?to) → (not (ishill ?to)),合格,,7,4,4,0,0,HK-16
+NEG#8,NEG,climb,precondition,2,climb :precondition[2] (at ?from) → (not (at ?from)),合格,,7,4,4,0,0,HK-17
+NEG#9,NEG,climb,precondition,3,climb :precondition[3] (adjacent ?from ?to) → (not (adjacent ?from ?to)),合格,,7,4,4,0,0,HK-14
+NEG#10,NEG,climb,precondition,4,climb :precondition[4] (not (iswater ?from)) → (iswater ?from),合格,,7,4,4,0,0,HK-18
+NEG#11,NEG,climb,effect,1,climb :effect[1] (at ?to) → (not (at ?to)),合格,,7,4,0,4,0,HK-15
+NEG#12,NEG,climb,effect,2,climb :effect[2] (not (at ?from)) → (at ?from),測不出來,所有參考計畫都還是成功,11,0,0,0,0,
+REP-PRED#1,REP-PRED,walk,precondition,1,walk :precondition[1] (not (ishill ?to)) → (not (at ?to)),測不出來,所有參考計畫都還是成功,11,0,0,0,0,
+REP-PRED#2,REP-PRED,walk,precondition,1,walk :precondition[1] (not (ishill ?to)) → (not (iswater ?to)),測不出來,所有參考計畫都還是成功,11,0,0,0,0,
+REP-PRED#3,REP-PRED,walk,precondition,1,walk :precondition[1] (not (ishill ?to)) → (not (isgoal ?to)),計畫數不足,成功 0、失敗 11,0,11,11,0,0,
+REP-PRED#4,REP-PRED,walk,precondition,2,walk :precondition[2] (at ?from) → (iswater ?from),靜態檢查不合格,前提同時要求成立和不成立（動作永遠不能做）,,,,,,
+REP-PRED#5,REP-PRED,walk,precondition,2,walk :precondition[2] (at ?from) → (ishill ?from),計畫數不足,成功 0、失敗 11,0,11,11,0,0,
+REP-PRED#6,REP-PRED,walk,precondition,2,walk :precondition[2] (at ?from) → (isgoal ?from),計畫數不足,成功 0、失敗 11,0,11,11,0,0,
+REP-PRED#7,REP-PRED,walk,precondition,3,walk :precondition[3] (adjacent ?from ?to) → (ontrail ?from ?to),合格,,2,9,9,0,0,HK-22
+REP-PRED#8,REP-PRED,walk,precondition,4,walk :precondition[4] (not (iswater ?from)) → (not (at ?from)),靜態檢查不合格,前提同時要求成立和不成立（動作永遠不能做）,,,,,,
+REP-PRED#9,REP-PRED,walk,precondition,4,walk :precondition[4] (not (iswater ?from)) → (not (ishill ?from)),合格,,7,4,4,0,0,HK-20
+REP-PRED#10,REP-PRED,walk,precondition,4,walk :precondition[4] (not (iswater ?from)) → (not (isgoal ?from)),測不出來,所有參考計畫都還是成功,11,0,0,0,0,
+REP-PRED#11,REP-PRED,walk,effect,1,walk :effect[1] (at ?to) → (iswater ?to),計畫數不足,成功 0、失敗 11,0,11,0,11,0,
+REP-PRED#12,REP-PRED,walk,effect,1,walk :effect[1] (at ?to) → (ishill ?to),計畫數不足,成功 0、失敗 11,0,11,0,11,0,
+REP-PRED#13,REP-PRED,walk,effect,1,walk :effect[1] (at ?to) → (isgoal ?to),計畫數不足,成功 0、失敗 11,0,11,0,11,0,
+REP-PRED#14,REP-PRED,walk,effect,2,walk :effect[2] (not (at ?from)) → (not (iswater ?from)),測不出來,所有參考計畫都還是成功,11,0,0,0,0,
+REP-PRED#15,REP-PRED,walk,effect,2,walk :effect[2] (not (at ?from)) → (not (ishill ?from)),測不出來,所有參考計畫都還是成功,11,0,0,0,0,
+REP-PRED#16,REP-PRED,walk,effect,2,walk :effect[2] (not (at ?from)) → (not (isgoal ?from)),測不出來,所有參考計畫都還是成功,11,0,0,0,0,
+REP-PRED#17,REP-PRED,climb,precondition,1,climb :precondition[1] (ishill ?to) → (at ?to),合格,,7,4,4,0,0,HK-21
+REP-PRED#18,REP-PRED,climb,precondition,1,climb :precondition[1] (ishill ?to) → (iswater ?to),合格,,7,4,4,0,0,HK-28
+REP-PRED#19,REP-PRED,climb,precondition,1,climb :precondition[1] (ishill ?to) → (isgoal ?to),合格,,7,4,4,0,0,HK-24
+REP-PRED#20,REP-PRED,climb,precondition,2,climb :precondition[2] (at ?from) → (iswater ?from),靜態檢查不合格,前提同時要求成立和不成立（動作永遠不能做）,,,,,,
+REP-PRED#21,REP-PRED,climb,precondition,2,climb :precondition[2] (at ?from) → (ishill ?from),合格,,7,4,4,0,0,HK-25
+REP-PRED#22,REP-PRED,climb,precondition,2,climb :precondition[2] (at ?from) → (isgoal ?from),合格,,7,4,4,0,0,HK-27
+REP-PRED#23,REP-PRED,climb,precondition,3,climb :precondition[3] (adjacent ?from ?to) → (ontrail ?from ?to),測不出來,所有參考計畫都還是成功,11,0,0,0,0,
+REP-PRED#24,REP-PRED,climb,precondition,4,climb :precondition[4] (not (iswater ?from)) → (not (at ?from)),靜態檢查不合格,前提同時要求成立和不成立（動作永遠不能做）,,,,,,
+REP-PRED#25,REP-PRED,climb,precondition,4,climb :precondition[4] (not (iswater ?from)) → (not (ishill ?from)),測不出來,所有參考計畫都還是成功,11,0,0,0,0,
+REP-PRED#26,REP-PRED,climb,precondition,4,climb :precondition[4] (not (iswater ?from)) → (not (isgoal ?from)),測不出來,所有參考計畫都還是成功,11,0,0,0,0,
+REP-PRED#27,REP-PRED,climb,effect,1,climb :effect[1] (at ?to) → (iswater ?to),合格,,7,4,0,4,0,HK-19
+REP-PRED#28,REP-PRED,climb,effect,1,climb :effect[1] (at ?to) → (ishill ?to),合格,,7,4,0,4,0,HK-23
+REP-PRED#29,REP-PRED,climb,effect,1,climb :effect[1] (at ?to) → (isgoal ?to),合格,,7,4,0,4,0,HK-26
+REP-PRED#30,REP-PRED,climb,effect,2,climb :effect[2] (not (at ?from)) → (not (iswater ?from)),測不出來,所有參考計畫都還是成功,11,0,0,0,0,
+REP-PRED#31,REP-PRED,climb,effect,2,climb :effect[2] (not (at ?from)) → (not (ishill ?from)),測不出來,所有參考計畫都還是成功,11,0,0,0,0,
+REP-PRED#32,REP-PRED,climb,effect,2,climb :effect[2] (not (at ?from)) → (not (isgoal ?from)),測不出來,所有參考計畫都還是成功,11,0,0,0,0,

@@ -1,0 +1,49 @@
+{
+ "case": "FC-N03",
+ "mutation": {
+  "mutant_id": "DEL-PRE#48",
+  "operator": "DEL-PRE",
+  "operator_name": "刪前提",
+  "direction": "變寬鬆",
+  "group": "relax",
+  "note": "",
+  "action": "homefromfreecell",
+  "section": "precondition",
+  "index": 6,
+  "old": "(value ?homecard ?vhomecard)",
+  "new": null,
+  "description": "homefromfreecell :precondition[6] (value ?homecard ?vhomecard) → 刪除"
+ },
+ "traces": [
+  {
+   "trace_id": "N1",
+   "problem": "test/p01.pddl",
+   "method": "改寫成規劃題目（Lin 2025）",
+   "plan_length": 8,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 8,
+    "fail_action": "homefromfreecell",
+    "unmet": [
+     "(value club0 n1)"
+    ]
+   }
+  },
+  {
+   "trace_id": "N2",
+   "problem": "test/probfreecell-2-3.pddl",
+   "method": "直接規劃",
+   "plan_length": 9,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 3,
+    "fail_action": "homefromfreecell",
+    "unmet": [
+     "(value s0 n1)"
+    ]
+   }
+  }
+ ]
+}

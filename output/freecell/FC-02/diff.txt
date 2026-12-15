@@ -1,0 +1,11 @@
+--- reference/domain.pddl
++++ FC-02/domain.pddl
+@@ -190,7 +190,7 @@
+ 			(suit ?homecard ?suit)
+ 			(value ?card ?vcard)
+ 			(value ?homecard ?vhomecard)
+-			(successor ?vcard ?vhomecard))
++			(successor ?vcard ?vhomecard) (value ?oldcard ?vcard))
+ 	 :effect (and (home ?card)
+ 		      (clear ?oldcard)
+ 		      (not (on ?card ?oldcard))

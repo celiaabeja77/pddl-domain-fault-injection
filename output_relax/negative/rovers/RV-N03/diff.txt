@@ -1,0 +1,11 @@
+--- reference/domain.pddl
++++ RV-N03/domain.pddl
+@@ -33,7 +33,7 @@
+ 	
+ (:action navigate
+ :parameters (?x - rover ?y - waypoint ?z - waypoint) 
+-:precondition (and (can_traverse ?x ?y ?z) (available ?x) (at ?x ?y) 
++:precondition (and (available ?x) (at ?x ?y) 
+                 (visible ?y ?z)
+ 	    )
+ :effect (and (not (at ?x ?y)) (at ?x ?z)

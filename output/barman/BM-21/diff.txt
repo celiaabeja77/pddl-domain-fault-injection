@@ -1,0 +1,11 @@
+--- reference/domain.pddl
++++ BM-21/domain.pddl
+@@ -59,7 +59,7 @@
+   (:action empty-shot
+            :parameters (?h - hand ?p - shot ?b - beverage)
+            :precondition (and (holding ?h ?p)
+-                              (contains ?p ?b))
++                              (not (contains ?p ?b)))
+            :effect (and (not (contains ?p ?b))
+ 	   	   	(empty ?p)))
+ 

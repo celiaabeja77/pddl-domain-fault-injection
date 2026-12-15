@@ -1,0 +1,67 @@
+{
+ "case": "FC-18",
+ "mutation": {
+  "mutant_id": "REP-PARAM#594",
+  "operator": "REP-PARAM",
+  "operator_name": "換參數",
+  "direction": "兩者皆可能",
+  "group": "main",
+  "note": "對調",
+  "action": "colfromfreecell",
+  "section": "precondition",
+  "index": 3,
+  "old": "(canstack ?card ?newcard)",
+  "new": "(canstack ?newcard ?card)",
+  "description": "colfromfreecell :precondition[3] (canstack ?card ?newcard) → (canstack ?newcard ?card)（對調）"
+ },
+ "uses_negative_precondition": false,
+ "reference_sha256": "de0daea291594ef5dc25e49e42b3f73cf7cb2a3bfa8491906635589868007089",
+ "mutant_sha256": "86666eb730fca1418ae9c50505cd69c9fda503543cdaca2f5577aeba22cefe4b",
+ "all_reference_plans": {
+  "passed": 35,
+  "failed": 38,
+  "symptoms": {
+   "當場失敗": 38
+  }
+ },
+ "traces": [
+  {
+   "trace_id": "S1",
+   "plan_id": "test_p01",
+   "ok": true,
+   "plan_length": 8
+  },
+  {
+   "trace_id": "S2",
+   "plan_id": "test_p02",
+   "ok": true,
+   "plan_length": 15
+  },
+  {
+   "trace_id": "F1",
+   "plan_id": "test_p04",
+   "ok": false,
+   "plan_length": 34,
+   "symptom": "當場失敗",
+   "fail_step": 7,
+   "fail_where": "precondition",
+   "fail_action": "colfromfreecell",
+   "unmet": [
+    "(canstack diamond3 club2)"
+   ]
+  },
+  {
+   "trace_id": "F2",
+   "plan_id": "test_p06",
+   "ok": false,
+   "plan_length": 44,
+   "symptom": "當場失敗",
+   "fail_step": 13,
+   "fail_where": "precondition",
+   "fail_action": "colfromfreecell",
+   "unmet": [
+    "(canstack heart6 club5)"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+--- reference/domain.pddl
++++ TB-02/domain.pddl
+@@ -208,7 +208,7 @@
+                       (sum-x ?basex ?gxrel  ?gxabs)
+                       (sum-y ?basey ?cgyrel ?cgyabs)
+                       (sum-y ?basey ?dgyrel ?dgyabs)
+-                      (not (gripper-obstacle ?gxabs ?dgyabs)))
++                      (not (gripper-obstacle ?gxabs ?dgyabs)) (sum-y ?cgyabs ?cgyrel ?basey))
+    :effect       (and (not (gripper-rel ?r ?gxrel ?cgyrel)) (gripper-rel ?r ?gxrel ?dgyrel)
+                       (not (gripper-obstacle ?gxabs ?cgyabs)) (gripper-obstacle ?gxabs ?dgyabs))
+    )

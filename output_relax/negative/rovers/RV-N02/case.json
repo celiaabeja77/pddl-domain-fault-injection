@@ -1,0 +1,49 @@
+{
+ "case": "RV-N02",
+ "mutation": {
+  "mutant_id": "DEL-PRE#16",
+  "operator": "DEL-PRE",
+  "operator_name": "刪前提",
+  "direction": "變寬鬆",
+  "group": "relax",
+  "note": "",
+  "action": "drop",
+  "section": "precondition",
+  "index": 2,
+  "old": "(full ?y)",
+  "new": null,
+  "description": "drop :precondition[2] (full ?y) → 刪除"
+ },
+ "traces": [
+  {
+   "trace_id": "N1",
+   "problem": "test/p02.pddl",
+   "method": "改寫成規劃題目（Lin 2025）",
+   "plan_length": 9,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 1,
+    "fail_action": "drop",
+    "unmet": [
+     "(full rover0store)"
+    ]
+   }
+  },
+  {
+   "trace_id": "N2",
+   "problem": "test/p01.pddl",
+   "method": "改寫成規劃題目（Lin 2025）",
+   "plan_length": 11,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 4,
+    "fail_action": "drop",
+    "unmet": [
+     "(full rover0store)"
+    ]
+   }
+  }
+ ]
+}

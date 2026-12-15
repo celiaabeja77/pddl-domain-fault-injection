@@ -1,0 +1,67 @@
+{
+ "case": "HK-22",
+ "mutation": {
+  "mutant_id": "REP-PRED#7",
+  "operator": "REP-PRED",
+  "operator_name": "換 predicate",
+  "direction": "兩者皆可能",
+  "group": "main",
+  "note": "",
+  "action": "walk",
+  "section": "precondition",
+  "index": 3,
+  "old": "(adjacent ?from ?to)",
+  "new": "(ontrail ?from ?to)",
+  "description": "walk :precondition[3] (adjacent ?from ?to) → (ontrail ?from ?to)"
+ },
+ "uses_negative_precondition": false,
+ "reference_sha256": "4550ad4adc44df8f444b2a37022d468428b78980d074f216fa4f29d18fe2dc28",
+ "mutant_sha256": "d798903ec9c15b422393602df0e80befc5d32f79394a97490fd624b80077f6df",
+ "all_reference_plans": {
+  "passed": 2,
+  "failed": 9,
+  "symptoms": {
+   "當場失敗": 9
+  }
+ },
+ "traces": [
+  {
+   "trace_id": "S1",
+   "plan_id": "test_problem3",
+   "ok": true,
+   "plan_length": 10
+  },
+  {
+   "trace_id": "S2",
+   "plan_id": "test_problem5",
+   "ok": true,
+   "plan_length": 10
+  },
+  {
+   "trace_id": "F1",
+   "plan_id": "train_problem0",
+   "ok": false,
+   "plan_length": 15,
+   "symptom": "當場失敗",
+   "fail_step": 3,
+   "fail_where": "precondition",
+   "fail_action": "walk",
+   "unmet": [
+    "(ontrail r0_c2 r1_c2)"
+   ]
+  },
+  {
+   "trace_id": "F2",
+   "plan_id": "train_problem1",
+   "ok": false,
+   "plan_length": 13,
+   "symptom": "當場失敗",
+   "fail_step": 1,
+   "fail_where": "precondition",
+   "fail_action": "walk",
+   "unmet": [
+    "(ontrail r7_c1 r6_c1)"
+   ]
+  }
+ ]
+}

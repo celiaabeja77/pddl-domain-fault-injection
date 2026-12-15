@@ -1,0 +1,67 @@
+{
+ "case": "MZ-15",
+ "mutation": {
+  "mutant_id": "REP-PARAM#11",
+  "operator": "REP-PARAM",
+  "operator_name": "換參數",
+  "direction": "兩者皆可能",
+  "group": "main",
+  "note": "換一個",
+  "action": "move-down",
+  "section": "precondition",
+  "index": 2,
+  "old": "(clear ?to)",
+  "new": "(clear ?from)",
+  "description": "move-down :precondition[2] (clear ?to) → (clear ?from)（換一個）"
+ },
+ "uses_negative_precondition": false,
+ "reference_sha256": "053fd879c1f0f1e6bb429852b17cfd3e225f796b5656af2feb233e379e4e7400",
+ "mutant_sha256": "8ba83193a1ee2097fcb25d84f68d55a7f27c60dec606c94dc7dde57d7ddd5844",
+ "all_reference_plans": {
+  "passed": 7,
+  "failed": 34,
+  "symptoms": {
+   "當場失敗": 34
+  }
+ },
+ "traces": [
+  {
+   "trace_id": "S1",
+   "plan_id": "train_problem0",
+   "ok": true,
+   "plan_length": 6
+  },
+  {
+   "trace_id": "S2",
+   "plan_id": "train_problem1",
+   "ok": true,
+   "plan_length": 10
+  },
+  {
+   "trace_id": "F1",
+   "plan_id": "train_problem2",
+   "ok": false,
+   "plan_length": 9,
+   "symptom": "當場失敗",
+   "fail_step": 4,
+   "fail_where": "precondition",
+   "fail_action": "move-down",
+   "unmet": [
+    "(clear loc-2-2)"
+   ]
+  },
+  {
+   "trace_id": "F2",
+   "plan_id": "train_problem4",
+   "ok": false,
+   "plan_length": 5,
+   "symptom": "當場失敗",
+   "fail_step": 5,
+   "fail_where": "precondition",
+   "fail_action": "move-down",
+   "unmet": [
+    "(clear loc-4-5)"
+   ]
+  }
+ ]
+}

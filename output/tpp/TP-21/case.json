@@ -1,0 +1,67 @@
+{
+ "case": "TP-21",
+ "mutation": {
+  "mutant_id": "REP-PARAM#80",
+  "operator": "REP-PARAM",
+  "operator_name": "換參數",
+  "direction": "兩者皆可能",
+  "group": "main",
+  "note": "換一個",
+  "action": "buy",
+  "section": "precondition",
+  "index": 4,
+  "old": "(next ?l2 ?l1)",
+  "new": "(next ?l4 ?l1)",
+  "description": "buy :precondition[4] (next ?l2 ?l1) → (next ?l4 ?l1)（換一個）"
+ },
+ "uses_negative_precondition": false,
+ "reference_sha256": "4013ca7d095008157584306b57143d0e341d040af8d2a5327b341f64be07cb3e",
+ "mutant_sha256": "76e0c788471ccd172c225ac238e9deb5533b31999d77587b6a54de289fa2d784",
+ "all_reference_plans": {
+  "passed": 5,
+  "failed": 25,
+  "symptoms": {
+   "當場失敗": 25
+  }
+ },
+ "traces": [
+  {
+   "trace_id": "S1",
+   "plan_id": "test_p01",
+   "ok": true,
+   "plan_length": 5
+  },
+  {
+   "trace_id": "S2",
+   "plan_id": "test_p02",
+   "ok": true,
+   "plan_length": 8
+  },
+  {
+   "trace_id": "F1",
+   "plan_id": "test_p06",
+   "ok": false,
+   "plan_length": 29,
+   "symptom": "當場失敗",
+   "fail_step": 3,
+   "fail_where": "precondition",
+   "fail_action": "buy",
+   "unmet": [
+    "(next level1 level1)"
+   ]
+  },
+  {
+   "trace_id": "F2",
+   "plan_id": "test_p07",
+   "ok": false,
+   "plan_length": 46,
+   "symptom": "當場失敗",
+   "fail_step": 3,
+   "fail_where": "precondition",
+   "fail_action": "buy",
+   "unmet": [
+    "(next level1 level1)"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+--- reference/domain.pddl
++++ FC-N02/domain.pddl
+@@ -200,7 +200,7 @@
+ (:action sendtohome-b
+ 	 :parameters (?card ?suit ?vcard ?homecard
+ 			    ?vhomecard ?cols ?ncols)
+-	 :precondition (and (clear ?card) 
++	 :precondition (and 
+ 			    (bottomcol ?card)
+ 			    (home ?homecard)
+ 			    (suit ?card ?suit)

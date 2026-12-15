@@ -1,0 +1,67 @@
+{
+ "case": "RV-19",
+ "mutation": {
+  "mutant_id": "REP-PARAM#32",
+  "operator": "REP-PARAM",
+  "operator_name": "換參數",
+  "direction": "兩者皆可能",
+  "group": "main",
+  "note": "換一個",
+  "action": "communicate_rock_data",
+  "section": "precondition",
+  "index": 4,
+  "old": "(visible ?x ?y)",
+  "new": "(visible ?x ?p)",
+  "description": "communicate_rock_data :precondition[4] (visible ?x ?y) → (visible ?x ?p)（換一個）"
+ },
+ "uses_negative_precondition": false,
+ "reference_sha256": "f24c89663c1ac203b7f66767fa02df0a4a37e70b7e801a09fb24ba77a844fcd9",
+ "mutant_sha256": "d8130e2f83be7a567ece18fac2408e5d4ea0bc310da06ab424a76472da8e328c",
+ "all_reference_plans": {
+  "passed": 3,
+  "failed": 35,
+  "symptoms": {
+   "當場失敗": 35
+  }
+ },
+ "traces": [
+  {
+   "trace_id": "S1",
+   "plan_id": "test_p01",
+   "ok": true,
+   "plan_length": 10
+  },
+  {
+   "trace_id": "S2",
+   "plan_id": "test_p03",
+   "ok": true,
+   "plan_length": 12
+  },
+  {
+   "trace_id": "F1",
+   "plan_id": "test_p02",
+   "ok": false,
+   "plan_length": 8,
+   "symptom": "當場失敗",
+   "fail_step": 5,
+   "fail_where": "precondition",
+   "fail_action": "communicate_rock_data",
+   "unmet": [
+    "(visible waypoint0 waypoint0)"
+   ]
+  },
+  {
+   "trace_id": "F2",
+   "plan_id": "test_p04",
+   "ok": false,
+   "plan_length": 8,
+   "symptom": "當場失敗",
+   "fail_step": 6,
+   "fail_where": "precondition",
+   "fail_action": "communicate_rock_data",
+   "unmet": [
+    "(visible waypoint1 waypoint1)"
+   ]
+  }
+ ]
+}

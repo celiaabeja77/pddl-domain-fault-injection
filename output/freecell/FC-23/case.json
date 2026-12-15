@@ -1,0 +1,67 @@
+{
+ "case": "FC-23",
+ "mutation": {
+  "mutant_id": "NEG#84",
+  "operator": "NEG",
+  "operator_name": "條件改成否定",
+  "direction": "兩者皆可能",
+  "group": "main",
+  "note": "",
+  "action": "homefromfreecell",
+  "section": "precondition",
+  "index": 4,
+  "old": "(suit ?homecard ?suit)",
+  "new": "(not (suit ?homecard ?suit))",
+  "description": "homefromfreecell :precondition[4] (suit ?homecard ?suit) → (not (suit ?homecard ?suit))"
+ },
+ "uses_negative_precondition": true,
+ "reference_sha256": "de0daea291594ef5dc25e49e42b3f73cf7cb2a3bfa8491906635589868007089",
+ "mutant_sha256": "c9db60e10f8ee5d0526e05d945f7ea8d346f2982fe97f2e0bbc70a440af94a3b",
+ "all_reference_plans": {
+  "passed": 5,
+  "failed": 68,
+  "symptoms": {
+   "當場失敗": 68
+  }
+ },
+ "traces": [
+  {
+   "trace_id": "S1",
+   "plan_id": "test_p01",
+   "ok": true,
+   "plan_length": 8
+  },
+  {
+   "trace_id": "S2",
+   "plan_id": "test_probfreecell-2-2",
+   "ok": true,
+   "plan_length": 8
+  },
+  {
+   "trace_id": "F1",
+   "plan_id": "test_p02",
+   "ok": false,
+   "plan_length": 15,
+   "symptom": "當場失敗",
+   "fail_step": 10,
+   "fail_where": "precondition",
+   "fail_action": "homefromfreecell",
+   "unmet": [
+    "not (suit diamond2 diamond)"
+   ]
+  },
+  {
+   "trace_id": "F2",
+   "plan_id": "test_p03",
+   "ok": false,
+   "plan_length": 18,
+   "symptom": "當場失敗",
+   "fail_step": 16,
+   "fail_where": "precondition",
+   "fail_action": "homefromfreecell",
+   "unmet": [
+    "not (suit heart2 heart)"
+   ]
+  }
+ ]
+}

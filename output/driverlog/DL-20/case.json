@@ -1,0 +1,67 @@
+{
+ "case": "DL-20",
+ "mutation": {
+  "mutant_id": "REP-PARAM#84",
+  "operator": "REP-PARAM",
+  "operator_name": "換參數",
+  "direction": "兩者皆可能",
+  "group": "main",
+  "note": "換一個",
+  "action": "disembark-truck",
+  "section": "precondition",
+  "index": 1,
+  "old": "(driver ?driver)",
+  "new": "(driver ?loc)",
+  "description": "disembark-truck :precondition[1] (driver ?driver) → (driver ?loc)（換一個）"
+ },
+ "uses_negative_precondition": false,
+ "reference_sha256": "fe916a1a25599951c222909990f439dd00eac15d16ddf25ef5d7b9d7a4e853d3",
+ "mutant_sha256": "3a7e776a92df9cada8826b6b6a1ed5b893ec34eb1de19ae11f55ba5b3c7fb5c5",
+ "all_reference_plans": {
+  "passed": 2,
+  "failed": 18,
+  "symptoms": {
+   "當場失敗": 18
+  }
+ },
+ "traces": [
+  {
+   "trace_id": "S1",
+   "plan_id": "test_p03",
+   "ok": true,
+   "plan_length": 13
+  },
+  {
+   "trace_id": "S2",
+   "plan_id": "test_p15",
+   "ok": true,
+   "plan_length": 48
+  },
+  {
+   "trace_id": "F1",
+   "plan_id": "test_p01",
+   "ok": false,
+   "plan_length": 7,
+   "symptom": "當場失敗",
+   "fail_step": 7,
+   "fail_where": "precondition",
+   "fail_action": "disembark-truck",
+   "unmet": [
+    "(driver s1)"
+   ]
+  },
+  {
+   "trace_id": "F2",
+   "plan_id": "test_p02",
+   "ok": false,
+   "plan_length": 23,
+   "symptom": "當場失敗",
+   "fail_step": 18,
+   "fail_where": "precondition",
+   "fail_action": "disembark-truck",
+   "unmet": [
+    "(driver s2)"
+   ]
+  }
+ ]
+}

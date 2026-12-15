@@ -1,0 +1,67 @@
+{
+ "case": "RV-03",
+ "mutation": {
+  "mutant_id": "ADD-PRE#137",
+  "operator": "ADD-PRE",
+  "operator_name": "多加前提",
+  "direction": "變嚴格",
+  "group": "main",
+  "note": "",
+  "action": "communicate_image_data",
+  "section": "precondition",
+  "index": 7,
+  "old": null,
+  "new": "(can_traverse ?r ?y ?x)",
+  "description": "communicate_image_data :precondition[7] 新增 → (can_traverse ?r ?y ?x)"
+ },
+ "uses_negative_precondition": false,
+ "reference_sha256": "f24c89663c1ac203b7f66767fa02df0a4a37e70b7e801a09fb24ba77a844fcd9",
+ "mutant_sha256": "c7641b8be1c7ae74f834c0d2ce03928c353213754ea99686c7ba5e63d2e33d69",
+ "all_reference_plans": {
+  "passed": 20,
+  "failed": 18,
+  "symptoms": {
+   "當場失敗": 18
+  }
+ },
+ "traces": [
+  {
+   "trace_id": "S1",
+   "plan_id": "test_p01",
+   "ok": true,
+   "plan_length": 10
+  },
+  {
+   "trace_id": "S2",
+   "plan_id": "test_p02",
+   "ok": true,
+   "plan_length": 8
+  },
+  {
+   "trace_id": "F1",
+   "plan_id": "test_p03",
+   "ok": false,
+   "plan_length": 12,
+   "symptom": "當場失敗",
+   "fail_step": 6,
+   "fail_where": "precondition",
+   "fail_action": "communicate_image_data",
+   "unmet": [
+    "(can_traverse rover1 waypoint0 waypoint2)"
+   ]
+  },
+  {
+   "trace_id": "F2",
+   "plan_id": "test_p11",
+   "ok": false,
+   "plan_length": 36,
+   "symptom": "當場失敗",
+   "fail_step": 4,
+   "fail_where": "precondition",
+   "fail_action": "communicate_image_data",
+   "unmet": [
+    "(can_traverse rover3 waypoint1 waypoint0)"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+--- reference/domain.pddl
++++ TP-11/domain.pddl
+@@ -46,7 +46,7 @@
+  :precondition (and (at ?t ?d) (loaded ?g ?t ?l2)
+ 		    (stored ?g ?l3) (next ?l2 ?l1) (next ?l4 ?l3))
+  :effect (and (loaded ?g ?t ?l1) (not (loaded ?g ?t ?l2)) 
+-	      (stored ?g ?l4) (not (stored ?g ?l3))))
++	      (stored ?g ?l4) (not (stored ?g ?l3)) (not (next ?l3 ?l2))))
+ 
+ 
+ ; ### BUY ###

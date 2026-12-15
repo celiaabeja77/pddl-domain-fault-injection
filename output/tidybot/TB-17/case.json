@@ -1,0 +1,67 @@
+{
+ "case": "TB-17",
+ "mutation": {
+  "mutant_id": "REP-PARAM#21",
+  "operator": "REP-PARAM",
+  "operator_name": "換參數",
+  "direction": "兩者皆可能",
+  "group": "main",
+  "note": "換一個",
+  "action": "base-up",
+  "section": "precondition",
+  "index": 3,
+  "old": "(above ?dy ?cy)",
+  "new": "(above ?dy ?dy)",
+  "description": "base-up :precondition[3] (above ?dy ?cy) → (above ?dy ?dy)（換一個）"
+ },
+ "uses_negative_precondition": false,
+ "reference_sha256": "cffdec9b94ef4e2e3eb1ca86fd26ccc436d2cee5c40604167ed3c4991f0fd7ad",
+ "mutant_sha256": "09422711997370bf0a0f13fddcd32145765810038aefb8efb0ef4fc6debaa82a",
+ "all_reference_plans": {
+  "passed": 3,
+  "failed": 5,
+  "symptoms": {
+   "當場失敗": 5
+  }
+ },
+ "traces": [
+  {
+   "trace_id": "S1",
+   "plan_id": "test_p03",
+   "ok": true,
+   "plan_length": 47
+  },
+  {
+   "trace_id": "S2",
+   "plan_id": "test_p04",
+   "ok": true,
+   "plan_length": 24
+  },
+  {
+   "trace_id": "F1",
+   "plan_id": "test_p01",
+   "ok": false,
+   "plan_length": 91,
+   "symptom": "當場失敗",
+   "fail_step": 20,
+   "fail_where": "precondition",
+   "fail_action": "base-up",
+   "unmet": [
+    "(above y2 y2)"
+   ]
+  },
+  {
+   "trace_id": "F2",
+   "plan_id": "test_p02",
+   "ok": false,
+   "plan_length": 74,
+   "symptom": "當場失敗",
+   "fail_step": 48,
+   "fail_where": "precondition",
+   "fail_action": "base-up",
+   "unmet": [
+    "(above y3 y3)"
+   ]
+  }
+ ]
+}

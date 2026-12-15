@@ -1,0 +1,11 @@
+--- reference/domain.pddl
++++ BM-03/domain.pddl
+@@ -96,7 +96,7 @@
+ 			      (contains ?s ?i)
+                               (unshaked ?d)
+                               (shaker-level ?d ?l)
+-                              (next ?l ?l1))
++                              (next ?l ?l1) (ontable ?d))
+            :effect (and (not (contains ?s ?i))
+                         (contains ?d ?i)
+ 	   	   	(empty ?s)     

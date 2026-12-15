@@ -1,0 +1,67 @@
+{
+ "case": "HK-09",
+ "mutation": {
+  "mutant_id": "REP-PARAM#1",
+  "operator": "REP-PARAM",
+  "operator_name": "換參數",
+  "direction": "兩者皆可能",
+  "group": "main",
+  "note": "換一個",
+  "action": "walk",
+  "section": "precondition",
+  "index": 1,
+  "old": "(not (ishill ?to))",
+  "new": "(not (ishill ?from))",
+  "description": "walk :precondition[1] (not (ishill ?to)) → (not (ishill ?from))（換一個）"
+ },
+ "uses_negative_precondition": true,
+ "reference_sha256": "4550ad4adc44df8f444b2a37022d468428b78980d074f216fa4f29d18fe2dc28",
+ "mutant_sha256": "2416d7a2e9813dba89b7c3ae4b330ecafa28ad3dc0887e6896f07dc44d4068bb",
+ "all_reference_plans": {
+  "passed": 7,
+  "failed": 4,
+  "symptoms": {
+   "當場失敗": 4
+  }
+ },
+ "traces": [
+  {
+   "trace_id": "S1",
+   "plan_id": "train_problem0",
+   "ok": true,
+   "plan_length": 15
+  },
+  {
+   "trace_id": "S2",
+   "plan_id": "train_problem1",
+   "ok": true,
+   "plan_length": 13
+  },
+  {
+   "trace_id": "F1",
+   "plan_id": "test_problem3",
+   "ok": false,
+   "plan_length": 10,
+   "symptom": "當場失敗",
+   "fail_step": 6,
+   "fail_where": "precondition",
+   "fail_action": "walk",
+   "unmet": [
+    "not (ishill r3_c0)"
+   ]
+  },
+  {
+   "trace_id": "F2",
+   "plan_id": "test_problem5",
+   "ok": false,
+   "plan_length": 10,
+   "symptom": "當場失敗",
+   "fail_step": 6,
+   "fail_where": "precondition",
+   "fail_action": "walk",
+   "unmet": [
+    "not (ishill r3_c0)"
+   ]
+  }
+ ]
+}

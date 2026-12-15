@@ -1,0 +1,69 @@
+{
+ "case": "RV-08",
+ "mutation": {
+  "mutant_id": "DEL-ADD#2",
+  "operator": "DEL-ADD",
+  "operator_name": "刪新增效果",
+  "direction": "變嚴格",
+  "group": "main",
+  "note": "",
+  "action": "sample_soil",
+  "section": "effect",
+  "index": 2,
+  "old": "(full ?s)",
+  "new": null,
+  "description": "sample_soil :effect[2] (full ?s) → 刪除"
+ },
+ "uses_negative_precondition": false,
+ "reference_sha256": "f24c89663c1ac203b7f66767fa02df0a4a37e70b7e801a09fb24ba77a844fcd9",
+ "mutant_sha256": "2fc60cd59a0da25b80f8702ea20d7725e336b30fdaea43b00f46958d888eb921",
+ "all_reference_plans": {
+  "passed": 9,
+  "failed": 29,
+  "symptoms": {
+   "延後失敗": 29
+  }
+ },
+ "traces": [
+  {
+   "trace_id": "S1",
+   "plan_id": "test_p01",
+   "ok": true,
+   "plan_length": 10
+  },
+  {
+   "trace_id": "S2",
+   "plan_id": "test_p02",
+   "ok": true,
+   "plan_length": 8
+  },
+  {
+   "trace_id": "F1",
+   "plan_id": "test_p05",
+   "ok": false,
+   "plan_length": 22,
+   "symptom": "延後失敗",
+   "fail_step": 9,
+   "fail_where": "precondition",
+   "fail_action": "drop",
+   "unmet": [
+    "(full rover1store)"
+   ],
+   "steps_after_mutated_action": 3
+  },
+  {
+   "trace_id": "F2",
+   "plan_id": "test_p06",
+   "ok": false,
+   "plan_length": 37,
+   "symptom": "延後失敗",
+   "fail_step": 5,
+   "fail_where": "precondition",
+   "fail_action": "drop",
+   "unmet": [
+    "(full rover1store)"
+   ],
+   "steps_after_mutated_action": 2
+  }
+ ]
+}

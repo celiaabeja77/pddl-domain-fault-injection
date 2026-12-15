@@ -1,0 +1,11 @@
+--- reference/domain.pddl
++++ RV-N11/domain.pddl
+@@ -52,7 +52,7 @@
+ :parameters (?x - rover ?s - store ?p - waypoint)
+ :precondition (and (at ?x ?p) (at_rock_sample ?p) (equipped_for_rock_analysis ?x) (store_of ?s ?x)(empty ?s)
+ 		)
+-:effect (and (not (empty ?s)) (full ?s) (have_rock_analysis ?x ?p) (not (at_rock_sample ?p))
++:effect (and (not (empty ?s)) (full ?s) (have_rock_analysis ?x ?p)
+ 		)
+ )
+ 

@@ -1,0 +1,11 @@
+--- reference/domain.pddl
++++ MZ-12/domain.pddl
+@@ -17,7 +17,7 @@
+ 
+     (:action move-up
+             :parameters (?p - player ?from - location ?to - location)
+-            :precondition (and (at ?p ?from)
++            :precondition (and (at ?p ?to)
+                     (clear ?to)
+                     (move-dir-up ?from ?to))
+             :effect (and

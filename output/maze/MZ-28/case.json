@@ -1,0 +1,67 @@
+{
+ "case": "MZ-28",
+ "mutation": {
+  "mutant_id": "REP-PRED#40",
+  "operator": "REP-PRED",
+  "operator_name": "換 predicate",
+  "direction": "兩者皆可能",
+  "group": "main",
+  "note": "",
+  "action": "move-left",
+  "section": "precondition",
+  "index": 3,
+  "old": "(move-dir-left ?from ?to)",
+  "new": "(move-dir-right ?from ?to)",
+  "description": "move-left :precondition[3] (move-dir-left ?from ?to) → (move-dir-right ?from ?to)"
+ },
+ "uses_negative_precondition": false,
+ "reference_sha256": "053fd879c1f0f1e6bb429852b17cfd3e225f796b5656af2feb233e379e4e7400",
+ "mutant_sha256": "5805acbbdb1a3b39e4650acd69756b890d27d0f287c7a9ea46516dcd41221441",
+ "all_reference_plans": {
+  "passed": 9,
+  "failed": 32,
+  "symptoms": {
+   "當場失敗": 32
+  }
+ },
+ "traces": [
+  {
+   "trace_id": "S1",
+   "plan_id": "train_problem4",
+   "ok": true,
+   "plan_length": 5
+  },
+  {
+   "trace_id": "S2",
+   "plan_id": "train_problem6",
+   "ok": true,
+   "plan_length": 6
+  },
+  {
+   "trace_id": "F1",
+   "plan_id": "train_problem0",
+   "ok": false,
+   "plan_length": 6,
+   "symptom": "當場失敗",
+   "fail_step": 4,
+   "fail_where": "precondition",
+   "fail_action": "move-left",
+   "unmet": [
+    "(move-dir-right loc-3-5 loc-3-4)"
+   ]
+  },
+  {
+   "trace_id": "F2",
+   "plan_id": "train_problem1",
+   "ok": false,
+   "plan_length": 10,
+   "symptom": "當場失敗",
+   "fail_step": 7,
+   "fail_where": "precondition",
+   "fail_action": "move-left",
+   "unmet": [
+    "(move-dir-right loc-4-4 loc-4-3)"
+   ]
+  }
+ ]
+}

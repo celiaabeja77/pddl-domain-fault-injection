@@ -1,0 +1,67 @@
+{
+ "case": "HK-25",
+ "mutation": {
+  "mutant_id": "REP-PRED#21",
+  "operator": "REP-PRED",
+  "operator_name": "換 predicate",
+  "direction": "兩者皆可能",
+  "group": "main",
+  "note": "",
+  "action": "climb",
+  "section": "precondition",
+  "index": 2,
+  "old": "(at ?from)",
+  "new": "(ishill ?from)",
+  "description": "climb :precondition[2] (at ?from) → (ishill ?from)"
+ },
+ "uses_negative_precondition": false,
+ "reference_sha256": "4550ad4adc44df8f444b2a37022d468428b78980d074f216fa4f29d18fe2dc28",
+ "mutant_sha256": "83069f57513eb66249e870fc7df56dfe36e94c6ee0f9adacc2507e9aecdbbbe0",
+ "all_reference_plans": {
+  "passed": 7,
+  "failed": 4,
+  "symptoms": {
+   "當場失敗": 4
+  }
+ },
+ "traces": [
+  {
+   "trace_id": "S1",
+   "plan_id": "train_problem0",
+   "ok": true,
+   "plan_length": 15
+  },
+  {
+   "trace_id": "S2",
+   "plan_id": "train_problem1",
+   "ok": true,
+   "plan_length": 13
+  },
+  {
+   "trace_id": "F1",
+   "plan_id": "test_problem3",
+   "ok": false,
+   "plan_length": 10,
+   "symptom": "當場失敗",
+   "fail_step": 5,
+   "fail_where": "precondition",
+   "fail_action": "climb",
+   "unmet": [
+    "(ishill r2_c0)"
+   ]
+  },
+  {
+   "trace_id": "F2",
+   "plan_id": "test_problem5",
+   "ok": false,
+   "plan_length": 10,
+   "symptom": "當場失敗",
+   "fail_step": 5,
+   "fail_where": "precondition",
+   "fail_action": "climb",
+   "unmet": [
+    "(ishill r2_c0)"
+   ]
+  }
+ ]
+}

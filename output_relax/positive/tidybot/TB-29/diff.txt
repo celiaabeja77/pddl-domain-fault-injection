@@ -1,0 +1,12 @@
+--- reference/domain.pddl
++++ TB-29/domain.pddl
+@@ -84,8 +84,7 @@
+                       (above ?dy ?cy)
+                       (base-pos ?r ?x ?cy)
+                       (not (base-obstacle ?x ?dy)))
+-   :effect       (and (not (base-pos ?r ?x ?cy)) (base-pos ?r ?x ?dy)
+-                      (not (base-obstacle ?x ?cy)) (base-obstacle ?x ?dy))
++   :effect       (and (not (base-pos ?r ?x ?cy)) (base-pos ?r ?x ?dy) (base-obstacle ?x ?dy))
+    )
+ 
+   (:action base-down

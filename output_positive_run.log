@@ -1,0 +1,52 @@
+
+===== maze =====
+步驟1 讀入：4 個動作、11 個 predicate、41 條參考計畫
+步驟2～5 列出 152 個變異體，其中合格 80 個
+步驟6～7 選出 30 個案例，寫到 C:\Users\USER\Documents\ChatGPT\PDDL ontology\fault_injection\output\maze
+
+===== rovers =====
+步驟1 讀入：9 個動作、25 個 predicate、38 條參考計畫
+步驟2～5 列出 311 個變異體，其中合格 79 個
+步驟6～7 選出 30 個案例，寫到 C:\Users\USER\Documents\ChatGPT\PDDL ontology\fault_injection\output\rovers
+
+===== driverlog =====
+步驟1 讀入：6 個動作、10 個 predicate、20 條參考計畫
+步驟2～5 列出 391 個變異體，其中合格 52 個
+步驟6～7 選出 30 個案例，寫到 C:\Users\USER\Documents\ChatGPT\PDDL ontology\fault_injection\output\driverlog
+
+===== tpp =====
+步驟1 讀入：4 個動作、7 個 predicate、30 條參考計畫
+步驟2～5 列出 135 個變異體，其中合格 21 個
+步驟6～7 選出 21 個案例，寫到 C:\Users\USER\Documents\ChatGPT\PDDL ontology\fault_injection\output\tpp
+
+===== miconic =====
+步驟1 讀入：4 個動作、8 個 predicate、150 條參考計畫
+步驟2～5 列出 99 個變異體，其中合格 19 個
+步驟6～7 選出 19 個案例，寫到 C:\Users\USER\Documents\ChatGPT\PDDL ontology\fault_injection\output\miconic
+
+===== hiking =====
+步驟1 讀入：2 個動作、6 個 predicate、11 條參考計畫
+步驟2～5 列出 42 個變異體，其中合格 13 個
+步驟6～7 選出 13 個案例，寫到 C:\Users\USER\Documents\ChatGPT\PDDL ontology\fault_injection\output\hiking
+
+===== freecell =====
+步驟1 讀入：10 個動作、11 個 predicate、73 條參考計畫
+步驟2～5 列出 1546 個變異體，其中合格 821 個
+步驟6～7 選出 30 個案例，寫到 C:\Users\USER\Documents\ChatGPT\PDDL ontology\fault_injection\output\freecell
+
+===== barman =====
+步驟1 讀入：12 個動作、15 個 predicate、19 條參考計畫
+步驟2～5 列出 297 個變異體，其中合格 23 個
+步驟6～7 選出 23 個案例，寫到 C:\Users\USER\Documents\ChatGPT\PDDL ontology\fault_injection\output\barman
+
+===== childsnack =====
+步驟1 讀入：6 個動作、13 個 predicate、6 條參考計畫
+步驟2～5 列出 93 個變異體，其中合格 0 個
+步驟6～7 選出 0 個案例，寫到 C:\Users\USER\Documents\ChatGPT\PDDL ontology\fault_injection\output\childsnack
+
+===== tidybot =====
+步驟1 讀入：30 個動作、24 個 predicate、8 條參考計畫
+步驟2～5 列出 1675 個變異體，其中合格 534 個
+步驟6～7 選出 30 個案例，寫到 C:\Users\USER\Documents\ChatGPT\PDDL ontology\fault_injection\output\tidybot
+
+完成。總表：C:\Users\USER\Documents\ChatGPT\PDDL ontology\fault_injection\output\CASES.md；統計：C:\Users\USER\Documents\ChatGPT\PDDL ontology\fault_injection\output\summary.md

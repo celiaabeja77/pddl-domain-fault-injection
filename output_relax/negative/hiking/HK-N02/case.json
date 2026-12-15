@@ -1,0 +1,49 @@
+{
+ "case": "HK-N02",
+ "mutation": {
+  "mutant_id": "DEL-PRE#1",
+  "operator": "DEL-PRE",
+  "operator_name": "刪前提",
+  "direction": "變寬鬆",
+  "group": "relax",
+  "note": "",
+  "action": "walk",
+  "section": "precondition",
+  "index": 1,
+  "old": "(not (ishill ?to))",
+  "new": null,
+  "description": "walk :precondition[1] (not (ishill ?to)) → 刪除"
+ },
+ "traces": [
+  {
+   "trace_id": "N1",
+   "problem": "test/problem3.pddl",
+   "method": "改寫成規劃題目（Lin 2025）",
+   "plan_length": 10,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 5,
+    "fail_action": "walk",
+    "unmet": [
+     "not (ishill r3_c0)"
+    ]
+   }
+  },
+  {
+   "trace_id": "N2",
+   "problem": "test/problem5.pddl",
+   "method": "改寫成規劃題目（Lin 2025）",
+   "plan_length": 10,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 5,
+    "fail_action": "walk",
+    "unmet": [
+     "not (ishill r3_c0)"
+    ]
+   }
+  }
+ ]
+}

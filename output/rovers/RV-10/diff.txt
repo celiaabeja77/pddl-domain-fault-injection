@@ -1,0 +1,11 @@
+--- reference/domain.pddl
++++ RV-10/domain.pddl
+@@ -60,7 +60,7 @@
+ :parameters (?x - rover ?y - store)
+ :precondition (and (store_of ?y ?x) (full ?y)
+ 		)
+-:effect (and (not (full ?y)) (empty ?y)
++:effect (and (not (full ?y))
+ 	)
+ )
+ 

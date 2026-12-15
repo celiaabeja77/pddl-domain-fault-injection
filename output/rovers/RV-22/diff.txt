@@ -1,0 +1,11 @@
+--- reference/domain.pddl
++++ RV-22/domain.pddl
+@@ -58,7 +58,7 @@
+ 
+ (:action drop
+ :parameters (?x - rover ?y - store)
+-:precondition (and (store_of ?y ?x) (full ?y)
++:precondition (and (not (store_of ?y ?x)) (full ?y)
+ 		)
+ :effect (and (not (full ?y)) (empty ?y)
+ 	)

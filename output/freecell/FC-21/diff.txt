@@ -1,0 +1,11 @@
+--- reference/domain.pddl
++++ FC-21/domain.pddl
+@@ -138,7 +138,7 @@
+ 			  (cellspace ?cells)
+ 			  (successor ?cells ?ncells))
+ 	   :effect (and
+-		    (incell ?card) 
++		    (not (incell ?card)) 
+ 		    (clear ?oldcard)
+ 		    (cellspace ?ncells)
+ 		    (not (on ?card ?oldcard))

@@ -1,0 +1,11 @@
+--- reference/domain.pddl
++++ BM-N12/domain.pddl
+@@ -132,7 +132,7 @@
+                               (cocktail-part1 ?b ?d1)
+ 			      (cocktail-part2 ?b ?d2)
+ 			      (unshaked ?s))			      
+-           :effect (and (not (unshaked ?s))
++           :effect (and
+ 		        (not (contains ?s ?d1))
+                         (not (contains ?s ?d2))
+ 	   	   	(shaked ?s)

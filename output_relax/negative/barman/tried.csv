@@ -1,0 +1,97 @@
+﻿mutant_id,operator,change,problem,result,method
+DEL-PRE#3,DEL-PRE,leave :precondition[1] (holding ?h ?c) → 刪除,test/p3-10-4-13.pddl,反例,直接規劃
+DEL-PRE#3,DEL-PRE,leave :precondition[1] (holding ?h ?c) → 刪除,test/p5-10-4-13.pddl,反例,直接規劃
+DEL-PRE#5,DEL-PRE,fill-shot :precondition[2] (handempty ?h2) → 刪除,test/p3-10-4-13.pddl,反例,直接規劃
+DEL-PRE#5,DEL-PRE,fill-shot :precondition[2] (handempty ?h2) → 刪除,test/p5-10-4-13.pddl,反例,直接規劃
+DEL-PRE#42,DEL-PRE,shake :precondition[4] (contains ?s ?d2) → 刪除,test/p3-10-4-13.pddl,反例,直接規劃
+DEL-PRE#42,DEL-PRE,shake :precondition[4] (contains ?s ?d2) → 刪除,test/p5-10-4-13.pddl,反例,直接規劃
+DEL-PRE#7,DEL-PRE,fill-shot :precondition[4] (empty ?s) → 刪除,test/p3-10-4-13.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-PRE#7,DEL-PRE,fill-shot :precondition[4] (empty ?s) → 刪除,test/p5-10-4-13.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-PRE#7,DEL-PRE,fill-shot :precondition[4] (empty ?s) → 刪除,test/p2-10-4-13.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-PRE#7,DEL-PRE,fill-shot :precondition[4] (empty ?s) → 刪除,test/p4-11-4-14.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-PRE#7,DEL-PRE,fill-shot :precondition[4] (empty ?s) → 刪除,test/p2-11-4-15.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-PRE#7,DEL-PRE,fill-shot :precondition[4] (empty ?s) → 刪除,test/p3-11-4-15.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-PRE#23,DEL-PRE,pour-shot-to-clean-shaker :precondition[4] (clean ?d) → 刪除,test/p3-10-4-13.pddl,反例,直接規劃
+DEL-PRE#23,DEL-PRE,pour-shot-to-clean-shaker :precondition[4] (clean ?d) → 刪除,test/p5-10-4-13.pddl,反例,直接規劃
+DEL-PRE#18,DEL-PRE,clean-shot :precondition[3] (empty ?s) → 刪除,test/p3-10-4-13.pddl,反例,直接規劃
+DEL-PRE#18,DEL-PRE,clean-shot :precondition[3] (empty ?s) → 刪除,test/p5-10-4-13.pddl,反例,直接規劃
+ADD-ADD#88,ADD-ADD,shake :effect[6] 新增 → (cocktail-part1 ?b ?d1),test/p3-10-4-13.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#88,ADD-ADD,shake :effect[6] 新增 → (cocktail-part1 ?b ?d1),test/p5-10-4-13.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#88,ADD-ADD,shake :effect[6] 新增 → (cocktail-part1 ?b ?d1),test/p2-10-4-13.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#88,ADD-ADD,shake :effect[6] 新增 → (cocktail-part1 ?b ?d1),test/p4-11-4-14.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#88,ADD-ADD,shake :effect[6] 新增 → (cocktail-part1 ?b ?d1),test/p2-11-4-15.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#88,ADD-ADD,shake :effect[6] 新增 → (cocktail-part1 ?b ?d1),test/p3-11-4-15.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#73,ADD-ADD,clean-shaker :effect[2] 新增 → (handempty ?h1),test/p3-10-4-13.pddl,反例,直接規劃
+ADD-ADD#73,ADD-ADD,clean-shaker :effect[2] 新增 → (handempty ?h1),test/p5-10-4-13.pddl,反例,直接規劃
+ADD-ADD#86,ADD-ADD,shake :effect[6] 新增 → (used ?s ?d1),test/p3-10-4-13.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#86,ADD-ADD,shake :effect[6] 新增 → (used ?s ?d1),test/p5-10-4-13.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#86,ADD-ADD,shake :effect[6] 新增 → (used ?s ?d1),test/p2-10-4-13.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#86,ADD-ADD,shake :effect[6] 新增 → (used ?s ?d1),test/p4-11-4-14.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#86,ADD-ADD,shake :effect[6] 新增 → (used ?s ?d1),test/p2-11-4-15.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#86,ADD-ADD,shake :effect[6] 新增 → (used ?s ?d1),test/p3-11-4-15.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#107,ADD-ADD,pour-shaker-to-shot :effect[6] 新增 → (shaked ?s),test/p3-10-4-13.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#107,ADD-ADD,pour-shaker-to-shot :effect[6] 新增 → (shaked ?s),test/p5-10-4-13.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#107,ADD-ADD,pour-shaker-to-shot :effect[6] 新增 → (shaked ?s),test/p2-10-4-13.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#107,ADD-ADD,pour-shaker-to-shot :effect[6] 新增 → (shaked ?s),test/p4-11-4-14.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#107,ADD-ADD,pour-shaker-to-shot :effect[6] 新增 → (shaked ?s),test/p2-11-4-15.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#107,ADD-ADD,pour-shaker-to-shot :effect[6] 新增 → (shaked ?s),test/p3-11-4-15.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#42,ADD-ADD,pour-shot-to-clean-shaker :effect[9] 新增 → (next ?l1 ?l),test/p3-10-4-13.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#42,ADD-ADD,pour-shot-to-clean-shaker :effect[9] 新增 → (next ?l1 ?l),test/p5-10-4-13.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#42,ADD-ADD,pour-shot-to-clean-shaker :effect[9] 新增 → (next ?l1 ?l),test/p2-10-4-13.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#42,ADD-ADD,pour-shot-to-clean-shaker :effect[9] 新增 → (next ?l1 ?l),test/p4-11-4-14.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#42,ADD-ADD,pour-shot-to-clean-shaker :effect[9] 新增 → (next ?l1 ?l),test/p2-11-4-15.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#42,ADD-ADD,pour-shot-to-clean-shaker :effect[9] 新增 → (next ?l1 ?l),test/p3-11-4-15.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#57,ADD-ADD,pour-shot-to-used-shaker :effect[6] 新增 → (next ?l1 ?l),test/p3-10-4-13.pddl,反例,直接規劃
+ADD-ADD#57,ADD-ADD,pour-shot-to-used-shaker :effect[6] 新增 → (next ?l1 ?l),test/p5-10-4-13.pddl,反例,直接規劃
+ADD-ADD#63,ADD-ADD,empty-shaker :effect[6] 新增 → (clean ?s),test/p3-10-4-13.pddl,反例,直接規劃
+ADD-ADD#63,ADD-ADD,empty-shaker :effect[6] 新增 → (clean ?s),test/p5-10-4-13.pddl,反例,直接規劃
+ADD-ADD#18,ADD-ADD,refill-shot :effect[3] 新增 → (dispenses ?d ?i),test/p3-10-4-13.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#18,ADD-ADD,refill-shot :effect[3] 新增 → (dispenses ?d ?i),test/p5-10-4-13.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#18,ADD-ADD,refill-shot :effect[3] 新增 → (dispenses ?d ?i),test/p2-10-4-13.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#18,ADD-ADD,refill-shot :effect[3] 新增 → (dispenses ?d ?i),test/p4-11-4-14.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#18,ADD-ADD,refill-shot :effect[3] 新增 → (dispenses ?d ?i),test/p2-11-4-15.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#18,ADD-ADD,refill-shot :effect[3] 新增 → (dispenses ?d ?i),test/p3-11-4-15.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#31,ADD-ADD,pour-shot-to-clean-shaker :effect[9] 新增 → (ontable ?s),test/p3-10-4-13.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#31,ADD-ADD,pour-shot-to-clean-shaker :effect[9] 新增 → (ontable ?s),test/p5-10-4-13.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#31,ADD-ADD,pour-shot-to-clean-shaker :effect[9] 新增 → (ontable ?s),test/p2-10-4-13.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#31,ADD-ADD,pour-shot-to-clean-shaker :effect[9] 新增 → (ontable ?s),test/p4-11-4-14.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#31,ADD-ADD,pour-shot-to-clean-shaker :effect[9] 新增 → (ontable ?s),test/p2-11-4-15.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#31,ADD-ADD,pour-shot-to-clean-shaker :effect[9] 新增 → (ontable ?s),test/p3-11-4-15.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#7,ADD-ADD,fill-shot :effect[5] 新增 → (holding ?h2 ?s),test/p3-10-4-13.pddl,反例,直接規劃
+ADD-ADD#7,ADD-ADD,fill-shot :effect[5] 新增 → (holding ?h2 ?s),test/p5-10-4-13.pddl,反例,直接規劃
+ADD-ADD#60,ADD-ADD,empty-shaker :effect[6] 新增 → (ontable ?s),test/p3-10-4-13.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#60,ADD-ADD,empty-shaker :effect[6] 新增 → (ontable ?s),test/p5-10-4-13.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#60,ADD-ADD,empty-shaker :effect[6] 新增 → (ontable ?s),test/p2-10-4-13.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#60,ADD-ADD,empty-shaker :effect[6] 新增 → (ontable ?s),test/p4-11-4-14.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#60,ADD-ADD,empty-shaker :effect[6] 新增 → (ontable ?s),test/p2-11-4-15.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#60,ADD-ADD,empty-shaker :effect[6] 新增 → (ontable ?s),test/p3-11-4-15.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#99,ADD-ADD,pour-shaker-to-shot :effect[6] 新增 → (clean ?s),test/p3-10-4-13.pddl,反例,直接規劃
+ADD-ADD#99,ADD-ADD,pour-shaker-to-shot :effect[6] 新增 → (clean ?s),test/p5-10-4-13.pddl,反例,直接規劃
+DEL-DEL#22,DEL-DEL,pour-shaker-to-shot :effect[2] (not (empty ?d)) → 刪除,test/p3-10-4-13.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#22,DEL-DEL,pour-shaker-to-shot :effect[2] (not (empty ?d)) → 刪除,test/p5-10-4-13.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#22,DEL-DEL,pour-shaker-to-shot :effect[2] (not (empty ?d)) → 刪除,test/p2-10-4-13.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#22,DEL-DEL,pour-shaker-to-shot :effect[2] (not (empty ?d)) → 刪除,test/p4-11-4-14.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#22,DEL-DEL,pour-shaker-to-shot :effect[2] (not (empty ?d)) → 刪除,test/p2-11-4-15.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#22,DEL-DEL,pour-shaker-to-shot :effect[2] (not (empty ?d)) → 刪除,test/p3-11-4-15.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#21,DEL-DEL,pour-shaker-to-shot :effect[1] (not (clean ?d)) → 刪除,test/p3-10-4-13.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#21,DEL-DEL,pour-shaker-to-shot :effect[1] (not (clean ?d)) → 刪除,test/p5-10-4-13.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#21,DEL-DEL,pour-shaker-to-shot :effect[1] (not (clean ?d)) → 刪除,test/p2-10-4-13.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#21,DEL-DEL,pour-shaker-to-shot :effect[1] (not (clean ?d)) → 刪除,test/p4-11-4-14.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#21,DEL-DEL,pour-shaker-to-shot :effect[1] (not (clean ?d)) → 刪除,test/p2-11-4-15.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#21,DEL-DEL,pour-shaker-to-shot :effect[1] (not (clean ?d)) → 刪除,test/p3-11-4-15.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#12,DEL-DEL,pour-shot-to-clean-shaker :effect[7] (not (shaker-level ?d ?l)) → 刪除,test/p3-10-4-13.pddl,反例,直接規劃
+DEL-DEL#12,DEL-DEL,pour-shot-to-clean-shaker :effect[7] (not (shaker-level ?d ?l)) → 刪除,test/p5-10-4-13.pddl,反例,直接規劃
+DEL-DEL#18,DEL-DEL,shake :effect[1] (not (unshaked ?s)) → 刪除,test/p3-10-4-13.pddl,反例,直接規劃
+DEL-DEL#18,DEL-DEL,shake :effect[1] (not (unshaked ?s)) → 刪除,test/p5-10-4-13.pddl,反例,直接規劃
+DEL-DEL#15,DEL-DEL,empty-shaker :effect[1] (not (shaked ?s)) → 刪除,test/p3-10-4-13.pddl,反例,直接規劃
+DEL-DEL#15,DEL-DEL,empty-shaker :effect[1] (not (shaked ?s)) → 刪除,test/p5-10-4-13.pddl,反例,直接規劃
+DEL-DEL#23,DEL-DEL,pour-shaker-to-shot :effect[5] (not (shaker-level ?s ?l)) → 刪除,test/p3-10-4-13.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#23,DEL-DEL,pour-shaker-to-shot :effect[5] (not (shaker-level ?s ?l)) → 刪除,test/p5-10-4-13.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#23,DEL-DEL,pour-shaker-to-shot :effect[5] (not (shaker-level ?s ?l)) → 刪除,test/p2-10-4-13.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#23,DEL-DEL,pour-shaker-to-shot :effect[5] (not (shaker-level ?s ?l)) → 刪除,test/p4-11-4-14.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#23,DEL-DEL,pour-shaker-to-shot :effect[5] (not (shaker-level ?s ?l)) → 刪除,test/p2-11-4-15.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#23,DEL-DEL,pour-shaker-to-shot :effect[5] (not (shaker-level ?s ?l)) → 刪除,test/p3-11-4-15.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#17,DEL-DEL,empty-shaker :effect[4] (not (contains ?s ?b)) → 刪除,test/p3-10-4-13.pddl,反例,直接規劃
+DEL-DEL#17,DEL-DEL,empty-shaker :effect[4] (not (contains ?s ?b)) → 刪除,test/p5-10-4-13.pddl,反例,直接規劃
+DEL-DEL#3,DEL-DEL,leave :effect[1] (not (holding ?h ?c)) → 刪除,test/p3-10-4-13.pddl,反例,直接規劃
+DEL-DEL#3,DEL-DEL,leave :effect[1] (not (holding ?h ?c)) → 刪除,test/p5-10-4-13.pddl,反例,直接規劃

@@ -1,0 +1,69 @@
+{
+ "case": "TP-27",
+ "mutation": {
+  "mutant_id": "NEG#19",
+  "operator": "NEG",
+  "operator_name": "條件改成否定",
+  "direction": "兩者皆可能",
+  "group": "main",
+  "note": "",
+  "action": "unload",
+  "section": "effect",
+  "index": 1,
+  "old": "(loaded ?g ?t ?l1)",
+  "new": "(not (loaded ?g ?t ?l1))",
+  "description": "unload :effect[1] (loaded ?g ?t ?l1) → (not (loaded ?g ?t ?l1))"
+ },
+ "uses_negative_precondition": false,
+ "reference_sha256": "4013ca7d095008157584306b57143d0e341d040af8d2a5327b341f64be07cb3e",
+ "mutant_sha256": "9fbc864363618859b0f0648b770b5ffcd6696c93457c510a425cdd09c780576d",
+ "all_reference_plans": {
+  "passed": 8,
+  "failed": 22,
+  "symptoms": {
+   "延後失敗": 22
+  }
+ },
+ "traces": [
+  {
+   "trace_id": "S1",
+   "plan_id": "test_p01",
+   "ok": true,
+   "plan_length": 5
+  },
+  {
+   "trace_id": "S2",
+   "plan_id": "test_p02",
+   "ok": true,
+   "plan_length": 8
+  },
+  {
+   "trace_id": "F1",
+   "plan_id": "test_p06",
+   "ok": false,
+   "plan_length": 29,
+   "symptom": "延後失敗",
+   "fail_step": 26,
+   "fail_where": "precondition",
+   "fail_action": "load",
+   "unmet": [
+    "(loaded goods2 truck2 level0)"
+   ],
+   "steps_after_mutated_action": 4
+  },
+  {
+   "trace_id": "F2",
+   "plan_id": "test_p07",
+   "ok": false,
+   "plan_length": 46,
+   "symptom": "延後失敗",
+   "fail_step": 27,
+   "fail_where": "precondition",
+   "fail_action": "load",
+   "unmet": [
+    "(loaded goods7 truck2 level0)"
+   ],
+   "steps_after_mutated_action": 4
+  }
+ ]
+}

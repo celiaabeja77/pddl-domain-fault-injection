@@ -1,0 +1,69 @@
+{
+ "case": "TB-02",
+ "mutation": {
+  "mutant_id": "ADD-ADD#42",
+  "operator": "ADD-ADD",
+  "operator_name": "多加新增效果",
+  "direction": "變寬鬆",
+  "group": "relax",
+  "note": "",
+  "action": "base-down",
+  "section": "effect",
+  "index": 5,
+  "old": null,
+  "new": "(gripper-obstacle ?x ?dy)",
+  "description": "base-down :effect[5] 新增 → (gripper-obstacle ?x ?dy)"
+ },
+ "uses_negative_precondition": false,
+ "reference_sha256": "cffdec9b94ef4e2e3eb1ca86fd26ccc436d2cee5c40604167ed3c4991f0fd7ad",
+ "mutant_sha256": "9046e5ce4b52677b57b83c30b435d180a6255855563034b0f898e858daa6c733",
+ "all_reference_plans": {
+  "passed": 4,
+  "failed": 4,
+  "symptoms": {
+   "延後失敗": 4
+  }
+ },
+ "traces": [
+  {
+   "trace_id": "S1",
+   "plan_id": "test_p02",
+   "ok": true,
+   "plan_length": 74
+  },
+  {
+   "trace_id": "S2",
+   "plan_id": "test_p04",
+   "ok": true,
+   "plan_length": 24
+  },
+  {
+   "trace_id": "F1",
+   "plan_id": "test_p01",
+   "ok": false,
+   "plan_length": 91,
+   "symptom": "延後失敗",
+   "fail_step": 8,
+   "fail_where": "precondition",
+   "fail_action": "gripper-up",
+   "unmet": [
+    "not (gripper-obstacle x2 y2)"
+   ],
+   "steps_after_mutated_action": 2
+  },
+  {
+   "trace_id": "F2",
+   "plan_id": "test_p03",
+   "ok": false,
+   "plan_length": 47,
+   "symptom": "延後失敗",
+   "fail_step": 23,
+   "fail_where": "precondition",
+   "fail_action": "gripper-left",
+   "unmet": [
+    "not (gripper-obstacle x2 y1)"
+   ],
+   "steps_after_mutated_action": 8
+  }
+ ]
+}

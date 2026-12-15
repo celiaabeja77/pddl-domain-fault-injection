@@ -1,0 +1,49 @@
+{
+ "case": "TP-N02",
+ "mutation": {
+  "mutant_id": "DEL-PRE#3",
+  "operator": "DEL-PRE",
+  "operator_name": "刪前提",
+  "direction": "變寬鬆",
+  "group": "relax",
+  "note": "",
+  "action": "load",
+  "section": "precondition",
+  "index": 1,
+  "old": "(at ?t ?m)",
+  "new": null,
+  "description": "load :precondition[1] (at ?t ?m) → 刪除"
+ },
+ "traces": [
+  {
+   "trace_id": "N1",
+   "problem": "test/p01.pddl",
+   "method": "直接規劃",
+   "plan_length": 5,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 4,
+    "fail_action": "load",
+    "unmet": [
+     "(at truck1 market1)"
+    ]
+   }
+  },
+  {
+   "trace_id": "N2",
+   "problem": "test/p02.pddl",
+   "method": "直接規劃",
+   "plan_length": 8,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 5,
+    "fail_action": "load",
+    "unmet": [
+     "(at truck1 market1)"
+    ]
+   }
+  }
+ ]
+}

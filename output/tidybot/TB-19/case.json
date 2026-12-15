@@ -1,0 +1,67 @@
+{
+ "case": "TB-19",
+ "mutation": {
+  "mutant_id": "REP-PARAM#401",
+  "operator": "REP-PARAM",
+  "operator_name": "換參數",
+  "direction": "兩者皆可能",
+  "group": "main",
+  "note": "換一個",
+  "action": "gripper-down",
+  "section": "precondition",
+  "index": 7,
+  "old": "(sum-y ?basey ?dgyrel ?dgyabs)",
+  "new": "(sum-y ?cgyabs ?dgyrel ?dgyabs)",
+  "description": "gripper-down :precondition[7] (sum-y ?basey ?dgyrel ?dgyabs) → (sum-y ?cgyabs ?dgyrel ?dgyabs)（換一個）"
+ },
+ "uses_negative_precondition": false,
+ "reference_sha256": "cffdec9b94ef4e2e3eb1ca86fd26ccc436d2cee5c40604167ed3c4991f0fd7ad",
+ "mutant_sha256": "7aab93b6cc8472ee1ef519e98bcf35959165535ece8d90e982bd944ae1ea086b",
+ "all_reference_plans": {
+  "passed": 4,
+  "failed": 4,
+  "symptoms": {
+   "當場失敗": 4
+  }
+ },
+ "traces": [
+  {
+   "trace_id": "S1",
+   "plan_id": "test_p02",
+   "ok": true,
+   "plan_length": 74
+  },
+  {
+   "trace_id": "S2",
+   "plan_id": "test_p04",
+   "ok": true,
+   "plan_length": 24
+  },
+  {
+   "trace_id": "F1",
+   "plan_id": "test_p01",
+   "ok": false,
+   "plan_length": 91,
+   "symptom": "當場失敗",
+   "fail_step": 12,
+   "fail_where": "precondition",
+   "fail_action": "gripper-down",
+   "unmet": [
+    "(sum-y y2 yrel0 y3)"
+   ]
+  },
+  {
+   "trace_id": "F2",
+   "plan_id": "test_p03",
+   "ok": false,
+   "plan_length": 47,
+   "symptom": "當場失敗",
+   "fail_step": 27,
+   "fail_where": "precondition",
+   "fail_action": "gripper-down",
+   "unmet": [
+    "(sum-y y1 yrel0 y2)"
+   ]
+  }
+ ]
+}

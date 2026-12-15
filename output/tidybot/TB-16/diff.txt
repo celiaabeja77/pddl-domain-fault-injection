@@ -1,0 +1,11 @@
+--- reference/domain.pddl
++++ TB-16/domain.pddl
+@@ -280,7 +280,7 @@
+                       (sum-y ?basey ?gyrel ?gyabs)
+                       (gripper-empty ?r)
+                       (leftof ?gxabs ?ox)
+-                      (not (object-done ?o)) (object-pos ?o ?ox ?gyabs))
++                      (not (object-done ?o)) (object-pos ?o ?basex ?gyabs))
+    :effect       (and (not (object-pos ?o ?ox ?gyabs))
+                       (not (gripper-obstacle ?ox ?gyabs))
+                       (not (gripper-empty ?r))

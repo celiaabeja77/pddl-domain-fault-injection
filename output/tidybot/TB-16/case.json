@@ -1,0 +1,67 @@
+{
+ "case": "TB-16",
+ "mutation": {
+  "mutant_id": "REP-PARAM#478",
+  "operator": "REP-PARAM",
+  "operator_name": "換參數",
+  "direction": "兩者皆可能",
+  "group": "main",
+  "note": "換一個",
+  "action": "get-right",
+  "section": "precondition",
+  "index": 9,
+  "old": "(object-pos ?o ?ox ?gyabs)",
+  "new": "(object-pos ?o ?basex ?gyabs)",
+  "description": "get-right :precondition[9] (object-pos ?o ?ox ?gyabs) → (object-pos ?o ?basex ?gyabs)（換一個）"
+ },
+ "uses_negative_precondition": false,
+ "reference_sha256": "cffdec9b94ef4e2e3eb1ca86fd26ccc436d2cee5c40604167ed3c4991f0fd7ad",
+ "mutant_sha256": "8227000542144d41fa37c2fef402a627b45938b9f06489bd61d4475fd6da7432",
+ "all_reference_plans": {
+  "passed": 3,
+  "failed": 5,
+  "symptoms": {
+   "當場失敗": 5
+  }
+ },
+ "traces": [
+  {
+   "trace_id": "S1",
+   "plan_id": "test_p02",
+   "ok": true,
+   "plan_length": 74
+  },
+  {
+   "trace_id": "S2",
+   "plan_id": "test_p04",
+   "ok": true,
+   "plan_length": 24
+  },
+  {
+   "trace_id": "F1",
+   "plan_id": "test_p01",
+   "ok": false,
+   "plan_length": 91,
+   "symptom": "當場失敗",
+   "fail_step": 25,
+   "fail_where": "precondition",
+   "fail_action": "get-right",
+   "unmet": [
+    "(object-pos object1 x3 y1)"
+   ]
+  },
+  {
+   "trace_id": "F2",
+   "plan_id": "test_p03",
+   "ok": false,
+   "plan_length": 47,
+   "symptom": "當場失敗",
+   "fail_step": 6,
+   "fail_where": "precondition",
+   "fail_action": "get-right",
+   "unmet": [
+    "(object-pos object0 x1 y1)"
+   ]
+  }
+ ]
+}

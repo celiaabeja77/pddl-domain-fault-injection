@@ -1,0 +1,11 @@
+--- reference/domain.pddl
++++ MC-10/domain.pddl
+@@ -54,7 +54,7 @@
+ (:action down
+   :parameters (?f1 ?f2)
+   :precondition (and (floor ?f1) (floor ?f2) (lift-at ?f1) (above ?f2 ?f1))
+-  :effect (and (lift-at ?f2) (not (lift-at ?f1))))
++  :effect (and (lift-at ?f2) (not (lift-at ?f1)) (not (above ?f2 ?f1))))
+ )
+ 
+ 

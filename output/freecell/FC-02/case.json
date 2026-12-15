@@ -1,0 +1,67 @@
+{
+ "case": "FC-02",
+ "mutation": {
+  "mutant_id": "ADD-PRE#534",
+  "operator": "ADD-PRE",
+  "operator_name": "多加前提",
+  "direction": "變嚴格",
+  "group": "main",
+  "note": "",
+  "action": "sendtohome",
+  "section": "precondition",
+  "index": 9,
+  "old": null,
+  "new": "(value ?oldcard ?vcard)",
+  "description": "sendtohome :precondition[9] 新增 → (value ?oldcard ?vcard)"
+ },
+ "uses_negative_precondition": false,
+ "reference_sha256": "de0daea291594ef5dc25e49e42b3f73cf7cb2a3bfa8491906635589868007089",
+ "mutant_sha256": "f3dea0553857ede755e84fc97ea55e343de03fa5956b5c885d0cd241c3d3194f",
+ "all_reference_plans": {
+  "passed": 2,
+  "failed": 71,
+  "symptoms": {
+   "當場失敗": 71
+  }
+ },
+ "traces": [
+  {
+   "trace_id": "S1",
+   "plan_id": "test_probfreecell-2-1",
+   "ok": true,
+   "plan_length": 9
+  },
+  {
+   "trace_id": "S2",
+   "plan_id": "test_probfreecell-2-5",
+   "ok": true,
+   "plan_length": 9
+  },
+  {
+   "trace_id": "F1",
+   "plan_id": "test_p01",
+   "ok": false,
+   "plan_length": 8,
+   "symptom": "當場失敗",
+   "fail_step": 1,
+   "fail_where": "precondition",
+   "fail_action": "sendtohome",
+   "unmet": [
+    "(value spade2 n1)"
+   ]
+  },
+  {
+   "trace_id": "F2",
+   "plan_id": "test_p02",
+   "ok": false,
+   "plan_length": 15,
+   "symptom": "當場失敗",
+   "fail_step": 3,
+   "fail_where": "precondition",
+   "fail_action": "sendtohome",
+   "unmet": [
+    "(value diamond3 n2)"
+   ]
+  }
+ ]
+}

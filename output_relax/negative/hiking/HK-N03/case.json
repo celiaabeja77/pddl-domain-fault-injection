@@ -1,0 +1,49 @@
+{
+ "case": "HK-N03",
+ "mutation": {
+  "mutant_id": "DEL-PRE#8",
+  "operator": "DEL-PRE",
+  "operator_name": "刪前提",
+  "direction": "變寬鬆",
+  "group": "relax",
+  "note": "",
+  "action": "climb",
+  "section": "precondition",
+  "index": 4,
+  "old": "(not (iswater ?from))",
+  "new": null,
+  "description": "climb :precondition[4] (not (iswater ?from)) → 刪除"
+ },
+ "traces": [
+  {
+   "trace_id": "N1",
+   "problem": "test/problem3.pddl",
+   "method": "改寫成規劃題目（Lin 2025）",
+   "plan_length": 12,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 7,
+    "fail_action": "climb",
+    "unmet": [
+     "not (iswater r3_c1)"
+    ]
+   }
+  },
+  {
+   "trace_id": "N2",
+   "problem": "test/problem5.pddl",
+   "method": "改寫成規劃題目（Lin 2025）",
+   "plan_length": 12,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 7,
+    "fail_action": "climb",
+    "unmet": [
+     "not (iswater r3_c1)"
+    ]
+   }
+  }
+ ]
+}

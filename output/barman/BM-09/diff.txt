@@ -1,0 +1,12 @@
+--- reference/domain.pddl
++++ BM-09/domain.pddl
+@@ -53,8 +53,7 @@
+ 	   		      (dispenses ?d ?i)
+                               (empty ?s)
+ 			      (used ?s ?i))
+-           :effect (and (not (empty ?s))
+-                        (contains ?s ?i)))
++           :effect (and (not (empty ?s))))
+ 
+   (:action empty-shot
+            :parameters (?h - hand ?p - shot ?b - beverage)

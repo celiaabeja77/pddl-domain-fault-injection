@@ -1,0 +1,11 @@
+--- reference/domain.pddl
++++ FC-13/domain.pddl
+@@ -195,7 +195,7 @@
+ 		      (clear ?oldcard)
+ 		      (not (on ?card ?oldcard))
+                       (not (home ?homecard))
+-		      (not (clear ?card))))
++		      (not (clear ?card)) (not (colspace ?vhomecard))))
+ 
+ (:action sendtohome-b
+ 	 :parameters (?card ?suit ?vcard ?homecard

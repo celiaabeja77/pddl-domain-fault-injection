@@ -1,0 +1,69 @@
+{
+ "case": "TB-06",
+ "mutation": {
+  "mutant_id": "ADD-ADD#289",
+  "operator": "ADD-ADD",
+  "operator_name": "多加新增效果",
+  "direction": "變寬鬆",
+  "group": "relax",
+  "note": "",
+  "action": "gripper-left",
+  "section": "effect",
+  "index": 5,
+  "old": null,
+  "new": "(base-obstacle ?dgxabs ?gyabs)",
+  "description": "gripper-left :effect[5] 新增 → (base-obstacle ?dgxabs ?gyabs)"
+ },
+ "uses_negative_precondition": false,
+ "reference_sha256": "cffdec9b94ef4e2e3eb1ca86fd26ccc436d2cee5c40604167ed3c4991f0fd7ad",
+ "mutant_sha256": "7732988e62872049b6fde841bd16d1e3de87761d670c69f195b612b490bcdae7",
+ "all_reference_plans": {
+  "passed": 3,
+  "failed": 5,
+  "symptoms": {
+   "延後失敗": 5
+  }
+ },
+ "traces": [
+  {
+   "trace_id": "S1",
+   "plan_id": "test_p03",
+   "ok": true,
+   "plan_length": 47
+  },
+  {
+   "trace_id": "S2",
+   "plan_id": "test_p04",
+   "ok": true,
+   "plan_length": 24
+  },
+  {
+   "trace_id": "F1",
+   "plan_id": "test_p01",
+   "ok": false,
+   "plan_length": 91,
+   "symptom": "延後失敗",
+   "fail_step": 20,
+   "fail_where": "precondition",
+   "fail_action": "base-up",
+   "unmet": [
+    "not (base-obstacle x2 y2)"
+   ],
+   "steps_after_mutated_action": 6
+  },
+  {
+   "trace_id": "F2",
+   "plan_id": "test_p02",
+   "ok": false,
+   "plan_length": 74,
+   "symptom": "延後失敗",
+   "fail_step": 27,
+   "fail_where": "precondition",
+   "fail_action": "base-left",
+   "unmet": [
+    "not (base-obstacle x5 y4)"
+   ],
+   "steps_after_mutated_action": 11
+  }
+ ]
+}

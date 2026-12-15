@@ -1,0 +1,69 @@
+{
+ "case": "TP-10",
+ "mutation": {
+  "mutant_id": "DEL-ADD#6",
+  "operator": "DEL-ADD",
+  "operator_name": "刪新增效果",
+  "direction": "變嚴格",
+  "group": "main",
+  "note": "",
+  "action": "buy",
+  "section": "effect",
+  "index": 1,
+  "old": "(on-sale ?g ?m ?l1)",
+  "new": null,
+  "description": "buy :effect[1] (on-sale ?g ?m ?l1) → 刪除"
+ },
+ "uses_negative_precondition": false,
+ "reference_sha256": "4013ca7d095008157584306b57143d0e341d040af8d2a5327b341f64be07cb3e",
+ "mutant_sha256": "53fdc4b380d430e513aa5bb1a612c06a787a38c229a081656fb5e429a2ecb3a7",
+ "all_reference_plans": {
+  "passed": 5,
+  "failed": 25,
+  "symptoms": {
+   "延後失敗": 25
+  }
+ },
+ "traces": [
+  {
+   "trace_id": "S1",
+   "plan_id": "test_p01",
+   "ok": true,
+   "plan_length": 5
+  },
+  {
+   "trace_id": "S2",
+   "plan_id": "test_p02",
+   "ok": true,
+   "plan_length": 8
+  },
+  {
+   "trace_id": "F1",
+   "plan_id": "test_p06",
+   "ok": false,
+   "plan_length": 29,
+   "symptom": "延後失敗",
+   "fail_step": 25,
+   "fail_where": "precondition",
+   "fail_action": "buy",
+   "unmet": [
+    "(on-sale goods2 market1 level1)"
+   ],
+   "steps_after_mutated_action": 12
+  },
+  {
+   "trace_id": "F2",
+   "plan_id": "test_p07",
+   "ok": false,
+   "plan_length": 46,
+   "symptom": "延後失敗",
+   "fail_step": 26,
+   "fail_where": "precondition",
+   "fail_action": "buy",
+   "unmet": [
+    "(on-sale goods7 market1 level1)"
+   ],
+   "steps_after_mutated_action": 11
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "case": "TB-N09",
+ "mutation": {
+  "mutant_id": "DEL-DEL#60",
+  "operator": "DEL-DEL",
+  "operator_name": "刪刪除效果",
+  "direction": "變寬鬆",
+  "group": "relax",
+  "note": "",
+  "action": "put-down",
+  "section": "effect",
+  "index": 1,
+  "old": "(not (holding ?r ?o))",
+  "new": null,
+  "description": "put-down :effect[1] (not (holding ?r ?o)) → 刪除"
+ },
+ "traces": [
+  {
+   "trace_id": "N1",
+   "problem": "test/p05.pddl",
+   "method": "直接規劃",
+   "plan_length": 57,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 20,
+    "fail_action": "put-right",
+    "unmet": [
+     "(holding pr2 object1)"
+    ]
+   }
+  },
+  {
+   "trace_id": "N2",
+   "problem": "test/p03.pddl",
+   "method": "直接規劃",
+   "plan_length": 39,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 19,
+    "fail_action": "put-down",
+    "unmet": [
+     "(holding pr2 object0)"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "case": "MZ-N11",
+ "mutation": {
+  "mutant_id": "DEL-DEL#1",
+  "operator": "DEL-DEL",
+  "operator_name": "刪刪除效果",
+  "direction": "變寬鬆",
+  "group": "relax",
+  "note": "",
+  "action": "move-up",
+  "section": "effect",
+  "index": 1,
+  "old": "(not (at ?p ?from))",
+  "new": null,
+  "description": "move-up :effect[1] (not (at ?p ?from)) → 刪除"
+ },
+ "traces": [
+  {
+   "trace_id": "N1",
+   "problem": "train/problem8.pddl",
+   "method": "改寫成規劃題目（Lin 2025）",
+   "plan_length": 2,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 2,
+    "fail_action": "move-left",
+    "unmet": [
+     "(at player-1 loc-4-5)"
+    ]
+   }
+  },
+  {
+   "trace_id": "N2",
+   "problem": "train/problem5.pddl",
+   "method": "改寫成規劃題目（Lin 2025）",
+   "plan_length": 7,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 6,
+    "fail_action": "move-right",
+    "unmet": [
+     "(at player-1 loc-5-2)"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+--- reference/domain.pddl
++++ HK-07/domain.pddl
+@@ -27,7 +27,7 @@
+     (isHill ?to)
+     (at ?from)
+     (adjacent ?from ?to)
+-    (not (isWater ?from)))
++    (not (isWater ?from)) (at ?to))
+   :effect (and (at ?to) (not (at ?from)))
+ )
+ 

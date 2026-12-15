@@ -1,0 +1,11 @@
+--- reference/domain.pddl
++++ DL-14/domain.pddl
+@@ -78,7 +78,7 @@
+    (and (DRIVER ?driver) (LOCATION ?loc-from) (LOCATION ?loc-to)
+ 	(at ?driver ?loc-from) (path ?loc-from ?loc-to))
+   :effect
+-   (and (not (at ?driver ?loc-from)) (at ?driver ?loc-to)))
++   (and (not (at ?driver ?loc-from)) (at ?driver ?loc-to) (not (path ?loc-from ?loc-to))))
+ 
+  
+ )

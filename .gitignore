@@ -1,0 +1,13 @@
+# Python 暫存
+__pycache__/
+*.pyc
+
+# 舊版結果和中間產物（只留在本機，不上傳）
+output_v1_16cases/
+output_v2_6types/
+output_negative/
+output_negative_v1/
+output_negative_parts/
+output_relax_parts/
+output_relax_parts_v1_randomwalk/
+output_relax/negative_v1_randomwalk/

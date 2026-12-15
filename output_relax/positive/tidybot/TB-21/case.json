@@ -1,0 +1,69 @@
+{
+ "case": "TB-21",
+ "mutation": {
+  "mutant_id": "DEL-DEL#31",
+  "operator": "DEL-DEL",
+  "operator_name": "刪刪除效果",
+  "direction": "變寬鬆",
+  "group": "relax",
+  "note": "",
+  "action": "gripper-up",
+  "section": "effect",
+  "index": 3,
+  "old": "(not (gripper-obstacle ?gxabs ?cgyabs))",
+  "new": null,
+  "description": "gripper-up :effect[3] (not (gripper-obstacle ?gxabs ?cgyabs)) → 刪除"
+ },
+ "uses_negative_precondition": false,
+ "reference_sha256": "cffdec9b94ef4e2e3eb1ca86fd26ccc436d2cee5c40604167ed3c4991f0fd7ad",
+ "mutant_sha256": "2ff886d2f39bba74687b0b028d89cc516685ea73cc66506c917b7ece843714cd",
+ "all_reference_plans": {
+  "passed": 3,
+  "failed": 5,
+  "symptoms": {
+   "延後失敗": 5
+  }
+ },
+ "traces": [
+  {
+   "trace_id": "S1",
+   "plan_id": "test_p04",
+   "ok": true,
+   "plan_length": 24
+  },
+  {
+   "trace_id": "S2",
+   "plan_id": "test_p05",
+   "ok": true,
+   "plan_length": 64
+  },
+  {
+   "trace_id": "F1",
+   "plan_id": "test_p01",
+   "ok": false,
+   "plan_length": 91,
+   "symptom": "延後失敗",
+   "fail_step": 27,
+   "fail_where": "precondition",
+   "fail_action": "gripper-down",
+   "unmet": [
+    "not (gripper-obstacle x4 y2)"
+   ],
+   "steps_after_mutated_action": 3
+  },
+  {
+   "trace_id": "F2",
+   "plan_id": "test_p02",
+   "ok": false,
+   "plan_length": 74,
+   "symptom": "延後失敗",
+   "fail_step": 43,
+   "fail_where": "precondition",
+   "fail_action": "put-down",
+   "unmet": [
+    "not (gripper-obstacle x5 y5)"
+   ],
+   "steps_after_mutated_action": 6
+  }
+ ]
+}

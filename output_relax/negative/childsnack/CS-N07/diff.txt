@@ -1,0 +1,11 @@
+--- reference/domain.pddl
++++ CS-N07/domain.pddl
+@@ -65,7 +65,7 @@
+ 		   (not (at_kitchen_content ?c))
+ 		   (at_kitchen_sandwich ?s)
+                    (not (notexist ?s))
+-		   ))
++		    (no_gluten_sandwich ?s)))
+ 
+ 
+ (:action put_on_tray

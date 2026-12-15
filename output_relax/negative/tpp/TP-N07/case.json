@@ -1,0 +1,50 @@
+{
+ "case": "TP-N07",
+ "mutation": {
+  "mutant_id": "ADD-ADD#8",
+  "operator": "ADD-ADD",
+  "operator_name": "多加新增效果",
+  "direction": "變寬鬆",
+  "group": "relax",
+  "note": "",
+  "action": "load",
+  "section": "effect",
+  "index": 5,
+  "old": null,
+  "new": "(stored ?g ?l2)",
+  "description": "load :effect[5] 新增 → (stored ?g ?l2)"
+ },
+ "traces": [
+  {
+   "trace_id": "N1",
+   "problem": "test/p01.pddl",
+   "method": "直接規劃",
+   "plan_length": 3,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "goal",
+    "fail_step": 4,
+    "fail_action": null,
+    "unmet": [
+     "(stored goods1 level1)"
+    ]
+   }
+  },
+  {
+   "trace_id": "N2",
+   "problem": "test/p02.pddl",
+   "method": "直接規劃",
+   "plan_length": 5,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "goal",
+    "fail_step": 6,
+    "fail_action": null,
+    "unmet": [
+     "(stored goods1 level1)",
+     "(stored goods2 level1)"
+    ]
+   }
+  }
+ ]
+}

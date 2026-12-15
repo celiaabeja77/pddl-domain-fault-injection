@@ -1,0 +1,49 @@
+{
+ "case": "CS-N13",
+ "mutation": {
+  "mutant_id": "DEL-DEL#8",
+  "operator": "DEL-DEL",
+  "operator_name": "刪刪除效果",
+  "direction": "變寬鬆",
+  "group": "relax",
+  "note": "",
+  "action": "serve_sandwich_no_gluten",
+  "section": "effect",
+  "index": 1,
+  "old": "(not (ontray ?s ?t))",
+  "new": null,
+  "description": "serve_sandwich_no_gluten :effect[1] (not (ontray ?s ?t)) → 刪除"
+ },
+ "traces": [
+  {
+   "trace_id": "N1",
+   "problem": "test/child-snack_pfile05.pddl",
+   "method": "直接規劃",
+   "plan_length": 35,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 5,
+    "fail_action": "serve_sandwich_no_gluten",
+    "unmet": [
+     "(ontray sandw9 tray3)"
+    ]
+   }
+  },
+  {
+   "trace_id": "N2",
+   "problem": "test/child-snack_pfile05-2.pddl",
+   "method": "直接規劃",
+   "plan_length": 36,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 6,
+    "fail_action": "serve_sandwich_no_gluten",
+    "unmet": [
+     "(ontray sandw9 tray3)"
+    ]
+   }
+  }
+ ]
+}

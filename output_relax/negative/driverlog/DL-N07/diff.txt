@@ -1,0 +1,11 @@
+--- reference/domain.pddl
++++ DL-N07/domain.pddl
+@@ -67,7 +67,7 @@
+    (at ?truck ?loc-from)
+    (driving ?driver ?truck) (link ?loc-from ?loc-to))
+   :effect
+-   (and (not (at ?truck ?loc-from)) (at ?truck ?loc-to)))
++   (and (not (at ?truck ?loc-from)) (at ?truck ?loc-to) (obj ?truck)))
+ 
+ (:action WALK
+   :parameters

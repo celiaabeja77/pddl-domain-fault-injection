@@ -1,0 +1,11 @@
+--- reference/domain.pddl
++++ RV-29/domain.pddl
+@@ -78,7 +78,7 @@
+  :parameters (?r - rover ?p - waypoint ?o - objective ?i - camera ?m - mode)
+  :precondition (and (calibrated ?i ?r)
+ 			 (on_board ?i ?r)
+-                      (equipped_for_imaging ?r)
++                      (equipped_for_soil_analysis ?r)
+                       (supports ?i ?m)
+ 			  (visible_from ?o ?p)
+                      (at ?r ?p)

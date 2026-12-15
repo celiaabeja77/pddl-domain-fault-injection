@@ -1,0 +1,10 @@
+--- reference/domain.pddl
++++ TB-N05/domain.pddl
+@@ -383,7 +383,6 @@
+    :precondition (and (parked ?r)
+                       (base-pos ?r ?basex ?basey)
+                       (gripper-rel ?r ?gxrel ?gyrel)
+-                      (sum-x ?basex ?gxrel ?gxabs)
+                       (sum-y ?basey ?gyrel ?gyabs)
+                       (holding ?r ?o)
+                       (above ?oy ?gyabs)

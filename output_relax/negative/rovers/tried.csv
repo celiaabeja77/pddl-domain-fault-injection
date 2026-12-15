@@ -1,0 +1,110 @@
+﻿mutant_id,operator,change,problem,result,method
+DEL-PRE#4,DEL-PRE,navigate :precondition[4] (visible ?y ?z) → 刪除,test/p02.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-PRE#4,DEL-PRE,navigate :precondition[4] (visible ?y ?z) → 刪除,test/p01.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-PRE#4,DEL-PRE,navigate :precondition[4] (visible ?y ?z) → 刪除,test/p03.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-PRE#4,DEL-PRE,navigate :precondition[4] (visible ?y ?z) → 刪除,test/p04.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-PRE#4,DEL-PRE,navigate :precondition[4] (visible ?y ?z) → 刪除,test/p05.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-PRE#4,DEL-PRE,navigate :precondition[4] (visible ?y ?z) → 刪除,test/p06.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-PRE#33,DEL-PRE,communicate_soil_data :precondition[6] (channel_free ?l) → 刪除,test/p02.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-PRE#33,DEL-PRE,communicate_soil_data :precondition[6] (channel_free ?l) → 刪除,test/p01.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-PRE#33,DEL-PRE,communicate_soil_data :precondition[6] (channel_free ?l) → 刪除,test/p03.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-PRE#33,DEL-PRE,communicate_soil_data :precondition[6] (channel_free ?l) → 刪除,test/p04.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-PRE#33,DEL-PRE,communicate_soil_data :precondition[6] (channel_free ?l) → 刪除,test/p05.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-PRE#33,DEL-PRE,communicate_soil_data :precondition[6] (channel_free ?l) → 刪除,test/p06.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-PRE#3,DEL-PRE,navigate :precondition[3] (at ?x ?y) → 刪除,test/p02.pddl,反例,改寫成規劃題目（Lin 2025）
+DEL-PRE#3,DEL-PRE,navigate :precondition[3] (at ?x ?y) → 刪除,test/p01.pddl,反例,直接規劃
+DEL-PRE#16,DEL-PRE,drop :precondition[2] (full ?y) → 刪除,test/p02.pddl,反例,改寫成規劃題目（Lin 2025）
+DEL-PRE#16,DEL-PRE,drop :precondition[2] (full ?y) → 刪除,test/p01.pddl,反例,改寫成規劃題目（Lin 2025）
+DEL-PRE#1,DEL-PRE,navigate :precondition[1] (can_traverse ?x ?y ?z) → 刪除,test/p02.pddl,反例,改寫成規劃題目（Lin 2025）
+DEL-PRE#1,DEL-PRE,navigate :precondition[1] (can_traverse ?x ?y ?z) → 刪除,test/p01.pddl,反例,直接規劃
+DEL-PRE#25,DEL-PRE,take_image :precondition[4] (supports ?i ?m) → 刪除,test/p02.pddl,反例,改寫成規劃題目（Lin 2025）
+DEL-PRE#25,DEL-PRE,take_image :precondition[4] (supports ?i ?m) → 刪除,test/p01.pddl,反例,改寫成規劃題目（Lin 2025）
+DEL-PRE#44,DEL-PRE,communicate_image_data :precondition[5] (available ?r) → 刪除,test/p02.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-PRE#44,DEL-PRE,communicate_image_data :precondition[5] (available ?r) → 刪除,test/p01.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-PRE#44,DEL-PRE,communicate_image_data :precondition[5] (available ?r) → 刪除,test/p03.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-PRE#44,DEL-PRE,communicate_image_data :precondition[5] (available ?r) → 刪除,test/p04.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-PRE#44,DEL-PRE,communicate_image_data :precondition[5] (available ?r) → 刪除,test/p05.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-PRE#44,DEL-PRE,communicate_image_data :precondition[5] (available ?r) → 刪除,test/p06.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-PRE#37,DEL-PRE,communicate_rock_data :precondition[4] (visible ?x ?y) → 刪除,test/p02.pddl,反例,改寫成規劃題目（Lin 2025）
+DEL-PRE#37,DEL-PRE,communicate_rock_data :precondition[4] (visible ?x ?y) → 刪除,test/p01.pddl,反例,改寫成規劃題目（Lin 2025）
+ADD-ADD#155,ADD-ADD,communicate_image_data :effect[6] 新增 → (at_lander ?l ?y),test/p02.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#155,ADD-ADD,communicate_image_data :effect[6] 新增 → (at_lander ?l ?y),test/p01.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#155,ADD-ADD,communicate_image_data :effect[6] 新增 → (at_lander ?l ?y),test/p03.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#155,ADD-ADD,communicate_image_data :effect[6] 新增 → (at_lander ?l ?y),test/p04.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#155,ADD-ADD,communicate_image_data :effect[6] 新增 → (at_lander ?l ?y),test/p05.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#155,ADD-ADD,communicate_image_data :effect[6] 新增 → (at_lander ?l ?y),test/p06.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#149,ADD-ADD,communicate_rock_data :effect[6] 新增 → (at_rock_sample ?p),test/p02.pddl,反例,改寫成規劃題目（Lin 2025）
+ADD-ADD#149,ADD-ADD,communicate_rock_data :effect[6] 新增 → (at_rock_sample ?p),test/p01.pddl,反例,改寫成規劃題目（Lin 2025）
+ADD-ADD#73,ADD-ADD,take_image :effect[3] 新增 → (visible_from ?o ?p),test/p02.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#73,ADD-ADD,take_image :effect[3] 新增 → (visible_from ?o ?p),test/p01.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#73,ADD-ADD,take_image :effect[3] 新增 → (visible_from ?o ?p),test/p03.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#73,ADD-ADD,take_image :effect[3] 新增 → (visible_from ?o ?p),test/p04.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#73,ADD-ADD,take_image :effect[3] 新增 → (visible_from ?o ?p),test/p05.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#73,ADD-ADD,take_image :effect[3] 新增 → (visible_from ?o ?p),test/p06.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#124,ADD-ADD,communicate_rock_data :effect[6] 新增 → (can_traverse ?r ?y ?p),test/p02.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#124,ADD-ADD,communicate_rock_data :effect[6] 新增 → (can_traverse ?r ?y ?p),test/p01.pddl,反例,改寫成規劃題目（Lin 2025）
+ADD-ADD#124,ADD-ADD,communicate_rock_data :effect[6] 新增 → (can_traverse ?r ?y ?p),test/p03.pddl,反例,改寫成規劃題目（Lin 2025）
+ADD-ADD#81,ADD-ADD,communicate_soil_data :effect[6] 新增 → (at_lander ?l ?y),test/p02.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#81,ADD-ADD,communicate_soil_data :effect[6] 新增 → (at_lander ?l ?y),test/p01.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#81,ADD-ADD,communicate_soil_data :effect[6] 新增 → (at_lander ?l ?y),test/p03.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#81,ADD-ADD,communicate_soil_data :effect[6] 新增 → (at_lander ?l ?y),test/p04.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#81,ADD-ADD,communicate_soil_data :effect[6] 新增 → (at_lander ?l ?y),test/p05.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#81,ADD-ADD,communicate_soil_data :effect[6] 新增 → (at_lander ?l ?y),test/p06.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#44,ADD-ADD,drop :effect[3] 新增 → (available ?x),test/p02.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#44,ADD-ADD,drop :effect[3] 新增 → (available ?x),test/p01.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#44,ADD-ADD,drop :effect[3] 新增 → (available ?x),test/p03.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#44,ADD-ADD,drop :effect[3] 新增 → (available ?x),test/p04.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#44,ADD-ADD,drop :effect[3] 新增 → (available ?x),test/p05.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#44,ADD-ADD,drop :effect[3] 新增 → (available ?x),test/p06.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#14,ADD-ADD,navigate :effect[3] 新增 → (communicated_soil_data ?z),test/p02.pddl,反例,直接規劃
+ADD-ADD#14,ADD-ADD,navigate :effect[3] 新增 → (communicated_soil_data ?z),test/p01.pddl,反例,直接規劃
+ADD-ADD#92,ADD-ADD,communicate_soil_data :effect[6] 新增 → (have_rock_analysis ?r ?x),test/p02.pddl,反例,直接規劃
+ADD-ADD#92,ADD-ADD,communicate_soil_data :effect[6] 新增 → (have_rock_analysis ?r ?x),test/p01.pddl,反例,直接規劃
+ADD-ADD#40,ADD-ADD,sample_rock :effect[5] 新增 → (store_of ?s ?x),test/p02.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#40,ADD-ADD,sample_rock :effect[5] 新增 → (store_of ?s ?x),test/p01.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#40,ADD-ADD,sample_rock :effect[5] 新增 → (store_of ?s ?x),test/p03.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#40,ADD-ADD,sample_rock :effect[5] 新增 → (store_of ?s ?x),test/p04.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#40,ADD-ADD,sample_rock :effect[5] 新增 → (store_of ?s ?x),test/p05.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#40,ADD-ADD,sample_rock :effect[5] 新增 → (store_of ?s ?x),test/p06.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+ADD-ADD#78,ADD-ADD,communicate_soil_data :effect[6] 新增 → (at ?r ?y),test/p02.pddl,反例,改寫成規劃題目（Lin 2025）
+ADD-ADD#78,ADD-ADD,communicate_soil_data :effect[6] 新增 → (at ?r ?y),test/p01.pddl,反例,改寫成規劃題目（Lin 2025）
+DEL-DEL#13,DEL-DEL,communicate_image_data :effect[2] (not (channel_free ?l)) → 刪除,test/p02.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#13,DEL-DEL,communicate_image_data :effect[2] (not (channel_free ?l)) → 刪除,test/p01.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#13,DEL-DEL,communicate_image_data :effect[2] (not (channel_free ?l)) → 刪除,test/p03.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#13,DEL-DEL,communicate_image_data :effect[2] (not (channel_free ?l)) → 刪除,test/p04.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#13,DEL-DEL,communicate_image_data :effect[2] (not (channel_free ?l)) → 刪除,test/p05.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#13,DEL-DEL,communicate_image_data :effect[2] (not (channel_free ?l)) → 刪除,test/p06.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#11,DEL-DEL,communicate_rock_data :effect[2] (not (channel_free ?l)) → 刪除,test/p02.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#11,DEL-DEL,communicate_rock_data :effect[2] (not (channel_free ?l)) → 刪除,test/p01.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#11,DEL-DEL,communicate_rock_data :effect[2] (not (channel_free ?l)) → 刪除,test/p03.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#11,DEL-DEL,communicate_rock_data :effect[2] (not (channel_free ?l)) → 刪除,test/p04.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#11,DEL-DEL,communicate_rock_data :effect[2] (not (channel_free ?l)) → 刪除,test/p05.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#11,DEL-DEL,communicate_rock_data :effect[2] (not (channel_free ?l)) → 刪除,test/p06.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#12,DEL-DEL,communicate_image_data :effect[1] (not (available ?r)) → 刪除,test/p02.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#12,DEL-DEL,communicate_image_data :effect[1] (not (available ?r)) → 刪除,test/p01.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#12,DEL-DEL,communicate_image_data :effect[1] (not (available ?r)) → 刪除,test/p03.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#12,DEL-DEL,communicate_image_data :effect[1] (not (available ?r)) → 刪除,test/p04.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#12,DEL-DEL,communicate_image_data :effect[1] (not (available ?r)) → 刪除,test/p05.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#12,DEL-DEL,communicate_image_data :effect[1] (not (available ?r)) → 刪除,test/p06.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#5,DEL-DEL,sample_rock :effect[4] (not (at_rock_sample ?p)) → 刪除,test/p02.pddl,反例,改寫成規劃題目（Lin 2025）
+DEL-DEL#5,DEL-DEL,sample_rock :effect[4] (not (at_rock_sample ?p)) → 刪除,test/p01.pddl,反例,改寫成規劃題目（Lin 2025）
+DEL-DEL#8,DEL-DEL,communicate_soil_data :effect[1] (not (available ?r)) → 刪除,test/p02.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#8,DEL-DEL,communicate_soil_data :effect[1] (not (available ?r)) → 刪除,test/p01.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#8,DEL-DEL,communicate_soil_data :effect[1] (not (available ?r)) → 刪除,test/p03.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#8,DEL-DEL,communicate_soil_data :effect[1] (not (available ?r)) → 刪除,test/p04.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#8,DEL-DEL,communicate_soil_data :effect[1] (not (available ?r)) → 刪除,test/p05.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#8,DEL-DEL,communicate_soil_data :effect[1] (not (available ?r)) → 刪除,test/p06.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#9,DEL-DEL,communicate_soil_data :effect[2] (not (channel_free ?l)) → 刪除,test/p02.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#9,DEL-DEL,communicate_soil_data :effect[2] (not (channel_free ?l)) → 刪除,test/p01.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#9,DEL-DEL,communicate_soil_data :effect[2] (not (channel_free ?l)) → 刪除,test/p03.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#9,DEL-DEL,communicate_soil_data :effect[2] (not (channel_free ?l)) → 刪除,test/p04.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#9,DEL-DEL,communicate_soil_data :effect[2] (not (channel_free ?l)) → 刪除,test/p05.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#9,DEL-DEL,communicate_soil_data :effect[2] (not (channel_free ?l)) → 刪除,test/p06.pddl,兩種方法都做不出來（時間內找不到，或根本沒有反例）,
+DEL-DEL#1,DEL-DEL,navigate :effect[1] (not (at ?x ?y)) → 刪除,test/p02.pddl,反例,改寫成規劃題目（Lin 2025）
+DEL-DEL#1,DEL-DEL,navigate :effect[1] (not (at ?x ?y)) → 刪除,test/p01.pddl,反例,直接規劃
+DEL-DEL#6,DEL-DEL,drop :effect[1] (not (full ?y)) → 刪除,test/p02.pddl,反例,改寫成規劃題目（Lin 2025）
+DEL-DEL#6,DEL-DEL,drop :effect[1] (not (full ?y)) → 刪除,test/p01.pddl,反例,改寫成規劃題目（Lin 2025）
+DEL-DEL#4,DEL-DEL,sample_rock :effect[1] (not (empty ?s)) → 刪除,test/p02.pddl,反例,直接規劃
+DEL-DEL#4,DEL-DEL,sample_rock :effect[1] (not (empty ?s)) → 刪除,test/p01.pddl,反例,直接規劃
+DEL-DEL#7,DEL-DEL,take_image :effect[2] (not (calibrated ?i ?r)) → 刪除,test/p02.pddl,反例,改寫成規劃題目（Lin 2025）
+DEL-DEL#7,DEL-DEL,take_image :effect[2] (not (calibrated ?i ?r)) → 刪除,test/p01.pddl,反例,改寫成規劃題目（Lin 2025）

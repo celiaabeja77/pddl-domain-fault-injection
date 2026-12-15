@@ -1,0 +1,11 @@
+--- reference/domain.pddl
++++ RV-01/domain.pddl
+@@ -67,7 +67,7 @@
+ (:action calibrate
+  :parameters (?r - rover ?i - camera ?t - objective ?w - waypoint)
+  :precondition (and (equipped_for_imaging ?r) (calibration_target ?i ?t) (at ?r ?w) (visible_from ?t ?w)(on_board ?i ?r)
+-		)
++		 (equipped_for_soil_analysis ?r))
+  :effect (calibrated ?i ?r) 
+ )
+ 

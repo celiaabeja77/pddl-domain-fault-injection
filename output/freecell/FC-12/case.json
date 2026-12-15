@@ -1,0 +1,69 @@
+{
+ "case": "FC-12",
+ "mutation": {
+  "mutant_id": "ADD-DEL#1108",
+  "operator": "ADD-DEL",
+  "operator_name": "多加刪除效果",
+  "direction": "變嚴格",
+  "group": "main",
+  "note": "",
+  "action": "colfromfreecell",
+  "section": "effect",
+  "index": 7,
+  "old": null,
+  "new": "(not (canstack ?card ?newcard))",
+  "description": "colfromfreecell :effect[7] 新增 → (not (canstack ?card ?newcard))"
+ },
+ "uses_negative_precondition": false,
+ "reference_sha256": "de0daea291594ef5dc25e49e42b3f73cf7cb2a3bfa8491906635589868007089",
+ "mutant_sha256": "1c9929fc21029fb0be4cbd4b423bde2f2b08dbf0a042b9f03e79883ee4471daa",
+ "all_reference_plans": {
+  "passed": 61,
+  "failed": 12,
+  "symptoms": {
+   "延後失敗": 12
+  }
+ },
+ "traces": [
+  {
+   "trace_id": "S1",
+   "plan_id": "test_p01",
+   "ok": true,
+   "plan_length": 8
+  },
+  {
+   "trace_id": "S2",
+   "plan_id": "test_p02",
+   "ok": true,
+   "plan_length": 15
+  },
+  {
+   "trace_id": "F1",
+   "plan_id": "test_p07",
+   "ok": false,
+   "plan_length": 53,
+   "symptom": "延後失敗",
+   "fail_step": 22,
+   "fail_where": "precondition",
+   "fail_action": "move-b",
+   "unmet": [
+    "(canstack club2 heart3)"
+   ],
+   "steps_after_mutated_action": 7
+  },
+  {
+   "trace_id": "F2",
+   "plan_id": "test_p11",
+   "ok": false,
+   "plan_length": 90,
+   "symptom": "延後失敗",
+   "fail_step": 51,
+   "fail_where": "precondition",
+   "fail_action": "move-b",
+   "unmet": [
+    "(canstack diamond3 club4)"
+   ],
+   "steps_after_mutated_action": 6
+  }
+ ]
+}

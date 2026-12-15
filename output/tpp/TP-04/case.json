@@ -1,0 +1,67 @@
+{
+ "case": "TP-04",
+ "mutation": {
+  "mutant_id": "ADD-PRE#43",
+  "operator": "ADD-PRE",
+  "operator_name": "多加前提",
+  "direction": "變嚴格",
+  "group": "main",
+  "note": "",
+  "action": "buy",
+  "section": "precondition",
+  "index": 6,
+  "old": null,
+  "new": "(loaded ?g ?t ?l1)",
+  "description": "buy :precondition[6] 新增 → (loaded ?g ?t ?l1)"
+ },
+ "uses_negative_precondition": false,
+ "reference_sha256": "4013ca7d095008157584306b57143d0e341d040af8d2a5327b341f64be07cb3e",
+ "mutant_sha256": "6ada5996d0ba51f72d4505974a4540728314f1b01d9cbc6a965b7351da84ae65",
+ "all_reference_plans": {
+  "passed": 5,
+  "failed": 25,
+  "symptoms": {
+   "當場失敗": 25
+  }
+ },
+ "traces": [
+  {
+   "trace_id": "S1",
+   "plan_id": "test_p01",
+   "ok": true,
+   "plan_length": 5
+  },
+  {
+   "trace_id": "S2",
+   "plan_id": "test_p02",
+   "ok": true,
+   "plan_length": 8
+  },
+  {
+   "trace_id": "F1",
+   "plan_id": "test_p06",
+   "ok": false,
+   "plan_length": 29,
+   "symptom": "當場失敗",
+   "fail_step": 3,
+   "fail_where": "precondition",
+   "fail_action": "buy",
+   "unmet": [
+    "(loaded goods6 truck2 level1)"
+   ]
+  },
+  {
+   "trace_id": "F2",
+   "plan_id": "test_p07",
+   "ok": false,
+   "plan_length": 46,
+   "symptom": "當場失敗",
+   "fail_step": 3,
+   "fail_where": "precondition",
+   "fail_action": "buy",
+   "unmet": [
+    "(loaded goods7 truck2 level1)"
+   ]
+  }
+ ]
+}
