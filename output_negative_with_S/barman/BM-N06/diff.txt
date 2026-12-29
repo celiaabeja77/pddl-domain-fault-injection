@@ -1,0 +1,11 @@
+--- reference/domain.pddl
++++ BM-N06/domain.pddl
+@@ -121,7 +121,7 @@
+            :precondition (and (holding ?h1 ?s)
+                               (handempty ?h2)
+                               (empty ?s))
+-           :effect (and (clean ?s)))
++           :effect (and (clean ?s) (handempty ?h1)))
+   
+   (:action shake
+   	   :parameters (?b - cocktail ?d1 ?d2 - ingredient ?s - shaker ?h1 ?h2 - hand)

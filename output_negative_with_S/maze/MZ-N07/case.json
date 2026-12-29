@@ -1,0 +1,49 @@
+{
+ "case": "MZ-N07",
+ "mutation": {
+  "mutant_id": "ADD-ADD#21",
+  "operator": "ADD-ADD",
+  "operator_name": "多加新增效果",
+  "direction": "變寬鬆",
+  "group": "relax",
+  "note": "",
+  "action": "move-left",
+  "section": "effect",
+  "index": 9,
+  "old": null,
+  "new": "(move-dir-up ?from ?to)",
+  "description": "move-left :effect[9] 新增 → (move-dir-up ?from ?to)"
+ },
+ "traces": [
+  {
+   "trace_id": "N1",
+   "problem": "train/problem8.pddl",
+   "method": "改寫成規劃題目（Lin 2025）",
+   "plan_length": 5,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 4,
+    "fail_action": "move-up",
+    "unmet": [
+     "(move-dir-up loc-4-4 loc-4-3)"
+    ]
+   }
+  },
+  {
+   "trace_id": "N2",
+   "problem": "train/problem5.pddl",
+   "method": "改寫成規劃題目（Lin 2025）",
+   "plan_length": 10,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 10,
+    "fail_action": "move-up",
+    "unmet": [
+     "(move-dir-up loc-5-5 loc-5-4)"
+    ]
+   }
+  }
+ ]
+}

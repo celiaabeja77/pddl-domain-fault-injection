@@ -1,0 +1,49 @@
+{
+ "case": "TB-N06",
+ "mutation": {
+  "mutant_id": "ADD-ADD#400",
+  "operator": "ADD-ADD",
+  "operator_name": "多加新增效果",
+  "direction": "變寬鬆",
+  "group": "relax",
+  "note": "",
+  "action": "gripper-up",
+  "section": "effect",
+  "index": 5,
+  "old": null,
+  "new": "(gripper-empty ?r)",
+  "description": "gripper-up :effect[5] 新增 → (gripper-empty ?r)"
+ },
+ "traces": [
+  {
+   "trace_id": "N1",
+   "problem": "test/p05.pddl",
+   "method": "直接規劃",
+   "plan_length": 54,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 16,
+    "fail_action": "get-right",
+    "unmet": [
+     "(gripper-empty pr2)"
+    ]
+   }
+  },
+  {
+   "trace_id": "N2",
+   "problem": "test/p08.pddl",
+   "method": "直接規劃",
+   "plan_length": 32,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 17,
+    "fail_action": "get-right",
+    "unmet": [
+     "(gripper-empty pr2)"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+--- reference/domain.pddl
++++ DL-N09/domain.pddl
+@@ -32,7 +32,7 @@
+    (and (OBJ ?obj) (TRUCK ?truck) (LOCATION ?loc)
+         (at ?truck ?loc) (in ?obj ?truck))
+   :effect
+-   (and (not (in ?obj ?truck)) (at ?obj ?loc)))
++   (and (at ?obj ?loc)))
+ 
+ (:action BOARD-TRUCK
+   :parameters

@@ -1,0 +1,49 @@
+{
+ "case": "RV-N11",
+ "mutation": {
+  "mutant_id": "DEL-DEL#5",
+  "operator": "DEL-DEL",
+  "operator_name": "刪刪除效果",
+  "direction": "變寬鬆",
+  "group": "relax",
+  "note": "",
+  "action": "sample_rock",
+  "section": "effect",
+  "index": 4,
+  "old": "(not (at_rock_sample ?p))",
+  "new": null,
+  "description": "sample_rock :effect[4] (not (at_rock_sample ?p)) → 刪除"
+ },
+ "traces": [
+  {
+   "trace_id": "N1",
+   "problem": "test/p02.pddl",
+   "method": "改寫成規劃題目（Lin 2025）",
+   "plan_length": 10,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 10,
+    "fail_action": "sample_rock",
+    "unmet": [
+     "(at_rock_sample waypoint0)"
+    ]
+   }
+  },
+  {
+   "trace_id": "N2",
+   "problem": "test/p01.pddl",
+   "method": "改寫成規劃題目（Lin 2025）",
+   "plan_length": 14,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 14,
+    "fail_action": "sample_rock",
+    "unmet": [
+     "(at_rock_sample waypoint3)"
+    ]
+   }
+  }
+ ]
+}

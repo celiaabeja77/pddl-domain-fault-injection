@@ -1,0 +1,11 @@
+--- reference/domain.pddl
++++ CS-N08/domain.pddl
+@@ -96,7 +96,7 @@
+ 			   (ontray ?s ?t)
+ 			   (at ?t ?p))
+ 	:effect (and (not (ontray ?s ?t))
+-		     (served ?c)))
++		     (served ?c) (at_kitchen_sandwich ?s)))
+ 
+ (:action move_tray
+ 	 :parameters (?t - tray ?p1 ?p2 - place)

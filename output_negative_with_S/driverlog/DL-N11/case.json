@@ -1,0 +1,49 @@
+{
+ "case": "DL-N11",
+ "mutation": {
+  "mutant_id": "DEL-DEL#5",
+  "operator": "DEL-DEL",
+  "operator_name": "刪刪除效果",
+  "direction": "變寬鬆",
+  "group": "relax",
+  "note": "",
+  "action": "disembark-truck",
+  "section": "effect",
+  "index": 1,
+  "old": "(not (driving ?driver ?truck))",
+  "new": null,
+  "description": "disembark-truck :effect[1] (not (driving ?driver ?truck)) → 刪除"
+ },
+ "traces": [
+  {
+   "trace_id": "N1",
+   "problem": "test/p01.pddl",
+   "method": "改寫成規劃題目（Lin 2025）",
+   "plan_length": 8,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 8,
+    "fail_action": "disembark-truck",
+    "unmet": [
+     "(driving driver1 truck1)"
+    ]
+   }
+  },
+  {
+   "trace_id": "N2",
+   "problem": "test/p02.pddl",
+   "method": "直接規劃",
+   "plan_length": 18,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 8,
+    "fail_action": "drive-truck",
+    "unmet": [
+     "(driving driver1 truck1)"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+--- reference/domain.pddl
++++ FC-N04/domain.pddl
+@@ -203,7 +203,6 @@
+ 	 :precondition (and (clear ?card) 
+ 			    (bottomcol ?card)
+ 			    (home ?homecard)
+-			    (suit ?card ?suit)
+ 			    (suit ?homecard ?suit)
+ 			    (value ?card ?vcard)
+ 			    (value ?homecard ?vhomecard)

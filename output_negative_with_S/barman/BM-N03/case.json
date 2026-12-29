@@ -1,0 +1,49 @@
+{
+ "case": "BM-N03",
+ "mutation": {
+  "mutant_id": "DEL-PRE#42",
+  "operator": "DEL-PRE",
+  "operator_name": "刪前提",
+  "direction": "變寬鬆",
+  "group": "relax",
+  "note": "",
+  "action": "shake",
+  "section": "precondition",
+  "index": 4,
+  "old": "(contains ?s ?d2)",
+  "new": null,
+  "description": "shake :precondition[4] (contains ?s ?d2) → 刪除"
+ },
+ "traces": [
+  {
+   "trace_id": "N1",
+   "problem": "test/p3-10-4-13.pddl",
+   "method": "直接規劃",
+   "plan_length": 120,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 19,
+    "fail_action": "shake",
+    "unmet": [
+     "(contains shaker1 ingredient3)"
+    ]
+   }
+  },
+  {
+   "trace_id": "N2",
+   "problem": "test/p5-10-4-13.pddl",
+   "method": "直接規劃",
+   "plan_length": 143,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 19,
+    "fail_action": "shake",
+    "unmet": [
+     "(contains shaker1 ingredient4)"
+    ]
+   }
+  }
+ ]
+}

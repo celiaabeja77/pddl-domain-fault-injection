@@ -1,0 +1,49 @@
+{
+ "case": "MC-N11",
+ "mutation": {
+  "mutant_id": "DEL-DEL#3",
+  "operator": "DEL-DEL",
+  "operator_name": "刪刪除效果",
+  "direction": "變寬鬆",
+  "group": "relax",
+  "note": "",
+  "action": "down",
+  "section": "effect",
+  "index": 2,
+  "old": "(not (lift-at ?f1))",
+  "new": null,
+  "description": "down :effect[2] (not (lift-at ?f1)) → 刪除"
+ },
+ "traces": [
+  {
+   "trace_id": "N1",
+   "problem": "test/s1-0.pddl",
+   "method": "改寫成規劃題目（Lin 2025）",
+   "plan_length": 5,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 5,
+    "fail_action": "board",
+    "unmet": [
+     "(lift-at f1)"
+    ]
+   }
+  },
+  {
+   "trace_id": "N2",
+   "problem": "test/s1-4.pddl",
+   "method": "改寫成規劃題目（Lin 2025）",
+   "plan_length": 5,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 5,
+    "fail_action": "board",
+    "unmet": [
+     "(lift-at f1)"
+    ]
+   }
+  }
+ ]
+}

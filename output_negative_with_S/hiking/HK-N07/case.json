@@ -1,0 +1,49 @@
+{
+ "case": "HK-N07",
+ "mutation": {
+  "mutant_id": "ADD-ADD#4",
+  "operator": "ADD-ADD",
+  "operator_name": "多加新增效果",
+  "direction": "變寬鬆",
+  "group": "relax",
+  "note": "",
+  "action": "walk",
+  "section": "effect",
+  "index": 3,
+  "old": null,
+  "new": "(ishill ?to)",
+  "description": "walk :effect[3] 新增 → (ishill ?to)"
+ },
+ "traces": [
+  {
+   "trace_id": "N1",
+   "problem": "test/problem3.pddl",
+   "method": "改寫成規劃題目（Lin 2025）",
+   "plan_length": 12,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 11,
+    "fail_action": "climb",
+    "unmet": [
+     "(ishill r6_c1)"
+    ]
+   }
+  },
+  {
+   "trace_id": "N2",
+   "problem": "test/problem5.pddl",
+   "method": "改寫成規劃題目（Lin 2025）",
+   "plan_length": 12,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 11,
+    "fail_action": "climb",
+    "unmet": [
+     "(ishill r6_c1)"
+    ]
+   }
+  }
+ ]
+}

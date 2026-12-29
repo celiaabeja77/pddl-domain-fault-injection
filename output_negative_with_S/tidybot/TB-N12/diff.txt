@@ -1,0 +1,10 @@
+--- reference/domain.pddl
++++ TB-N12/domain.pddl
+@@ -301,7 +301,6 @@
+                       (not (object-done ?o)) (object-pos ?o ?gxabs ?oy))
+    :effect       (and (not (object-pos ?o ?gxabs ?oy))
+                       (not (gripper-obstacle ?gxabs ?oy))
+-                      (not (gripper-empty ?r))
+                       (holding ?r ?o))
+    )
+   

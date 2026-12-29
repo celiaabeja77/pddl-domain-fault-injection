@@ -1,0 +1,49 @@
+{
+ "case": "TP-N08",
+ "mutation": {
+  "mutant_id": "ADD-ADD#67",
+  "operator": "ADD-ADD",
+  "operator_name": "多加新增效果",
+  "direction": "變寬鬆",
+  "group": "relax",
+  "note": "",
+  "action": "buy",
+  "section": "effect",
+  "index": 5,
+  "old": null,
+  "new": "(next ?l4 ?l2)",
+  "description": "buy :effect[5] 新增 → (next ?l4 ?l2)"
+ },
+ "traces": [
+  {
+   "trace_id": "N1",
+   "problem": "test/p01.pddl",
+   "method": "改寫成規劃題目（Lin 2025）",
+   "plan_length": 5,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 3,
+    "fail_action": "load",
+    "unmet": [
+     "(next level1 level1)"
+    ]
+   }
+  },
+  {
+   "trace_id": "N2",
+   "problem": "test/p02.pddl",
+   "method": "改寫成規劃題目（Lin 2025）",
+   "plan_length": 8,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 3,
+    "fail_action": "buy",
+    "unmet": [
+     "(next level1 level1)"
+    ]
+   }
+  }
+ ]
+}

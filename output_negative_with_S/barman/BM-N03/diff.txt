@@ -1,0 +1,10 @@
+--- reference/domain.pddl
++++ BM-N03/domain.pddl
+@@ -128,7 +128,6 @@
+            :precondition (and (holding ?h1 ?s)
+                               (handempty ?h2)
+ 			      (contains ?s ?d1)
+-                              (contains ?s ?d2)
+                               (cocktail-part1 ?b ?d1)
+ 			      (cocktail-part2 ?b ?d2)
+ 			      (unshaked ?s))			      

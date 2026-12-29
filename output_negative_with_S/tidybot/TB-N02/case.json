@@ -1,0 +1,49 @@
+{
+ "case": "TB-N02",
+ "mutation": {
+  "mutant_id": "DEL-PRE#67",
+  "operator": "DEL-PRE",
+  "operator_name": "刪前提",
+  "direction": "變寬鬆",
+  "group": "relax",
+  "note": "",
+  "action": "gripper-right",
+  "section": "precondition",
+  "index": 5,
+  "old": "(sum-x ?basex ?cgxrel ?cgxabs)",
+  "new": null,
+  "description": "gripper-right :precondition[5] (sum-x ?basex ?cgxrel ?cgxabs) → 刪除"
+ },
+ "traces": [
+  {
+   "trace_id": "N1",
+   "problem": "test/p05.pddl",
+   "method": "直接規劃",
+   "plan_length": 56,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 15,
+    "fail_action": "gripper-right",
+    "unmet": [
+     "(sum-x x1 xrel0 x3)"
+    ]
+   }
+  },
+  {
+   "trace_id": "N2",
+   "problem": "test/p04.pddl",
+   "method": "直接規劃",
+   "plan_length": 24,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 16,
+    "fail_action": "gripper-right",
+    "unmet": [
+     "(sum-x x5 xrel0 x0)"
+    ]
+   }
+  }
+ ]
+}

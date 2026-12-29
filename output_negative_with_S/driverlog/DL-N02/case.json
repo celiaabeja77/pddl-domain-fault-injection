@@ -1,0 +1,49 @@
+{
+ "case": "DL-N02",
+ "mutation": {
+  "mutant_id": "DEL-PRE#4",
+  "operator": "DEL-PRE",
+  "operator_name": "刪前提",
+  "direction": "變寬鬆",
+  "group": "relax",
+  "note": "",
+  "action": "load-truck",
+  "section": "precondition",
+  "index": 4,
+  "old": "(at ?truck ?loc)",
+  "new": null,
+  "description": "load-truck :precondition[4] (at ?truck ?loc) → 刪除"
+ },
+ "traces": [
+  {
+   "trace_id": "N1",
+   "problem": "test/p01.pddl",
+   "method": "改寫成規劃題目（Lin 2025）",
+   "plan_length": 11,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 8,
+    "fail_action": "load-truck",
+    "unmet": [
+     "(at truck1 s0)"
+    ]
+   }
+  },
+  {
+   "trace_id": "N2",
+   "problem": "test/p02.pddl",
+   "method": "直接規劃",
+   "plan_length": 19,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 4,
+    "fail_action": "load-truck",
+    "unmet": [
+     "(at truck1 s1)"
+    ]
+   }
+  }
+ ]
+}

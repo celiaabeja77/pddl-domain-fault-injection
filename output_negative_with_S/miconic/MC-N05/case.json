@@ -1,0 +1,49 @@
+{
+ "case": "MC-N05",
+ "mutation": {
+  "mutant_id": "DEL-PRE#17",
+  "operator": "DEL-PRE",
+  "operator_name": "刪前提",
+  "direction": "變寬鬆",
+  "group": "relax",
+  "note": "",
+  "action": "down",
+  "section": "precondition",
+  "index": 4,
+  "old": "(above ?f2 ?f1)",
+  "new": null,
+  "description": "down :precondition[4] (above ?f2 ?f1) → 刪除"
+ },
+ "traces": [
+  {
+   "trace_id": "N1",
+   "problem": "test/s1-0.pddl",
+   "method": "直接規劃",
+   "plan_length": 4,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 1,
+    "fail_action": "down",
+    "unmet": [
+     "(above f1 f0)"
+    ]
+   }
+  },
+  {
+   "trace_id": "N2",
+   "problem": "test/s1-4.pddl",
+   "method": "直接規劃",
+   "plan_length": 4,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 1,
+    "fail_action": "down",
+    "unmet": [
+     "(above f1 f0)"
+    ]
+   }
+  }
+ ]
+}

@@ -11,6 +11,8 @@
 | **正例** | 在正確 Domain 上走得完的計畫。放到錯誤 Domain 上，有的成功（S1、S2）、有的失敗（F1、F2） | 變嚴格：錯誤 Domain 允許的事比正確的少 | `output/`、`output_relax/positive/` |
 | **反例** | 在錯誤 Domain 上走得完、在正確 Domain 上走不完的計畫（N1、N2） | 變寬鬆：錯誤 Domain 允許的事比正確的多 | `output_relax/negative/` |
 
+反例題目另外有一份補上成功計畫（S1、S2）的版本，放在 `output_negative_with_S/`，給 SBFL 用。
+
 正例和反例分開存放，兩邊用同一套變異體編號（例如 `DEL-PRE#16`），要對照時靠編號就能對起來。
 
 ## 9 種錯誤
@@ -207,6 +209,7 @@ python-up show_steps.py --domain miconic --mutant "REP-PARAM#28" --neg-mutant "D
 | `mutation_operators.py` | 9 種錯誤的定義和分組、怎麼列出改法、怎麼只改一小段文字、靜態檢查 |
 | `inject_faults.py` | 正例主程式 |
 | `make_negatives.py` | 反例主程式 |
+| `add_success_plans.py` | 替反例題目補 2 條成功計畫 S1、S2，挑法和正例一樣 |
 | `make_plans.py` | 用 Fast Downward 求參考計畫 |
 | `verify_cases.py` | 用 PlanValidator 獨立驗證 |
 | `merge_negatives.py` | 合併分開跑的反例結果 |

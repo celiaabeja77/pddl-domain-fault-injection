@@ -1,0 +1,11 @@
+--- reference/domain.pddl
++++ RV-N06/domain.pddl
+@@ -104,7 +104,7 @@
+                    (visible ?x ?y)(available ?r)(channel_free ?l)
+             )
+  :effect (and (not (available ?r))(not (channel_free ?l))(channel_free ?l)(communicated_rock_data ?p)(available ?r)
+-          )
++           (at_rock_sample ?p))
+ )
+ 
+ 

@@ -1,0 +1,49 @@
+{
+ "case": "HK-N04",
+ "mutation": {
+  "mutant_id": "DEL-PRE#6",
+  "operator": "DEL-PRE",
+  "operator_name": "刪前提",
+  "direction": "變寬鬆",
+  "group": "relax",
+  "note": "",
+  "action": "climb",
+  "section": "precondition",
+  "index": 2,
+  "old": "(at ?from)",
+  "new": null,
+  "description": "climb :precondition[2] (at ?from) → 刪除"
+ },
+ "traces": [
+  {
+   "trace_id": "N1",
+   "problem": "test/problem3.pddl",
+   "method": "直接規劃",
+   "plan_length": 6,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 1,
+    "fail_action": "climb",
+    "unmet": [
+     "(at r2_c0)"
+    ]
+   }
+  },
+  {
+   "trace_id": "N2",
+   "problem": "test/problem5.pddl",
+   "method": "直接規劃",
+   "plan_length": 6,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 1,
+    "fail_action": "climb",
+    "unmet": [
+     "(at r2_c0)"
+    ]
+   }
+  }
+ ]
+}

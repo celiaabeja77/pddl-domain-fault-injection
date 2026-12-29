@@ -1,0 +1,11 @@
+--- reference/domain.pddl
++++ BM-N15/domain.pddl
+@@ -29,7 +29,7 @@
+   (:action leave
+              :parameters (?h - hand ?c - container)
+              :precondition (holding ?h ?c)
+-             :effect (and (not (holding ?h ?c))
++             :effect (and
+ 	     	     	  (handempty ?h)
+ 			  (ontable ?c)))
+   

@@ -1,0 +1,10 @@
+--- reference/domain.pddl
++++ RV-N04/domain.pddl
+@@ -79,7 +79,6 @@
+  :precondition (and (calibrated ?i ?r)
+ 			 (on_board ?i ?r)
+                       (equipped_for_imaging ?r)
+-                      (supports ?i ?m)
+ 			  (visible_from ?o ?p)
+                      (at ?r ?p)
+                )

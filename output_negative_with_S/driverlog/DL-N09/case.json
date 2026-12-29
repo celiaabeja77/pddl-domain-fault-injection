@@ -1,0 +1,49 @@
+{
+ "case": "DL-N09",
+ "mutation": {
+  "mutant_id": "DEL-DEL#2",
+  "operator": "DEL-DEL",
+  "operator_name": "刪刪除效果",
+  "direction": "變寬鬆",
+  "group": "relax",
+  "note": "",
+  "action": "unload-truck",
+  "section": "effect",
+  "index": 1,
+  "old": "(not (in ?obj ?truck))",
+  "new": null,
+  "description": "unload-truck :effect[1] (not (in ?obj ?truck)) → 刪除"
+ },
+ "traces": [
+  {
+   "trace_id": "N1",
+   "problem": "test/p01.pddl",
+   "method": "改寫成規劃題目（Lin 2025）",
+   "plan_length": 10,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 5,
+    "fail_action": "unload-truck",
+    "unmet": [
+     "(in package1 truck1)"
+    ]
+   }
+  },
+  {
+   "trace_id": "N2",
+   "problem": "test/p02.pddl",
+   "method": "改寫成規劃題目（Lin 2025）",
+   "plan_length": 26,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 20,
+    "fail_action": "unload-truck",
+    "unmet": [
+     "(in package2 truck1)"
+    ]
+   }
+  }
+ ]
+}

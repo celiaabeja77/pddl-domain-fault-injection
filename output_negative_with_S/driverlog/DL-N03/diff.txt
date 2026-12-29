@@ -1,0 +1,12 @@
+--- reference/domain.pddl
++++ DL-N03/domain.pddl
+@@ -40,8 +40,7 @@
+     ?truck
+     ?loc)
+   :precondition
+-   (and (DRIVER ?driver) (TRUCK ?truck) (LOCATION ?loc)
+-   (at ?truck ?loc) (at ?driver ?loc) (empty ?truck))
++   (and (DRIVER ?driver) (TRUCK ?truck) (LOCATION ?loc) (at ?driver ?loc) (empty ?truck))
+   :effect
+    (and (not (at ?driver ?loc)) (driving ?driver ?truck) (not (empty ?truck))))
+ 

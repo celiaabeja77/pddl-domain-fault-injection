@@ -1,0 +1,12 @@
+--- reference/domain.pddl
++++ MC-N02/domain.pddl
+@@ -37,8 +37,7 @@
+ 
+ (:action depart
+   :parameters (?f  ?p)
+-  :precondition (and (floor ?f) (passenger ?p) (lift-at ?f) (destin ?p ?f)
+-		     (boarded ?p))
++  :precondition (and (floor ?f) (passenger ?p) (lift-at ?f) (destin ?p ?f))
+   :effect (and (not (boarded ?p))
+ 	       (served ?p)))
+ ;;drive up

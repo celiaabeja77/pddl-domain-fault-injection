@@ -1,0 +1,49 @@
+{
+ "case": "CS-N12",
+ "mutation": {
+  "mutant_id": "DEL-DEL#5",
+  "operator": "DEL-DEL",
+  "operator_name": "刪刪除效果",
+  "direction": "變寬鬆",
+  "group": "relax",
+  "note": "",
+  "action": "make_sandwich",
+  "section": "effect",
+  "index": 2,
+  "old": "(not (at_kitchen_content ?c))",
+  "new": null,
+  "description": "make_sandwich :effect[2] (not (at_kitchen_content ?c)) → 刪除"
+ },
+ "traces": [
+  {
+   "trace_id": "N1",
+   "problem": "test/child-snack_pfile05.pddl",
+   "method": "直接規劃",
+   "plan_length": 53,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 28,
+    "fail_action": "make_sandwich",
+    "unmet": [
+     "(at_kitchen_content content1)"
+    ]
+   }
+  },
+  {
+   "trace_id": "N2",
+   "problem": "test/child-snack_pfile05-2.pddl",
+   "method": "直接規劃",
+   "plan_length": 56,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 32,
+    "fail_action": "make_sandwich",
+    "unmet": [
+     "(at_kitchen_content content10)"
+    ]
+   }
+  }
+ ]
+}

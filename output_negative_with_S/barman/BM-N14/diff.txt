@@ -1,0 +1,10 @@
+--- reference/domain.pddl
++++ BM-N14/domain.pddl
+@@ -113,7 +113,6 @@
+            :effect (and (not (shaked ?s))
+ 	   	   	(not (shaker-level ?s ?l))
+ 	   	   	(shaker-level ?s ?l1)
+-			(not (contains ?s ?b))
+ 	   	   	(empty ?s)))
+ 
+   (:action clean-shaker

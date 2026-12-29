@@ -1,0 +1,12 @@
+--- reference/domain.pddl
++++ DL-N02/domain.pddl
+@@ -18,8 +18,7 @@
+     ?truck
+     ?loc)
+   :precondition
+-   (and (OBJ ?obj) (TRUCK ?truck) (LOCATION ?loc)
+-   (at ?truck ?loc) (at ?obj ?loc))
++   (and (OBJ ?obj) (TRUCK ?truck) (LOCATION ?loc) (at ?obj ?loc))
+   :effect
+    (and (not (at ?obj ?loc)) (in ?obj ?truck)))
+ 

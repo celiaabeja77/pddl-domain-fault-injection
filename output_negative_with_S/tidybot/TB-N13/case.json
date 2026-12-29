@@ -1,0 +1,49 @@
+{
+ "case": "TB-N13",
+ "mutation": {
+  "mutant_id": "DEL-DEL#6",
+  "operator": "DEL-DEL",
+  "operator_name": "刪刪除效果",
+  "direction": "變寬鬆",
+  "group": "relax",
+  "note": "",
+  "action": "base-up",
+  "section": "effect",
+  "index": 1,
+  "old": "(not (base-pos ?r ?x ?cy))",
+  "new": null,
+  "description": "base-up :effect[1] (not (base-pos ?r ?x ?cy)) → 刪除"
+ },
+ "traces": [
+  {
+   "trace_id": "N1",
+   "problem": "test/p05.pddl",
+   "method": "直接規劃",
+   "plan_length": 29,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 7,
+    "fail_action": "base-down",
+    "unmet": [
+     "(base-pos pr2 x1 y2)"
+    ]
+   }
+  },
+  {
+   "trace_id": "N2",
+   "problem": "test/p03.pddl",
+   "method": "直接規劃",
+   "plan_length": 41,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 20,
+    "fail_action": "get-down",
+    "unmet": [
+     "(base-pos pr2 x2 y2)"
+    ]
+   }
+  }
+ ]
+}

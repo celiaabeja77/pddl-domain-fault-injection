@@ -1,0 +1,10 @@
+--- reference/domain.pddl
++++ MZ-N11/domain.pddl
+@@ -21,7 +21,6 @@
+                     (clear ?to)
+                     (move-dir-up ?from ?to))
+             :effect (and
+-                    (not (at ?p ?from))
+                     (not (clear ?to))
+                     (at ?p ?to)
+                     (clear ?from)

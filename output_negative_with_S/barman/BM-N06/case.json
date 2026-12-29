@@ -1,0 +1,49 @@
+{
+ "case": "BM-N06",
+ "mutation": {
+  "mutant_id": "ADD-ADD#73",
+  "operator": "ADD-ADD",
+  "operator_name": "多加新增效果",
+  "direction": "變寬鬆",
+  "group": "relax",
+  "note": "",
+  "action": "clean-shaker",
+  "section": "effect",
+  "index": 2,
+  "old": null,
+  "new": "(handempty ?h1)",
+  "description": "clean-shaker :effect[2] 新增 → (handempty ?h1)"
+ },
+ "traces": [
+  {
+   "trace_id": "N1",
+   "problem": "test/p3-10-4-13.pddl",
+   "method": "直接規劃",
+   "plan_length": 139,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 19,
+    "fail_action": "grasp",
+    "unmet": [
+     "(handempty right)"
+    ]
+   }
+  },
+  {
+   "trace_id": "N2",
+   "problem": "test/p5-10-4-13.pddl",
+   "method": "直接規劃",
+   "plan_length": 127,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 21,
+    "fail_action": "clean-shot",
+    "unmet": [
+     "(handempty left)"
+    ]
+   }
+  }
+ ]
+}

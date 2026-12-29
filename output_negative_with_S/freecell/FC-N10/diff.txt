@@ -1,0 +1,12 @@
+--- reference/domain.pddl
++++ FC-N10/domain.pddl
+@@ -214,8 +214,7 @@
+ 		      (colspace ?ncols)
+ 		      (not (home ?homecard))
+ 		      (not (clear ?card))
+-		      (not (bottomcol ?card))
+-		      (not (colspace ?cols))))
++		      (not (bottomcol ?card))))
+ 
+ ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+ ;;; Move cards in free cell

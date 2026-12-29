@@ -1,0 +1,10 @@
+--- reference/domain.pddl
++++ TB-N04/domain.pddl
+@@ -344,7 +344,6 @@
+                       (sum-x ?basex ?gxrel ?gxabs)
+                       (sum-y ?basey ?gyrel ?gyabs)
+                       (holding ?r ?o)
+-                      (leftof ?ox ?gxabs)
+                       (not (gripper-obstacle ?ox ?gyabs))
+                       (surface ?ox ?gyabs)
+                       )

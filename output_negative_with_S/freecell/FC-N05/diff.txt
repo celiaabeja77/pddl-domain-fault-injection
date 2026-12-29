@@ -1,0 +1,10 @@
+--- reference/domain.pddl
++++ FC-N05/domain.pddl
+@@ -207,7 +207,6 @@
+ 			    (suit ?homecard ?suit)
+ 			    (value ?card ?vcard)
+ 			    (value ?homecard ?vhomecard)
+-			    (successor ?vcard ?vhomecard)
+ 			    (colspace ?cols)
+ 			    (successor ?ncols ?cols))
+ 	 :effect (and (home ?card)

@@ -1,0 +1,11 @@
+--- reference/domain.pddl
++++ RV-N15/domain.pddl
+@@ -83,7 +83,7 @@
+ 			  (visible_from ?o ?p)
+                      (at ?r ?p)
+                )
+- :effect (and (have_image ?r ?o ?m)(not (calibrated ?i ?r))
++ :effect (and (have_image ?r ?o ?m)
+ 		)
+ )
+ 

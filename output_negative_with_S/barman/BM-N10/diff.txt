@@ -1,0 +1,9 @@
+--- reference/domain.pddl
++++ BM-N10/domain.pddl
+@@ -151,5 +151,5 @@
+ 	   	   	(not (empty ?d))
+ 			(contains ?d ?b)
+ 			(shaker-level ?s ?l1)
+-			(not (shaker-level ?s ?l))))
++			(not (shaker-level ?s ?l)) (clean ?s)))
+  )

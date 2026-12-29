@@ -1,0 +1,49 @@
+{
+ "case": "RV-N03",
+ "mutation": {
+  "mutant_id": "DEL-PRE#1",
+  "operator": "DEL-PRE",
+  "operator_name": "刪前提",
+  "direction": "變寬鬆",
+  "group": "relax",
+  "note": "",
+  "action": "navigate",
+  "section": "precondition",
+  "index": 1,
+  "old": "(can_traverse ?x ?y ?z)",
+  "new": null,
+  "description": "navigate :precondition[1] (can_traverse ?x ?y ?z) → 刪除"
+ },
+ "traces": [
+  {
+   "trace_id": "N1",
+   "problem": "test/p02.pddl",
+   "method": "改寫成規劃題目（Lin 2025）",
+   "plan_length": 10,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 10,
+    "fail_action": "navigate",
+    "unmet": [
+     "(can_traverse rover0 waypoint3 waypoint1)"
+    ]
+   }
+  },
+  {
+   "trace_id": "N2",
+   "problem": "test/p01.pddl",
+   "method": "直接規劃",
+   "plan_length": 9,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 5,
+    "fail_action": "navigate",
+    "unmet": [
+     "(can_traverse rover0 waypoint3 waypoint2)"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+--- reference/domain.pddl
++++ BM-N05/domain.pddl
+@@ -67,7 +67,6 @@
+   	   :parameters (?s - shot ?b - beverage ?h1 ?h2 - hand)
+            :precondition (and (holding ?h1 ?s)
+                               (handempty ?h2)	   		      
+-			      (empty ?s)
+                               (used ?s ?b))
+            :effect (and (not (used ?s ?b))
+ 	   	   	(clean ?s)))

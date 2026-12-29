@@ -1,0 +1,10 @@
+--- reference/domain.pddl
++++ CS-N14/domain.pddl
+@@ -73,7 +73,6 @@
+ 	 :precondition (and  (at_kitchen_sandwich ?s)
+ 			     (at ?t kitchen))
+ 	 :effect (and
+-		   (not (at_kitchen_sandwich ?s))
+ 		   (ontray ?s ?t)))
+ 
+ 

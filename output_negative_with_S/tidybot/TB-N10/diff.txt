@@ -1,0 +1,11 @@
+--- reference/domain.pddl
++++ TB-N10/domain.pddl
+@@ -62,7 +62,7 @@
+                       (leftof ?dx ?cx)
+                       (base-pos ?r ?cx ?y)
+                       (not (base-obstacle ?dx ?y)))
+-   :effect       (and (not (base-pos ?r ?cx ?y)) (base-pos ?r ?dx ?y)
++   :effect       (and (base-pos ?r ?dx ?y)
+                       (not (base-obstacle ?cx ?y)) (base-obstacle ?dx ?y))
+    )
+ 

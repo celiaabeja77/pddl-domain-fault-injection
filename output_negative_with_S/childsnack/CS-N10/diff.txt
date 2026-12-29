@@ -1,0 +1,11 @@
+--- reference/domain.pddl
++++ CS-N10/domain.pddl
+@@ -74,7 +74,7 @@
+ 			     (at ?t kitchen))
+ 	 :effect (and
+ 		   (not (at_kitchen_sandwich ?s))
+-		   (ontray ?s ?t)))
++		   (ontray ?s ?t) (notexist ?s)))
+ 
+ 
+ (:action serve_sandwich_no_gluten

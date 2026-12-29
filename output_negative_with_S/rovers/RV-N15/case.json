@@ -1,0 +1,49 @@
+{
+ "case": "RV-N15",
+ "mutation": {
+  "mutant_id": "DEL-DEL#7",
+  "operator": "DEL-DEL",
+  "operator_name": "刪刪除效果",
+  "direction": "變寬鬆",
+  "group": "relax",
+  "note": "",
+  "action": "take_image",
+  "section": "effect",
+  "index": 2,
+  "old": "(not (calibrated ?i ?r))",
+  "new": null,
+  "description": "take_image :effect[2] (not (calibrated ?i ?r)) → 刪除"
+ },
+ "traces": [
+  {
+   "trace_id": "N1",
+   "problem": "test/p02.pddl",
+   "method": "改寫成規劃題目（Lin 2025）",
+   "plan_length": 9,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 4,
+    "fail_action": "take_image",
+    "unmet": [
+     "(calibrated camera0 rover0)"
+    ]
+   }
+  },
+  {
+   "trace_id": "N2",
+   "problem": "test/p01.pddl",
+   "method": "改寫成規劃題目（Lin 2025）",
+   "plan_length": 11,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 4,
+    "fail_action": "take_image",
+    "unmet": [
+     "(calibrated camera0 rover0)"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "case": "FC-N10",
+ "mutation": {
+  "mutant_id": "DEL-DEL#21",
+  "operator": "DEL-DEL",
+  "operator_name": "刪刪除效果",
+  "direction": "變寬鬆",
+  "group": "relax",
+  "note": "",
+  "action": "sendtohome-b",
+  "section": "effect",
+  "index": 6,
+  "old": "(not (colspace ?cols))",
+  "new": null,
+  "description": "sendtohome-b :effect[6] (not (colspace ?cols)) → 刪除"
+ },
+ "traces": [
+  {
+   "trace_id": "N1",
+   "problem": "test/p01.pddl",
+   "method": "直接規劃",
+   "plan_length": 8,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 4,
+    "fail_action": "sendtohome-b",
+    "unmet": [
+     "(colspace n0)"
+    ]
+   }
+  },
+  {
+   "trace_id": "N2",
+   "problem": "test/probfreecell-2-3.pddl",
+   "method": "直接規劃",
+   "plan_length": 8,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 3,
+    "fail_action": "sendtohome-b",
+    "unmet": [
+     "(colspace n3)"
+    ]
+   }
+  }
+ ]
+}

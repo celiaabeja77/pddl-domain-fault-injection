@@ -1,0 +1,49 @@
+{
+ "case": "MC-N06",
+ "mutation": {
+  "mutant_id": "ADD-ADD#52",
+  "operator": "ADD-ADD",
+  "operator_name": "多加新增效果",
+  "direction": "變寬鬆",
+  "group": "relax",
+  "note": "",
+  "action": "down",
+  "section": "effect",
+  "index": 3,
+  "old": null,
+  "new": "(above ?f1 ?f2)",
+  "description": "down :effect[3] 新增 → (above ?f1 ?f2)"
+ },
+ "traces": [
+  {
+   "trace_id": "N1",
+   "problem": "test/s1-0.pddl",
+   "method": "改寫成規劃題目（Lin 2025）",
+   "plan_length": 5,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 5,
+    "fail_action": "down",
+    "unmet": [
+     "(above f1 f0)"
+    ]
+   }
+  },
+  {
+   "trace_id": "N2",
+   "problem": "test/s1-4.pddl",
+   "method": "改寫成規劃題目（Lin 2025）",
+   "plan_length": 5,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 5,
+    "fail_action": "down",
+    "unmet": [
+     "(above f1 f0)"
+    ]
+   }
+  }
+ ]
+}

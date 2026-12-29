@@ -1,0 +1,10 @@
+--- reference/domain.pddl
++++ TB-N01/domain.pddl
+@@ -93,7 +93,6 @@
+    :precondition (and (not (parked ?r))
+                       (not-pushing ?r)
+                       (above ?cy ?dy)
+-                      (base-pos ?r ?x ?cy)
+                       (not (base-obstacle ?x ?dy)))
+    :effect       (and (not (base-pos ?r ?x ?cy)) (base-pos ?r ?x ?dy)
+                       (not (base-obstacle ?x ?cy)) (base-obstacle ?x ?dy))

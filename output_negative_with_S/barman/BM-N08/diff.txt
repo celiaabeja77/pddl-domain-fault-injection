@@ -1,0 +1,11 @@
+--- reference/domain.pddl
++++ BM-N08/domain.pddl
+@@ -114,7 +114,7 @@
+ 	   	   	(not (shaker-level ?s ?l))
+ 	   	   	(shaker-level ?s ?l1)
+ 			(not (contains ?s ?b))
+-	   	   	(empty ?s)))
++	   	   	(empty ?s) (clean ?s)))
+ 
+   (:action clean-shaker
+   	   :parameters (?h1 ?h2 - hand ?s - shaker)

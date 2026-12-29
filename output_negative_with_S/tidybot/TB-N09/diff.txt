@@ -1,0 +1,11 @@
+--- reference/domain.pddl
++++ TB-N09/domain.pddl
+@@ -411,7 +411,7 @@
+                       (not (gripper-obstacle ?gxabs ?oy))
+                       (surface ?gxabs ?oy)
+                       )
+-   :effect       (and (not (holding ?r ?o))
++   :effect       (and
+                       (object-pos ?o ?gxabs ?oy)
+                       (gripper-obstacle ?gxabs ?oy)
+                       (gripper-empty ?r)

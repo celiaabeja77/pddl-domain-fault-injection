@@ -1,0 +1,49 @@
+{
+ "case": "FC-N02",
+ "mutation": {
+  "mutant_id": "DEL-PRE#33",
+  "operator": "DEL-PRE",
+  "operator_name": "刪前提",
+  "direction": "變寬鬆",
+  "group": "relax",
+  "note": "",
+  "action": "sendtohome-b",
+  "section": "precondition",
+  "index": 1,
+  "old": "(clear ?card)",
+  "new": null,
+  "description": "sendtohome-b :precondition[1] (clear ?card) → 刪除"
+ },
+ "traces": [
+  {
+   "trace_id": "N1",
+   "problem": "test/p01.pddl",
+   "method": "直接規劃",
+   "plan_length": 8,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 1,
+    "fail_action": "sendtohome-b",
+    "unmet": [
+     "(clear cluba)"
+    ]
+   }
+  },
+  {
+   "trace_id": "N2",
+   "problem": "test/probfreecell-2-3.pddl",
+   "method": "直接規劃",
+   "plan_length": 8,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 2,
+    "fail_action": "sendtohome-b",
+    "unmet": [
+     "(clear ca)"
+    ]
+   }
+  }
+ ]
+}

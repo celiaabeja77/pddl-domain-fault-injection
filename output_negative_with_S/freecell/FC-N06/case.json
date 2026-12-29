@@ -1,0 +1,49 @@
+{
+ "case": "FC-N06",
+ "mutation": {
+  "mutant_id": "ADD-ADD#126",
+  "operator": "ADD-ADD",
+  "operator_name": "多加新增效果",
+  "direction": "變寬鬆",
+  "group": "relax",
+  "note": "",
+  "action": "sendtofree",
+  "section": "effect",
+  "index": 7,
+  "old": null,
+  "new": "(on ?oldcard ?card)",
+  "description": "sendtofree :effect[7] 新增 → (on ?oldcard ?card)"
+ },
+ "traces": [
+  {
+   "trace_id": "N1",
+   "problem": "test/p01.pddl",
+   "method": "改寫成規劃題目（Lin 2025）",
+   "plan_length": 9,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 9,
+    "fail_action": "sendtohome",
+    "unmet": [
+     "(on diamond2 club2)"
+    ]
+   }
+  },
+  {
+   "trace_id": "N2",
+   "problem": "test/probfreecell-2-1.pddl",
+   "method": "直接規劃",
+   "plan_length": 10,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 7,
+    "fail_action": "sendtohome",
+    "unmet": [
+     "(on sa ca)"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "case": "FC-N08",
+ "domain": "freecell",
+ "mutant_id": "ADD-ADD#144",
+ "operator": "ADD-ADD",
+ "rule": "照 inject_faults.load_pool 的固定順序（train 在前、test 在後，題號由小到大，空檔跳過），取最前面 2 條在錯誤 Domain 上跑得完的參考計畫；每條再確認在正確 Domain 上也跑得完。",
+ "reference_plans_in_pool": 73,
+ "found": 2,
+ "traces": [
+  {
+   "trace_id": "S1",
+   "plan_id": "test_p01",
+   "problem": "test/p01.pddl",
+   "plan_length": 8,
+   "on_mutant_ok": true,
+   "on_correct_ok": true
+  },
+  {
+   "trace_id": "S2",
+   "plan_id": "test_p02",
+   "problem": "test/p02.pddl",
+   "plan_length": 15,
+   "on_mutant_ok": true,
+   "on_correct_ok": true
+  }
+ ],
+ "skipped_before_last_pick": []
+}

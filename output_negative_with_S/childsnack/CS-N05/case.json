@@ -1,0 +1,49 @@
+{
+ "case": "CS-N05",
+ "mutation": {
+  "mutant_id": "DEL-PRE#6",
+  "operator": "DEL-PRE",
+  "operator_name": "刪前提",
+  "direction": "變寬鬆",
+  "group": "relax",
+  "note": "",
+  "action": "make_sandwich",
+  "section": "precondition",
+  "index": 1,
+  "old": "(at_kitchen_bread ?b)",
+  "new": null,
+  "description": "make_sandwich :precondition[1] (at_kitchen_bread ?b) → 刪除"
+ },
+ "traces": [
+  {
+   "trace_id": "N1",
+   "problem": "test/child-snack_pfile05.pddl",
+   "method": "直接規劃",
+   "plan_length": 53,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 28,
+    "fail_action": "make_sandwich",
+    "unmet": [
+     "(at_kitchen_bread bread1)"
+    ]
+   }
+  },
+  {
+   "trace_id": "N2",
+   "problem": "test/child-snack_pfile05-2.pddl",
+   "method": "直接規劃",
+   "plan_length": 56,
+   "on_mutant": "成功",
+   "on_correct": {
+    "fail_where": "precondition",
+    "fail_step": 32,
+    "fail_action": "make_sandwich",
+    "unmet": [
+     "(at_kitchen_bread bread1)"
+    ]
+   }
+  }
+ ]
+}
